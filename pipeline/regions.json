@@ -50,7 +50,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 118
     },
     {
       "id": "armenia",
@@ -90,7 +91,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "bhutan",
@@ -131,6 +133,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 2000,
       "test_route": {
         "from": [
           39.9042,
@@ -162,6 +165,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 2000,
       "test_route": {
         "from": [
           28.6139,
@@ -183,6 +187,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 2000,
       "test_route": {
         "from": [
           -6.2088,
@@ -203,7 +208,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 500
     },
     {
       "id": "iraq",
@@ -223,7 +229,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 147
     },
     {
       "id": "japan",
@@ -234,6 +241,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 3000,
       "test_route": {
         "from": [
           35.6762,
@@ -264,7 +272,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "kuwait",
@@ -314,7 +323,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 252
     },
     {
       "id": "maldives",
@@ -344,7 +354,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 314
     },
     {
       "id": "nepal",
@@ -384,7 +395,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 400
     },
     {
       "id": "philippines",
@@ -394,7 +406,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 678
     },
     {
       "id": "qatar",
@@ -414,7 +427,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 112
     },
     {
       "id": "singapore",
@@ -434,7 +448,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 300
     },
     {
       "id": "sri-lanka",
@@ -464,7 +479,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 200
     },
     {
       "id": "tajikistan",
@@ -484,7 +500,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 500
     },
     {
       "id": "turkmenistan",
@@ -514,7 +531,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 150
     },
     {
       "id": "vietnam",
@@ -524,7 +542,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 500
     },
     {
       "id": "yemen",
