@@ -1,0 +1,540 @@
+{
+  "binaries": "latest",
+  "pipeline_suffix": "r2",
+  "data_repo": "Addemin94/rust-maps-data-asia",
+  "hub_repo": "Addemin94/rust-maps-data",
+  "sources": [
+    {
+      "name": "openstreetmap.fr",
+      "region_key": "osmfr",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": "https://download.openstreetmap.fr/polygons/{path}.poly"
+    },
+    {
+      "name": "openstreetmap.fr-parent",
+      "region_key": "osmfr_parent",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": null
+    }
+  ],
+  "keep_releases_per_region": 2,
+  "patches": {
+    "enabled": true,
+    "bases": 2,
+    "epoch_max_days": 28,
+    "state_release": "builder-state",
+    "hourly": true,
+    "levels": [
+      24
+    ],
+    "epoch_edge": false,
+    "keep_patch_days": 28,
+    "resync_days": 35,
+    "note": "rust-maps builder: every build of an epoch is encoded against the previous build's epoch and ships patches from the previous build and the last daily anchor (levels [24]: the first build of each UTC day is a daily anchor with full files); a fresh epoch after epoch_max_days or a pipeline_version change. hourly: every run (6 h cron) rolls each region forward with the planet's hourly diffs (`replication`, downloaded once per run), clipped to the region's extract polygon (builder --poly); the OSM state (the PBF, saved by each daily anchor; the builds in between re-apply the run's cached planet diffs since) lives in `state_release`; an extract (openstreetmap.fr) only for the first build or a resync every resync_days (35); nodes the OSM API budget left out at the edge stay pending and later anchors ask for them; regions without an osm.fr extract are cut from its europe extract by bases.yml (never re-downloaded automatically).",
+    "replication": "https://planet.openstreetmap.org/replication/hour",
+    "api_budget_per_run": 500,
+    "api_budget_per_region": 6
+  },
+  "keep_binary_releases": 5,
+  "cut_sets": {},
+  "regions": [
+    {
+      "id": "afghanistan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/afghanistan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "armenia",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/armenia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "azerbaijan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/azerbaijan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "bahrain",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/bahrain.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "bangladesh",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/bangladesh.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "bhutan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/bhutan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "brunei",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/brunei.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "cambodia",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/cambodia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "china",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/china.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          39.9042,
+          116.4074
+        ],
+        "to": [
+          39.3434,
+          117.3616
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "east-timor",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/east-timor.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "india",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/india.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          28.6139,
+          77.209
+        ],
+        "to": [
+          27.1767,
+          78.0081
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "indonesia",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/indonesia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          -6.2088,
+          106.8456
+        ],
+        "to": [
+          -6.9175,
+          107.6191
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "iran",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/iran.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "iraq",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/iraq.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "israel-and-palestine",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/israel-and-palestine.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "japan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/japan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          35.6762,
+          139.6503
+        ],
+        "to": [
+          35.4437,
+          139.638
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "jordan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/jordan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kazakhstan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/kazakhstan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kuwait",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/kuwait.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kyrgyzstan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/kyrgyzstan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "laos",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/laos.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "lebanon",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/lebanon.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "malaysia",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/malaysia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "maldives",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/maldives.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mongolia",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/mongolia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "myanmar",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/myanmar.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nepal",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/nepal.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "north-korea",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/north-korea.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "oman",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/oman.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "pakistan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/pakistan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "philippines",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/philippines.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "qatar",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/qatar.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saudi-arabia",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/saudi-arabia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "singapore",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/singapore.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "south-korea",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/south-korea.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "sri-lanka",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/sri-lanka.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "syria",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/syria.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "taiwan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/taiwan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "tajikistan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/tajikistan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "thailand",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/thailand.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "turkmenistan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/turkmenistan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "united-arab-emirates",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/united-arab-emirates.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "uzbekistan",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/uzbekistan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "vietnam",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/vietnam.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "yemen",
+      "osmfr_parent": "asia",
+      "poly": "pipeline/polys/yemen.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    }
+  ]
+}
