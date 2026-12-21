@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1500Z",
+   "built": "2026-12-21T15:27:46Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-far-eastern.1m.hxb",
+      "sha256": "0fe7154ab6d75c3eb070957b6a636941726e6afd6e8f9a6cffa43d7275bda2e4",
+      "size": 113519829
+     },
+     {
+      "name": "russia-far-eastern.route",
+      "sha256": "fca1687603fd959f0fe111e6d15375c29dabfc47851d802cdd29da99a05608d9",
+      "size": 13126752
+     },
+     {
+      "name": "russia-far-eastern.areas",
+      "sha256": "4e0c95c6725958c4a29d96e2c732062bbf4519907d3fac6590eabe267f5f16c1",
+      "size": 75647
+     },
+     {
+      "name": "russia-far-eastern.search",
+      "sha256": "751a56a94aa6c415c90331658ab93ebfc87d36e6e498a0a98c678e9478e4ed46",
+      "size": 14980546
+     },
+     {
+      "name": "russia-far-eastern.coverage.geojson",
+      "sha256": "1798b002ffa1907bb7ea9f8c7f996513169e6ec24571056b1b3bd7256832a20b",
+      "size": 6398
+     }
+    ],
+    "name": "russia-far-eastern.tar.zst",
+    "sha256": "1af1eb4115997d71dfa9ba17679434d0809fde2a28c6f8515066ca27ac674730",
+    "size": 128669534
+   },
+   "epoch": "82f9f28314d0ddaf",
+   "epoch_started": "2026-12-21T15:27:46Z",
+   "files": {
+    "areas": {
+     "name": "russia-far-eastern.areas",
+     "sha256": "4e0c95c6725958c4a29d96e2c732062bbf4519907d3fac6590eabe267f5f16c1",
+     "size": 75647
+    },
+    "hxb": {
+     "name": "russia-far-eastern.1m.hxb",
+     "sha256": "0fe7154ab6d75c3eb070957b6a636941726e6afd6e8f9a6cffa43d7275bda2e4",
+     "size": 113519829
+    },
+    "route": {
+     "name": "russia-far-eastern.route",
+     "sha256": "fca1687603fd959f0fe111e6d15375c29dabfc47851d802cdd29da99a05608d9",
+     "size": 13126752
+    },
+    "search": {
+     "name": "russia-far-eastern.search",
+     "sha256": "751a56a94aa6c415c90331658ab93ebfc87d36e6e498a0a98c678e9478e4ed46",
+     "size": 14980546
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "russia-far-eastern",
+   "release": "data-2026-12-21-r50832929663",
+   "sequenceNumber": 125120,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T15:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "82f9f28314d0ddaf",
+ "region": "russia-far-eastern",
+ "schema": 1
+}
