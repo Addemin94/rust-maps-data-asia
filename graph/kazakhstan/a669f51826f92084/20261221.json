@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:41:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kazakhstan.1m.hxb",
+      "sha256": "729cb52828f627fa1287a069a8bd97beb473b877e463654c77502a128dde66d2",
+      "size": 62156444
+     },
+     {
+      "name": "kazakhstan.route",
+      "sha256": "ace3029d25f6dfc3e1a28545232860b8b944be0b9e6b7e79fc70aad79dd75839",
+      "size": 23897408
+     },
+     {
+      "name": "kazakhstan.areas",
+      "sha256": "4549dee05a143b901c510d1fdfeed6878a901d0443df77c309f353fbc2b90549",
+      "size": 111494
+     },
+     {
+      "name": "kazakhstan.search",
+      "sha256": "4126c966ae23b0f649ba9463a285a571cdfe3532364532006581371ae708369c",
+      "size": 26222098
+     },
+     {
+      "name": "kazakhstan.coverage.geojson",
+      "sha256": "13b3b1339ce8af5606d5c10c081c52ede28731058ccb6e3c828c7b405d4618d5",
+      "size": 47632
+     }
+    ],
+    "name": "kazakhstan.tar.zst",
+    "sha256": "b2bd72037cf3d7c024eeba83ebb3adaa6b9c83c8cdd3f96cbd127eff1a40b828",
+    "size": 92862660
+   },
+   "epoch": "a669f51826f92084",
+   "epoch_started": "2026-12-21T08:41:06Z",
+   "files": {
+    "areas": {
+     "name": "kazakhstan.areas",
+     "sha256": "4549dee05a143b901c510d1fdfeed6878a901d0443df77c309f353fbc2b90549",
+     "size": 111494
+    },
+    "hxb": {
+     "name": "kazakhstan.1m.hxb",
+     "sha256": "729cb52828f627fa1287a069a8bd97beb473b877e463654c77502a128dde66d2",
+     "size": 62156444
+    },
+    "route": {
+     "name": "kazakhstan.route",
+     "sha256": "ace3029d25f6dfc3e1a28545232860b8b944be0b9e6b7e79fc70aad79dd75839",
+     "size": 23897408
+    },
+    "search": {
+     "name": "kazakhstan.search",
+     "sha256": "4126c966ae23b0f649ba9463a285a571cdfe3532364532006581371ae708369c",
+     "size": 26222098
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "kazakhstan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "a669f51826f92084",
+ "region": "kazakhstan",
+ "schema": 1
+}
