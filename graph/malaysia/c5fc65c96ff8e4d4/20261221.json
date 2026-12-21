@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:38:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "malaysia.1m.hxb",
+      "sha256": "5d4a6ae6d525c19d71a79241bc71f061c4c292db49e5e652e4339c6898527254",
+      "size": 57392969
+     },
+     {
+      "name": "malaysia.route",
+      "sha256": "914af52e18bb8599389fccf469d8ce087b17cfe1f20307e56ec3e60e7d6c3021",
+      "size": 49572944
+     },
+     {
+      "name": "malaysia.areas",
+      "sha256": "247aa647452da575e949e1552c1871cfd33476e437bf78eb4bf4a6c70f8b2058",
+      "size": 47268
+     },
+     {
+      "name": "malaysia.search",
+      "sha256": "bee476750ccd90315ee33e3a07b7c518de7fc133b629e156946a644fc9bbd3d1",
+      "size": 28444464
+     },
+     {
+      "name": "malaysia.coverage.geojson",
+      "sha256": "407b175a4c7b0d7173c318968294f74d127b4221e88bd0ac2e22aab8520069db",
+      "size": 10572
+     }
+    ],
+    "name": "malaysia.tar.zst",
+    "sha256": "dee666ba9a47e4ce596dd6511d70c57f7c329af1137b7c3f7ffa1f725e4a1a11",
+    "size": 97576031
+   },
+   "epoch": "c5fc65c96ff8e4d4",
+   "epoch_started": "2026-12-21T08:38:22Z",
+   "files": {
+    "areas": {
+     "name": "malaysia.areas",
+     "sha256": "247aa647452da575e949e1552c1871cfd33476e437bf78eb4bf4a6c70f8b2058",
+     "size": 47268
+    },
+    "hxb": {
+     "name": "malaysia.1m.hxb",
+     "sha256": "5d4a6ae6d525c19d71a79241bc71f061c4c292db49e5e652e4339c6898527254",
+     "size": 57392969
+    },
+    "route": {
+     "name": "malaysia.route",
+     "sha256": "914af52e18bb8599389fccf469d8ce087b17cfe1f20307e56ec3e60e7d6c3021",
+     "size": 49572944
+    },
+    "search": {
+     "name": "malaysia.search",
+     "sha256": "bee476750ccd90315ee33e3a07b7c518de7fc133b629e156946a644fc9bbd3d1",
+     "size": 28444464
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "malaysia",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "c5fc65c96ff8e4d4",
+ "region": "malaysia",
+ "schema": 1
+}
