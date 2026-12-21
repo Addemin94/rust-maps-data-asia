@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T09:00:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "turkmenistan.1m.hxb",
+      "sha256": "db3f06ada7f9942a03fab4b900d91fd14817434aa1cd29f1969cf843bb504fdf",
+      "size": 7164395
+     },
+     {
+      "name": "turkmenistan.route",
+      "sha256": "d3f792956e297fa8be38f06aa64879343e195bcbb78bf757a695314de25bc2e2",
+      "size": 3515920
+     },
+     {
+      "name": "turkmenistan.areas",
+      "sha256": "28f6a6787806a7010703b4758b4b2f2a3e883a719443bc895ece9e00069f85a6",
+      "size": 8574
+     },
+     {
+      "name": "turkmenistan.search",
+      "sha256": "bc842a3e8e8dd5460cb33b7df813ab2b25f2ac2e28cd694c61a995fb2d501667",
+      "size": 1351216
+     },
+     {
+      "name": "turkmenistan.coverage.geojson",
+      "sha256": "171240dadeb5b7ea0ef5d820e0666cf440a70e2d474f73711d017eab4eb3f17c",
+      "size": 47312
+     }
+    ],
+    "name": "turkmenistan.tar.zst",
+    "sha256": "b4e962848692536ee8b3be8e1472f3d67450b5b9b998e996941fa57c0f68cdae",
+    "size": 10184930
+   },
+   "epoch": "d176f8067d81efa2",
+   "epoch_started": "2026-12-21T09:00:34Z",
+   "files": {
+    "areas": {
+     "name": "turkmenistan.areas",
+     "sha256": "28f6a6787806a7010703b4758b4b2f2a3e883a719443bc895ece9e00069f85a6",
+     "size": 8574
+    },
+    "hxb": {
+     "name": "turkmenistan.1m.hxb",
+     "sha256": "db3f06ada7f9942a03fab4b900d91fd14817434aa1cd29f1969cf843bb504fdf",
+     "size": 7164395
+    },
+    "route": {
+     "name": "turkmenistan.route",
+     "sha256": "d3f792956e297fa8be38f06aa64879343e195bcbb78bf757a695314de25bc2e2",
+     "size": 3515920
+    },
+    "search": {
+     "name": "turkmenistan.search",
+     "sha256": "bc842a3e8e8dd5460cb33b7df813ab2b25f2ac2e28cd694c61a995fb2d501667",
+     "size": 1351216
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "turkmenistan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d176f8067d81efa2",
+ "region": "turkmenistan",
+ "schema": 1
+}
