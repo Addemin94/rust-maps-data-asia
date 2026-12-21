@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:45:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "north-korea.1m.hxb",
+      "sha256": "e1ed66a933e6e2dba183c966c145c5a23d2c64e260e865893463ffdb7628c214",
+      "size": 24517164
+     },
+     {
+      "name": "north-korea.route",
+      "sha256": "6b23d608f85f93d6766143eedb3415f03fccf84185f6d8a30124020222d734e7",
+      "size": 6314192
+     },
+     {
+      "name": "north-korea.areas",
+      "sha256": "7a27a1fce656fcd5307e575b6fd67a2e573102fca3d0a3e3477e0b14f964149b",
+      "size": 24897
+     },
+     {
+      "name": "north-korea.search",
+      "sha256": "7b2a79f3665df78375e4bc3c903b1b9b74c981ae857ea17a1d95d88a892399ef",
+      "size": 1398429
+     },
+     {
+      "name": "north-korea.coverage.geojson",
+      "sha256": "8058ee3e5f19c697dbd394f3328d45fe36dc67c6fd632aacfcce0224465adaa1",
+      "size": 50594
+     }
+    ],
+    "name": "north-korea.tar.zst",
+    "sha256": "c4f605e06ded98a4090fca4065bbf7d9c2c1eabad3d8cf236a58a25171787ebe",
+    "size": 29249116
+   },
+   "epoch": "39d50f7122f3feaf",
+   "epoch_started": "2026-12-21T08:45:24Z",
+   "files": {
+    "areas": {
+     "name": "north-korea.areas",
+     "sha256": "7a27a1fce656fcd5307e575b6fd67a2e573102fca3d0a3e3477e0b14f964149b",
+     "size": 24897
+    },
+    "hxb": {
+     "name": "north-korea.1m.hxb",
+     "sha256": "e1ed66a933e6e2dba183c966c145c5a23d2c64e260e865893463ffdb7628c214",
+     "size": 24517164
+    },
+    "route": {
+     "name": "north-korea.route",
+     "sha256": "6b23d608f85f93d6766143eedb3415f03fccf84185f6d8a30124020222d734e7",
+     "size": 6314192
+    },
+    "search": {
+     "name": "north-korea.search",
+     "sha256": "7b2a79f3665df78375e4bc3c903b1b9b74c981ae857ea17a1d95d88a892399ef",
+     "size": 1398429
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "north-korea",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "39d50f7122f3feaf",
+ "region": "north-korea",
+ "schema": 1
+}
