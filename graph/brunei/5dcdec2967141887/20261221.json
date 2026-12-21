@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T09:03:32Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "brunei.1m.hxb",
+      "sha256": "26f997b930413e4dea47d58c2fc381346b8c1456bf7bd36e1ae1a4adb3df1ed6",
+      "size": 1818684
+     },
+     {
+      "name": "brunei.route",
+      "sha256": "ab281c01a11dcea8e844a1acd19bf06bed752feb1a4c15acbb19bf0434b3b24e",
+      "size": 678968
+     },
+     {
+      "name": "brunei.areas",
+      "sha256": "9d108d01541ec0b959005e8d9bc7da3bfa95b7d42e128a8cb9d23daea563c828",
+      "size": 17547
+     },
+     {
+      "name": "brunei.search",
+      "sha256": "e8b38715e9147e779db0e1c6fe43c55e7c399a7f98e8d00c515c97af6f038f62",
+      "size": 1330761
+     },
+     {
+      "name": "brunei.coverage.geojson",
+      "sha256": "f6ee6302fcb4358cca7f941961c85bcf538c5d147ce51361333055c1215a9b52",
+      "size": 2839
+     }
+    ],
+    "name": "brunei.tar.zst",
+    "sha256": "563b292d236a8aca3ed38eb73adac70192657956e9477bc65fc0b55041b1369b",
+    "size": 2964185
+   },
+   "epoch": "5dcdec2967141887",
+   "epoch_started": "2026-12-21T09:03:32Z",
+   "files": {
+    "areas": {
+     "name": "brunei.areas",
+     "sha256": "9d108d01541ec0b959005e8d9bc7da3bfa95b7d42e128a8cb9d23daea563c828",
+     "size": 17547
+    },
+    "hxb": {
+     "name": "brunei.1m.hxb",
+     "sha256": "26f997b930413e4dea47d58c2fc381346b8c1456bf7bd36e1ae1a4adb3df1ed6",
+     "size": 1818684
+    },
+    "route": {
+     "name": "brunei.route",
+     "sha256": "ab281c01a11dcea8e844a1acd19bf06bed752feb1a4c15acbb19bf0434b3b24e",
+     "size": 678968
+    },
+    "search": {
+     "name": "brunei.search",
+     "sha256": "e8b38715e9147e779db0e1c6fe43c55e7c399a7f98e8d00c515c97af6f038f62",
+     "size": 1330761
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "brunei",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "5dcdec2967141887",
+ "region": "brunei",
+ "schema": 1
+}
