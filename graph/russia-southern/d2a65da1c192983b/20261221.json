@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1500Z",
+   "built": "2026-12-21T15:27:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-southern.1m.hxb",
+      "sha256": "fd4d0bdebb6b415a5fea1a8b5679db75f5b60958683f3c0147fdfc27da55dd1d",
+      "size": 85356801
+     },
+     {
+      "name": "russia-southern.route",
+      "sha256": "d8340900c7c50d4099866130fb29e5ecc5b17ac43175e7da1dcfc4e6ac967c18",
+      "size": 26576088
+     },
+     {
+      "name": "russia-southern.areas",
+      "sha256": "3882a36393524bc81aeea3ecaf5aad70cc940adeb99e76fc17660ee36601c7f0",
+      "size": 127467
+     },
+     {
+      "name": "russia-southern.search",
+      "sha256": "c2bf6ae5c8c5b28a2019dec991b144362d60727441afe718a8f1097d2de5392e",
+      "size": 41105215
+     },
+     {
+      "name": "russia-southern.coverage.geojson",
+      "sha256": "f1a013cf85191c9698e7fa8907f820d68ad2905a6deb2eec07eab5b08115fc68",
+      "size": 10766
+     }
+    ],
+    "name": "russia-southern.tar.zst",
+    "sha256": "4227cc5c2857eeac56580ee55552411888005a866961b203b2866c0e7d60440c",
+    "size": 126746391
+   },
+   "epoch": "d2a65da1c192983b",
+   "epoch_started": "2026-12-21T15:27:10Z",
+   "files": {
+    "areas": {
+     "name": "russia-southern.areas",
+     "sha256": "3882a36393524bc81aeea3ecaf5aad70cc940adeb99e76fc17660ee36601c7f0",
+     "size": 127467
+    },
+    "hxb": {
+     "name": "russia-southern.1m.hxb",
+     "sha256": "fd4d0bdebb6b415a5fea1a8b5679db75f5b60958683f3c0147fdfc27da55dd1d",
+     "size": 85356801
+    },
+    "route": {
+     "name": "russia-southern.route",
+     "sha256": "d8340900c7c50d4099866130fb29e5ecc5b17ac43175e7da1dcfc4e6ac967c18",
+     "size": 26576088
+    },
+    "search": {
+     "name": "russia-southern.search",
+     "sha256": "c2bf6ae5c8c5b28a2019dec991b144362d60727441afe718a8f1097d2de5392e",
+     "size": 41105215
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "russia-southern",
+   "release": "data-2026-12-21-r50832929663",
+   "sequenceNumber": 125120,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T15:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d2a65da1c192983b",
+ "region": "russia-southern",
+ "schema": 1
+}
