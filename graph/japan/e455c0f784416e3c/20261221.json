@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:30:59Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "japan.1m.hxb",
+      "sha256": "3f979596d947b957d06df8925ffcba55f3e1b9f224920d8ca756acc5d8190efb",
+      "size": 656713855
+     },
+     {
+      "name": "japan.route",
+      "sha256": "1b1eb34b9332abd0ff6059fc1da94945dd9870a1fa43a5e22f9c8020954b9c35",
+      "size": 406654176
+     },
+     {
+      "name": "japan.areas",
+      "sha256": "97f8287ae591ea7a365030f3d183659c34556a38e58cf5a8e4aaada3cc9b9bc8",
+      "size": 1390837
+     },
+     {
+      "name": "japan.search",
+      "sha256": "86d14c7ac67c5c97d8970685bdf287789a5884b974a3402ff2c6217d343089e6",
+      "size": 145658535
+     },
+     {
+      "name": "japan.coverage.geojson",
+      "sha256": "6216a4d5db56318ea0e39a9a8bddd9a581e54aae43062abd46591ea4af004cf3",
+      "size": 650
+     }
+    ],
+    "name": "japan.tar.zst",
+    "sha256": "3028b1dca2710b98204dce88850e244ca2d5c3e4be03ec3d401e31ea29743c0b",
+    "size": 965886458
+   },
+   "epoch": "e455c0f784416e3c",
+   "epoch_started": "2026-12-21T08:30:59Z",
+   "files": {
+    "areas": {
+     "name": "japan.areas",
+     "sha256": "97f8287ae591ea7a365030f3d183659c34556a38e58cf5a8e4aaada3cc9b9bc8",
+     "size": 1390837
+    },
+    "hxb": {
+     "name": "japan.1m.hxb",
+     "sha256": "3f979596d947b957d06df8925ffcba55f3e1b9f224920d8ca756acc5d8190efb",
+     "size": 656713855
+    },
+    "route": {
+     "name": "japan.route",
+     "sha256": "1b1eb34b9332abd0ff6059fc1da94945dd9870a1fa43a5e22f9c8020954b9c35",
+     "size": 406654176
+    },
+    "search": {
+     "name": "japan.search",
+     "sha256": "86d14c7ac67c5c97d8970685bdf287789a5884b974a3402ff2c6217d343089e6",
+     "size": 145658535
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "japan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "e455c0f784416e3c",
+ "region": "japan",
+ "schema": 1
+}
