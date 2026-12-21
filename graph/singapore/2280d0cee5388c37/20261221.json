@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:54:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "singapore.1m.hxb",
+      "sha256": "95dc2f49316b5d7315e0303783f1571a482029ddd4e79ec83a482f214a291173",
+      "size": 10125138
+     },
+     {
+      "name": "singapore.route",
+      "sha256": "c447940ca66356b2fb82a2fa20350e0f21199a5fadb63a1924dbd29d12d87807",
+      "size": 8717072
+     },
+     {
+      "name": "singapore.areas",
+      "sha256": "3294dbed8e17561cdcce008e40f9bfc9d629946d5376ef3ded847d17e07baf21",
+      "size": 25181
+     },
+     {
+      "name": "singapore.search",
+      "sha256": "90be129d0362a80088cc3d9ab57b48c47d8d06ed23bc801490a6f4d1742d5a1b",
+      "size": 8776979
+     },
+     {
+      "name": "singapore.coverage.geojson",
+      "sha256": "4ded1868e47ef8a33763c48ae958514bf796c957b66af8c3e21477f07b202a34",
+      "size": 1544
+     }
+    ],
+    "name": "singapore.tar.zst",
+    "sha256": "f117cd4f48abbe9e38aa647766d9b93e3070f605063905a310f8f60f7b83899f",
+    "size": 19130424
+   },
+   "epoch": "2280d0cee5388c37",
+   "epoch_started": "2026-12-21T08:54:33Z",
+   "files": {
+    "areas": {
+     "name": "singapore.areas",
+     "sha256": "3294dbed8e17561cdcce008e40f9bfc9d629946d5376ef3ded847d17e07baf21",
+     "size": 25181
+    },
+    "hxb": {
+     "name": "singapore.1m.hxb",
+     "sha256": "95dc2f49316b5d7315e0303783f1571a482029ddd4e79ec83a482f214a291173",
+     "size": 10125138
+    },
+    "route": {
+     "name": "singapore.route",
+     "sha256": "c447940ca66356b2fb82a2fa20350e0f21199a5fadb63a1924dbd29d12d87807",
+     "size": 8717072
+    },
+    "search": {
+     "name": "singapore.search",
+     "sha256": "90be129d0362a80088cc3d9ab57b48c47d8d06ed23bc801490a6f4d1742d5a1b",
+     "size": 8776979
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "singapore",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "2280d0cee5388c37",
+ "region": "singapore",
+ "schema": 1
+}
