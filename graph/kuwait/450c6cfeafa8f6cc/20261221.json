@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T09:02:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kuwait.1m.hxb",
+      "sha256": "a6a8759c054d22aa8f6d5ee7f50bed15b67f7b6dce3b520a3dce11e0e437a2a3",
+      "size": 4278708
+     },
+     {
+      "name": "kuwait.route",
+      "sha256": "3559f54f6d3c445fcf8de3b171a0004897cb4fdad9ef467ac511bda926271a0a",
+      "size": 3235872
+     },
+     {
+      "name": "kuwait.areas",
+      "sha256": "687473eba368b402e8e8326ad3a86c247624f551d0c801ac485665c9ce63ba14",
+      "size": 54028
+     },
+     {
+      "name": "kuwait.search",
+      "sha256": "c7ee899493d60ebaf2b03448eb4d150e5eeac67d5baad8e60d4bd3142f4be210",
+      "size": 3356127
+     },
+     {
+      "name": "kuwait.coverage.geojson",
+      "sha256": "25b7568c904b900c086306562db32c534d74486138f2cedd6ba504c0714bfb18",
+      "size": 1505
+     }
+    ],
+    "name": "kuwait.tar.zst",
+    "sha256": "340b5504dba0a7c6c79270c8b4cab2b8905f9a2d8ae63a6073a408e3d973f4f4",
+    "size": 8115707
+   },
+   "epoch": "450c6cfeafa8f6cc",
+   "epoch_started": "2026-12-21T09:02:12Z",
+   "files": {
+    "areas": {
+     "name": "kuwait.areas",
+     "sha256": "687473eba368b402e8e8326ad3a86c247624f551d0c801ac485665c9ce63ba14",
+     "size": 54028
+    },
+    "hxb": {
+     "name": "kuwait.1m.hxb",
+     "sha256": "a6a8759c054d22aa8f6d5ee7f50bed15b67f7b6dce3b520a3dce11e0e437a2a3",
+     "size": 4278708
+    },
+    "route": {
+     "name": "kuwait.route",
+     "sha256": "3559f54f6d3c445fcf8de3b171a0004897cb4fdad9ef467ac511bda926271a0a",
+     "size": 3235872
+    },
+    "search": {
+     "name": "kuwait.search",
+     "sha256": "c7ee899493d60ebaf2b03448eb4d150e5eeac67d5baad8e60d4bd3142f4be210",
+     "size": 3356127
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "kuwait",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "450c6cfeafa8f6cc",
+ "region": "kuwait",
+ "schema": 1
+}
