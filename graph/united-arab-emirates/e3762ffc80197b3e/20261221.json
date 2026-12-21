@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:46:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "united-arab-emirates.1m.hxb",
+      "sha256": "448fae2e8efebe62020b1d80fcff12b68f7480553453b030598a2ada69b0ac0b",
+      "size": 20262164
+     },
+     {
+      "name": "united-arab-emirates.route",
+      "sha256": "99b6ac585d21839cf9c73e714c793384bf97a9dff596d024bbc81781ed357b2d",
+      "size": 16077336
+     },
+     {
+      "name": "united-arab-emirates.areas",
+      "sha256": "4d2de4abde7db8d763c9002cd08767169a18a819cd44a5d95d4ecfb2e1c961e8",
+      "size": 28070
+     },
+     {
+      "name": "united-arab-emirates.search",
+      "sha256": "54ed460b6d62db651d39b0f2777414b4fb97bb71dbec9dc433a07121928cfa8f",
+      "size": 8734949
+     },
+     {
+      "name": "united-arab-emirates.coverage.geojson",
+      "sha256": "ca085c70ce5227c48b22ff81aea9905e7530947c4be8c0a7d520e84ec4a6a73f",
+      "size": 5234
+     }
+    ],
+    "name": "united-arab-emirates.tar.zst",
+    "sha256": "d01448576dd3ef5396ed5ed3f4d226f100fdb0482c1076f1148c7449dd068965",
+    "size": 34767200
+   },
+   "epoch": "e3762ffc80197b3e",
+   "epoch_started": "2026-12-21T08:46:08Z",
+   "files": {
+    "areas": {
+     "name": "united-arab-emirates.areas",
+     "sha256": "4d2de4abde7db8d763c9002cd08767169a18a819cd44a5d95d4ecfb2e1c961e8",
+     "size": 28070
+    },
+    "hxb": {
+     "name": "united-arab-emirates.1m.hxb",
+     "sha256": "448fae2e8efebe62020b1d80fcff12b68f7480553453b030598a2ada69b0ac0b",
+     "size": 20262164
+    },
+    "route": {
+     "name": "united-arab-emirates.route",
+     "sha256": "99b6ac585d21839cf9c73e714c793384bf97a9dff596d024bbc81781ed357b2d",
+     "size": 16077336
+    },
+    "search": {
+     "name": "united-arab-emirates.search",
+     "sha256": "54ed460b6d62db651d39b0f2777414b4fb97bb71dbec9dc433a07121928cfa8f",
+     "size": 8734949
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "united-arab-emirates",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "e3762ffc80197b3e",
+ "region": "united-arab-emirates",
+ "schema": 1
+}
