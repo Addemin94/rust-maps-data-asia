@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:38:46Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "israel-and-palestine.1m.hxb",
+      "sha256": "14d778c914029f1801c74501e7c0c9b25d26ba377ea014e6534a053092aff6a1",
+      "size": 33961389
+     },
+     {
+      "name": "israel-and-palestine.route",
+      "sha256": "c8959821d3402beeb15b786bacd20f7801a2b0d689a7de4de3f726f8412f2d72",
+      "size": 18196752
+     },
+     {
+      "name": "israel-and-palestine.areas",
+      "sha256": "456438a486b9cc730cfe941fb3fce9cfd14e2e03b7e7151ebfcc20e34b8a7ac8",
+      "size": 49956
+     },
+     {
+      "name": "israel-and-palestine.search",
+      "sha256": "0d8ca9ca5128df925671aec2cdc281f9e3c0d0f01a90f0c75fb602c37d96794e",
+      "size": 12377659
+     },
+     {
+      "name": "israel-and-palestine.coverage.geojson",
+      "sha256": "4ea60d520003d9d96c1ff18c8463f85bad930ded39c189134f8ddf7642abb4d4",
+      "size": 789
+     }
+    ],
+    "name": "israel-and-palestine.tar.zst",
+    "sha256": "115df7af5f0b6704e97fd743f482067f2d831d189b9596871812977977aae3f6",
+    "size": 50951414
+   },
+   "epoch": "e6cb01d99ccfe128",
+   "epoch_started": "2026-12-21T08:38:46Z",
+   "files": {
+    "areas": {
+     "name": "israel-and-palestine.areas",
+     "sha256": "456438a486b9cc730cfe941fb3fce9cfd14e2e03b7e7151ebfcc20e34b8a7ac8",
+     "size": 49956
+    },
+    "hxb": {
+     "name": "israel-and-palestine.1m.hxb",
+     "sha256": "14d778c914029f1801c74501e7c0c9b25d26ba377ea014e6534a053092aff6a1",
+     "size": 33961389
+    },
+    "route": {
+     "name": "israel-and-palestine.route",
+     "sha256": "c8959821d3402beeb15b786bacd20f7801a2b0d689a7de4de3f726f8412f2d72",
+     "size": 18196752
+    },
+    "search": {
+     "name": "israel-and-palestine.search",
+     "sha256": "0d8ca9ca5128df925671aec2cdc281f9e3c0d0f01a90f0c75fb602c37d96794e",
+     "size": 12377659
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "israel-and-palestine",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "e6cb01d99ccfe128",
+ "region": "israel-and-palestine",
+ "schema": 1
+}
