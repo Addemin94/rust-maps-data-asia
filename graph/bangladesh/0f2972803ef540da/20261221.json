@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:26:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bangladesh.1m.hxb",
+      "sha256": "738fd5e29038bdfdd4ee5a80d79e8e9ae351ee3d0d8b930b482af0bdc2d18510",
+      "size": 89358692
+     },
+     {
+      "name": "bangladesh.route",
+      "sha256": "0abd8a117f44c0f1f71642ad4e9f8ad167d8cc06abf308f6fc70605a81cc13da",
+      "size": 16529328
+     },
+     {
+      "name": "bangladesh.areas",
+      "sha256": "8a85c1bacdba5083cfbd9eefec4262d281c89ff70d9d0f2e73d0f027bd5002cc",
+      "size": 82966
+     },
+     {
+      "name": "bangladesh.search",
+      "sha256": "3252eb6c94410ef3eafb2ba841181e45a4c0ff6f01d40b423ae6bfaf5de728e8",
+      "size": 11860250
+     },
+     {
+      "name": "bangladesh.coverage.geojson",
+      "sha256": "81dfdad7506efd324864dec20c7d7b93d4ef500f87e38ac632db5324bfada87f",
+      "size": 47827
+     }
+    ],
+    "name": "bangladesh.tar.zst",
+    "sha256": "f2d5ac4ee4318c37a3ca21e858bd1e084b591a476e27af2e0c4be5d84c32ef62",
+    "size": 104237416
+   },
+   "epoch": "0f2972803ef540da",
+   "epoch_started": "2026-12-21T08:26:31Z",
+   "files": {
+    "areas": {
+     "name": "bangladesh.areas",
+     "sha256": "8a85c1bacdba5083cfbd9eefec4262d281c89ff70d9d0f2e73d0f027bd5002cc",
+     "size": 82966
+    },
+    "hxb": {
+     "name": "bangladesh.1m.hxb",
+     "sha256": "738fd5e29038bdfdd4ee5a80d79e8e9ae351ee3d0d8b930b482af0bdc2d18510",
+     "size": 89358692
+    },
+    "route": {
+     "name": "bangladesh.route",
+     "sha256": "0abd8a117f44c0f1f71642ad4e9f8ad167d8cc06abf308f6fc70605a81cc13da",
+     "size": 16529328
+    },
+    "search": {
+     "name": "bangladesh.search",
+     "sha256": "3252eb6c94410ef3eafb2ba841181e45a4c0ff6f01d40b423ae6bfaf5de728e8",
+     "size": 11860250
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "bangladesh",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "0f2972803ef540da",
+ "region": "bangladesh",
+ "schema": 1
+}
