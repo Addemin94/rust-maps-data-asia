@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1500Z",
+   "built": "2026-12-21T15:29:35Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-volga.1m.hxb",
+      "sha256": "47b3f529932ded7014b0b903cbe5fcc99e6bea61e284cf4aa0c603317a23a8d8",
+      "size": 212110300
+     },
+     {
+      "name": "russia-volga.route",
+      "sha256": "c7d121e6a7fa91d597789920b7d6ce1aecb4df9478339546e2342a35b87c6a1f",
+      "size": 62564920
+     },
+     {
+      "name": "russia-volga.areas",
+      "sha256": "089003092b4b7f5d120411ad32723032521028f667b546625524198044d6034e",
+      "size": 355563
+     },
+     {
+      "name": "russia-volga.search",
+      "sha256": "286df8e4e1c333397c473dd018bbd7461555899928c19eebf8ea05728e888d18",
+      "size": 66649756
+     },
+     {
+      "name": "russia-volga.coverage.geojson",
+      "sha256": "efed318de3a96a78ec71364c2d42b3e5a45255ce41aa3dbbd0ccb99ee733984a",
+      "size": 7581
+     }
+    ],
+    "name": "russia-volga.tar.zst",
+    "sha256": "070b4e3fc46fa99b700f274c320637928ffb45423ffed3e035498f3ba20005e6",
+    "size": 290303280
+   },
+   "epoch": "8f41e1b81f8f482a",
+   "epoch_started": "2026-12-21T15:29:35Z",
+   "files": {
+    "areas": {
+     "name": "russia-volga.areas",
+     "sha256": "089003092b4b7f5d120411ad32723032521028f667b546625524198044d6034e",
+     "size": 355563
+    },
+    "hxb": {
+     "name": "russia-volga.1m.hxb",
+     "sha256": "47b3f529932ded7014b0b903cbe5fcc99e6bea61e284cf4aa0c603317a23a8d8",
+     "size": 212110300
+    },
+    "route": {
+     "name": "russia-volga.route",
+     "sha256": "c7d121e6a7fa91d597789920b7d6ce1aecb4df9478339546e2342a35b87c6a1f",
+     "size": 62564920
+    },
+    "search": {
+     "name": "russia-volga.search",
+     "sha256": "286df8e4e1c333397c473dd018bbd7461555899928c19eebf8ea05728e888d18",
+     "size": 66649756
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "russia-volga",
+   "release": "data-2026-12-21-r50832929663",
+   "sequenceNumber": 125120,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T15:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "8f41e1b81f8f482a",
+ "region": "russia-volga",
+ "schema": 1
+}
