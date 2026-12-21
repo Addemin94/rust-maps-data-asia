@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:45:01Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saudi-arabia.1m.hxb",
+      "sha256": "864ebcca1806ed5083f2f6bfb4aaa946a9df590f5600eed1c8391f0ef9cedd50",
+      "size": 32537809
+     },
+     {
+      "name": "saudi-arabia.route",
+      "sha256": "aabfe862b0a816d8a2ebe913995db087b2b882e85a6deeeb2aaa40cece9d8c22",
+      "size": 28021864
+     },
+     {
+      "name": "saudi-arabia.areas",
+      "sha256": "5c16256f70ab7e9f4fecd9592e6b0f4217458e1871275c8827d3a594cd232182",
+      "size": 124423
+     },
+     {
+      "name": "saudi-arabia.search",
+      "sha256": "fe1d6ee22666bc6d52e4e3c01898027472abde6076fb5e71e8096f5b62397227",
+      "size": 9818448
+     },
+     {
+      "name": "saudi-arabia.coverage.geojson",
+      "sha256": "d984a780802cfb641e2fbb178c523dcf2ec5648d5beae4cc992393dcf9558e41",
+      "size": 4649
+     }
+    ],
+    "name": "saudi-arabia.tar.zst",
+    "sha256": "73c051cb8963eb979fc9a6bc03ae1242a588d416f1e17b6ea1bf0b581dc3f12c",
+    "size": 54380974
+   },
+   "epoch": "f96f899164748804",
+   "epoch_started": "2026-12-21T08:45:01Z",
+   "files": {
+    "areas": {
+     "name": "saudi-arabia.areas",
+     "sha256": "5c16256f70ab7e9f4fecd9592e6b0f4217458e1871275c8827d3a594cd232182",
+     "size": 124423
+    },
+    "hxb": {
+     "name": "saudi-arabia.1m.hxb",
+     "sha256": "864ebcca1806ed5083f2f6bfb4aaa946a9df590f5600eed1c8391f0ef9cedd50",
+     "size": 32537809
+    },
+    "route": {
+     "name": "saudi-arabia.route",
+     "sha256": "aabfe862b0a816d8a2ebe913995db087b2b882e85a6deeeb2aaa40cece9d8c22",
+     "size": 28021864
+    },
+    "search": {
+     "name": "saudi-arabia.search",
+     "sha256": "fe1d6ee22666bc6d52e4e3c01898027472abde6076fb5e71e8096f5b62397227",
+     "size": 9818448
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "saudi-arabia",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "f96f899164748804",
+ "region": "saudi-arabia",
+ "schema": 1
+}
