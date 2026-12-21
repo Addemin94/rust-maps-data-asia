@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:28:41Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "india.1m.hxb",
+      "sha256": "ed91798c6f0b7ed6014c5d65e138ee933ebe1064fe5f4b4525c239adcb06ce39",
+      "size": 458947271
+     },
+     {
+      "name": "india.route",
+      "sha256": "6d865f49f9c1bdd7046ffe0b796eb74a4c976b48567e111f6ed0913434aaefd6",
+      "size": 392028032
+     },
+     {
+      "name": "india.areas",
+      "sha256": "4f77bff33695a89f2cbf9637e648cb80c565ea67ddf92d9ef32fb7c858c1be09",
+      "size": 3127853
+     },
+     {
+      "name": "india.search",
+      "sha256": "4071d0d949487c38a84df974bfef3396976a597c1e885c8261ca8d30d92e32af",
+      "size": 101407613
+     },
+     {
+      "name": "india.coverage.geojson",
+      "sha256": "140bde1cb9de47460b1a6a1efa7ee9a9b878cc667bbcb4f313e6d86d475b6b3b",
+      "size": 24779
+     }
+    ],
+    "name": "india.tar.zst",
+    "sha256": "85ab8ca313aa029e69f065c6a5d5e0fdb84a62a6ab1bc2149b675a511335c7da",
+    "size": 739759643
+   },
+   "epoch": "f234b46da55b1a86",
+   "epoch_started": "2026-12-21T08:28:41Z",
+   "files": {
+    "areas": {
+     "name": "india.areas",
+     "sha256": "4f77bff33695a89f2cbf9637e648cb80c565ea67ddf92d9ef32fb7c858c1be09",
+     "size": 3127853
+    },
+    "hxb": {
+     "name": "india.1m.hxb",
+     "sha256": "ed91798c6f0b7ed6014c5d65e138ee933ebe1064fe5f4b4525c239adcb06ce39",
+     "size": 458947271
+    },
+    "route": {
+     "name": "india.route",
+     "sha256": "6d865f49f9c1bdd7046ffe0b796eb74a4c976b48567e111f6ed0913434aaefd6",
+     "size": 392028032
+    },
+    "search": {
+     "name": "india.search",
+     "sha256": "4071d0d949487c38a84df974bfef3396976a597c1e885c8261ca8d30d92e32af",
+     "size": 101407613
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "india",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "f234b46da55b1a86",
+ "region": "india",
+ "schema": 1
+}
