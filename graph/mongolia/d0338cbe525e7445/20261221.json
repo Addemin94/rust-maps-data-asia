@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:47:46Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mongolia.1m.hxb",
+      "sha256": "5e67692c68c6e4904c5183c2e1e4d11b5b223d8f4a07eb221c17a49bfc40d47c",
+      "size": 16003235
+     },
+     {
+      "name": "mongolia.route",
+      "sha256": "0054c7f68b367c35d019887b032fb10e00315561a22ef0d1d252477c5643d27a",
+      "size": 3595440
+     },
+     {
+      "name": "mongolia.areas",
+      "sha256": "11123d1524c6a26f7e9d7be45074e9bb4ac7d11c5f8afb1c4d92c93c439ae76c",
+      "size": 23824
+     },
+     {
+      "name": "mongolia.search",
+      "sha256": "f2a6b8c8adae2179c151b91ab6021eb68d9b5254719dffb75bc580a0579f7031",
+      "size": 2016765
+     },
+     {
+      "name": "mongolia.coverage.geojson",
+      "sha256": "f5d2982fd8b13a75f42ba7035ae146529a07131f46c75431a26df89f406dad7e",
+      "size": 48701
+     }
+    ],
+    "name": "mongolia.tar.zst",
+    "sha256": "9aab206d0ebef05faac507ea1c16c6749b6f9f54b401502adb4106c3e90b3a28",
+    "size": 19389778
+   },
+   "epoch": "d0338cbe525e7445",
+   "epoch_started": "2026-12-21T08:47:46Z",
+   "files": {
+    "areas": {
+     "name": "mongolia.areas",
+     "sha256": "11123d1524c6a26f7e9d7be45074e9bb4ac7d11c5f8afb1c4d92c93c439ae76c",
+     "size": 23824
+    },
+    "hxb": {
+     "name": "mongolia.1m.hxb",
+     "sha256": "5e67692c68c6e4904c5183c2e1e4d11b5b223d8f4a07eb221c17a49bfc40d47c",
+     "size": 16003235
+    },
+    "route": {
+     "name": "mongolia.route",
+     "sha256": "0054c7f68b367c35d019887b032fb10e00315561a22ef0d1d252477c5643d27a",
+     "size": 3595440
+    },
+    "search": {
+     "name": "mongolia.search",
+     "sha256": "f2a6b8c8adae2179c151b91ab6021eb68d9b5254719dffb75bc580a0579f7031",
+     "size": 2016765
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mongolia",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d0338cbe525e7445",
+ "region": "mongolia",
+ "schema": 1
+}
