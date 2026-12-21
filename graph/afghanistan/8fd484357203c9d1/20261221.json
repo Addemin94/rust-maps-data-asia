@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:42:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "afghanistan.1m.hxb",
+      "sha256": "d463ed27dab67ec44bfb78e09af7d0ac222d76d8f178c0ce3a6c13f50aeabd33",
+      "size": 30270185
+     },
+     {
+      "name": "afghanistan.route",
+      "sha256": "de0185170bb5a3162c47dc496ff71d7eac262e3a2f4f601a603f3fa2d3585680",
+      "size": 8785072
+     },
+     {
+      "name": "afghanistan.areas",
+      "sha256": "2a22ed539c5eceb332e35a1e7b21462889b68e8353701964d62e0023b821792b",
+      "size": 33935
+     },
+     {
+      "name": "afghanistan.search",
+      "sha256": "ceabddca35474cadf6809d1bb33a2015ce65023d0043e93be0ee46e0205c32d4",
+      "size": 1887761
+     },
+     {
+      "name": "afghanistan.coverage.geojson",
+      "sha256": "e2ac75f69095e32310d8b9b99076c1d85715f22655b5872ba9519efc44afebd2",
+      "size": 9559
+     }
+    ],
+    "name": "afghanistan.tar.zst",
+    "sha256": "88d4c9f89d5a2bfa1757b17a6be34d8971d2e53ab4f609caac032dbb83f4d34c",
+    "size": 37271631
+   },
+   "epoch": "8fd484357203c9d1",
+   "epoch_started": "2026-12-21T08:42:58Z",
+   "files": {
+    "areas": {
+     "name": "afghanistan.areas",
+     "sha256": "2a22ed539c5eceb332e35a1e7b21462889b68e8353701964d62e0023b821792b",
+     "size": 33935
+    },
+    "hxb": {
+     "name": "afghanistan.1m.hxb",
+     "sha256": "d463ed27dab67ec44bfb78e09af7d0ac222d76d8f178c0ce3a6c13f50aeabd33",
+     "size": 30270185
+    },
+    "route": {
+     "name": "afghanistan.route",
+     "sha256": "de0185170bb5a3162c47dc496ff71d7eac262e3a2f4f601a603f3fa2d3585680",
+     "size": 8785072
+    },
+    "search": {
+     "name": "afghanistan.search",
+     "sha256": "ceabddca35474cadf6809d1bb33a2015ce65023d0043e93be0ee46e0205c32d4",
+     "size": 1887761
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "afghanistan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "8fd484357203c9d1",
+ "region": "afghanistan",
+ "schema": 1
+}
