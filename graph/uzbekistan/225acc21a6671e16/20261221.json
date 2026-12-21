@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:40:23Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "uzbekistan.1m.hxb",
+      "sha256": "ca054bfa436da6dbd08855471fd7585554805f400606de158f125dc75385bb46",
+      "size": 36167624
+     },
+     {
+      "name": "uzbekistan.route",
+      "sha256": "37dd53299954b05303be2b70b8e8e0a3b3354c38403d1ef5ffb144813d96f027",
+      "size": 19706368
+     },
+     {
+      "name": "uzbekistan.areas",
+      "sha256": "07f98cade5a0bef3724ae14246dcb4d0827223608f486e3636c03ccb4f07f847",
+      "size": 57910
+     },
+     {
+      "name": "uzbekistan.search",
+      "sha256": "ca80dd0c614cbc57571c3aa69a710631ee632a85c5fe9ee8fc36fc3fc5c1ccfa",
+      "size": 13229231
+     },
+     {
+      "name": "uzbekistan.coverage.geojson",
+      "sha256": "d6adf8a7e31326408dae523276f064c2b11b810d88baad7f62f0457b2999d24d",
+      "size": 47862
+     }
+    ],
+    "name": "uzbekistan.tar.zst",
+    "sha256": "6cf2786103e3dc3c5d5ebc2590bf8ca308f5bdbb5986efff62a01b6c751464a1",
+    "size": 53938958
+   },
+   "epoch": "225acc21a6671e16",
+   "epoch_started": "2026-12-21T08:40:23Z",
+   "files": {
+    "areas": {
+     "name": "uzbekistan.areas",
+     "sha256": "07f98cade5a0bef3724ae14246dcb4d0827223608f486e3636c03ccb4f07f847",
+     "size": 57910
+    },
+    "hxb": {
+     "name": "uzbekistan.1m.hxb",
+     "sha256": "ca054bfa436da6dbd08855471fd7585554805f400606de158f125dc75385bb46",
+     "size": 36167624
+    },
+    "route": {
+     "name": "uzbekistan.route",
+     "sha256": "37dd53299954b05303be2b70b8e8e0a3b3354c38403d1ef5ffb144813d96f027",
+     "size": 19706368
+    },
+    "search": {
+     "name": "uzbekistan.search",
+     "sha256": "ca80dd0c614cbc57571c3aa69a710631ee632a85c5fe9ee8fc36fc3fc5c1ccfa",
+     "size": 13229231
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "uzbekistan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "225acc21a6671e16",
+ "region": "uzbekistan",
+ "schema": 1
+}
