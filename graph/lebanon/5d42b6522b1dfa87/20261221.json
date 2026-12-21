@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:52:00Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "lebanon.1m.hxb",
+      "sha256": "77c9a6f3963273f9566dcad6d40c04124e619fd64f30faffffb9e619be1c5120",
+      "size": 11199699
+     },
+     {
+      "name": "lebanon.route",
+      "sha256": "94574e14364dba1d0bbd0db002ad6947fd78727039fdb2f1e62f4fd4b4ba62f9",
+      "size": 4224720
+     },
+     {
+      "name": "lebanon.areas",
+      "sha256": "7e21337bb6e5b1f6ab7acc207988cf3a98384de30e68c161dce6d3d06ecdc131",
+      "size": 64294
+     },
+     {
+      "name": "lebanon.search",
+      "sha256": "61b66e1894b3d143ced7945450dc8dd97a6151040c51244777f7b91c10375d8f",
+      "size": 2056425
+     },
+     {
+      "name": "lebanon.coverage.geojson",
+      "sha256": "6c7082c22874d8985ce659e7d18eb73ed7ca00a60ce11eaa89a98fcd92ee313c",
+      "size": 5417
+     }
+    ],
+    "name": "lebanon.tar.zst",
+    "sha256": "c376081cc5596469a57620342d90cc6605a46279666b720401b02fb4f28f200e",
+    "size": 15270496
+   },
+   "epoch": "5d42b6522b1dfa87",
+   "epoch_started": "2026-12-21T08:52:00Z",
+   "files": {
+    "areas": {
+     "name": "lebanon.areas",
+     "sha256": "7e21337bb6e5b1f6ab7acc207988cf3a98384de30e68c161dce6d3d06ecdc131",
+     "size": 64294
+    },
+    "hxb": {
+     "name": "lebanon.1m.hxb",
+     "sha256": "77c9a6f3963273f9566dcad6d40c04124e619fd64f30faffffb9e619be1c5120",
+     "size": 11199699
+    },
+    "route": {
+     "name": "lebanon.route",
+     "sha256": "94574e14364dba1d0bbd0db002ad6947fd78727039fdb2f1e62f4fd4b4ba62f9",
+     "size": 4224720
+    },
+    "search": {
+     "name": "lebanon.search",
+     "sha256": "61b66e1894b3d143ced7945450dc8dd97a6151040c51244777f7b91c10375d8f",
+     "size": 2056425
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "lebanon",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "5d42b6522b1dfa87",
+ "region": "lebanon",
+ "schema": 1
+}
