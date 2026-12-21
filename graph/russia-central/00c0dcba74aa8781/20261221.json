@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1500Z",
+   "built": "2026-12-21T15:30:26Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-central.1m.hxb",
+      "sha256": "e15dcc8ab7f3155ea3c7741ffe52ff0ce92bed3e8ac2dda70a7ef9ff752635dc",
+      "size": 238387653
+     },
+     {
+      "name": "russia-central.route",
+      "sha256": "1b3bced37d5aff55ccf98d63c8266558e00a70d53aa75a800c10b1b2a191168d",
+      "size": 84087200
+     },
+     {
+      "name": "russia-central.areas",
+      "sha256": "015ae50eb873bf9d41b1b2f0ab201d2ab3269d74214c283d83e9f650f49ca4ca",
+      "size": 325741
+     },
+     {
+      "name": "russia-central.search",
+      "sha256": "708b91b20d315eb097f0f7353793b2e201e0ecdd21ae5055f8ff24ec2d97cd95",
+      "size": 74300400
+     },
+     {
+      "name": "russia-central.coverage.geojson",
+      "sha256": "b70f0a167c4c76157de91fba66f88500b231a2e05bd86811052d64af1d35b327",
+      "size": 7081
+     }
+    ],
+    "name": "russia-central.tar.zst",
+    "sha256": "53e1fb09576485182937b43ae1ac8c067aab59585bcab880538da6b781d1f6ad",
+    "size": 330320616
+   },
+   "epoch": "00c0dcba74aa8781",
+   "epoch_started": "2026-12-21T15:30:26Z",
+   "files": {
+    "areas": {
+     "name": "russia-central.areas",
+     "sha256": "015ae50eb873bf9d41b1b2f0ab201d2ab3269d74214c283d83e9f650f49ca4ca",
+     "size": 325741
+    },
+    "hxb": {
+     "name": "russia-central.1m.hxb",
+     "sha256": "e15dcc8ab7f3155ea3c7741ffe52ff0ce92bed3e8ac2dda70a7ef9ff752635dc",
+     "size": 238387653
+    },
+    "route": {
+     "name": "russia-central.route",
+     "sha256": "1b3bced37d5aff55ccf98d63c8266558e00a70d53aa75a800c10b1b2a191168d",
+     "size": 84087200
+    },
+    "search": {
+     "name": "russia-central.search",
+     "sha256": "708b91b20d315eb097f0f7353793b2e201e0ecdd21ae5055f8ff24ec2d97cd95",
+     "size": 74300400
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "russia-central",
+   "release": "data-2026-12-21-r50832929663",
+   "sequenceNumber": 125120,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T15:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "00c0dcba74aa8781",
+ "region": "russia-central",
+ "schema": 1
+}
