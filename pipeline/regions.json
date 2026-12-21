@@ -420,6 +420,89 @@
       "tolerance": 1
     },
     {
+      "id": "russia-central",
+      "osmfr": "russia/central_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          55.7558,
+          37.6173
+        ],
+        "to": [
+          55.9825,
+          37.1814
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "russia-far-eastern",
+      "osmfr": "russia/far_eastern_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "russia-north-caucasian",
+      "osmfr": "russia/north_caucasian_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "russia-northwestern",
+      "osmfr": "russia/northwestern_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "russia-siberian",
+      "osmfr": "russia/siberian_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "russia-southern",
+      "osmfr": "russia/southern_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "russia-ural",
+      "osmfr": "russia/ural_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "russia-volga",
+      "osmfr": "russia/volga_federal_district",
+      "sources": [
+        "openstreetmap.fr"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
       "id": "saudi-arabia",
       "osmfr_parent": "asia",
       "poly": "pipeline/polys/saudi-arabia.geojson",
