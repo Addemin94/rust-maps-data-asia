@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:54:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cambodia.1m.hxb",
+      "sha256": "1800661967b1968d8bd4635eb6ca4fdb95615dc2cea4cba14781bc359e34cbf6",
+      "size": 11180271
+     },
+     {
+      "name": "cambodia.route",
+      "sha256": "34bda3d91faa74f3030867fd26c3f73bf95691376b9814b4d878a7c8b6194e5b",
+      "size": 7339936
+     },
+     {
+      "name": "cambodia.areas",
+      "sha256": "2e94089e76a65047f35a9552694cd68ed39e51dddc1fa3eaf3dec86077cb9f5e",
+      "size": 22138
+     },
+     {
+      "name": "cambodia.search",
+      "sha256": "3606aa7b60df5dface23790d5f6d90301395dfc738eef7fb09f168214c6d2c76",
+      "size": 2330236
+     },
+     {
+      "name": "cambodia.coverage.geojson",
+      "sha256": "03d26480c402626ba66c3ed254facf7fa3f891f3e2cce78013a9a5dc00c79d51",
+      "size": 10936
+     }
+    ],
+    "name": "cambodia.tar.zst",
+    "sha256": "042cb34ef58fdec01620749a87da4a6a26a69cf1fd627b12d7d5392c3269605c",
+    "size": 17216383
+   },
+   "epoch": "9bb9588b762369d8",
+   "epoch_started": "2026-12-21T08:54:55Z",
+   "files": {
+    "areas": {
+     "name": "cambodia.areas",
+     "sha256": "2e94089e76a65047f35a9552694cd68ed39e51dddc1fa3eaf3dec86077cb9f5e",
+     "size": 22138
+    },
+    "hxb": {
+     "name": "cambodia.1m.hxb",
+     "sha256": "1800661967b1968d8bd4635eb6ca4fdb95615dc2cea4cba14781bc359e34cbf6",
+     "size": 11180271
+    },
+    "route": {
+     "name": "cambodia.route",
+     "sha256": "34bda3d91faa74f3030867fd26c3f73bf95691376b9814b4d878a7c8b6194e5b",
+     "size": 7339936
+    },
+    "search": {
+     "name": "cambodia.search",
+     "sha256": "3606aa7b60df5dface23790d5f6d90301395dfc738eef7fb09f168214c6d2c76",
+     "size": 2330236
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "cambodia",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "9bb9588b762369d8",
+ "region": "cambodia",
+ "schema": 1
+}
