@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:47:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "syria.1m.hxb",
+      "sha256": "690d25ad3609bf36b54a4266cab12893d08689dd36cba56705bc2a6edcfbbc19",
+      "size": 22129438
+     },
+     {
+      "name": "syria.route",
+      "sha256": "bc7cd1ba9cdfa411c217cda62e1be0a5ae3f72268ca8d6438b326d13b8e4a56b",
+      "size": 11464120
+     },
+     {
+      "name": "syria.areas",
+      "sha256": "b0fecd05e4ea5ceec62b78516b5ec582107727cc1b88166e472e6263edc6dcef",
+      "size": 34037
+     },
+     {
+      "name": "syria.search",
+      "sha256": "7c95c54b064e0f66ef036ed3595a1bd7eabfc9dba8830a53bf49afd0c03105f9",
+      "size": 4097845
+     },
+     {
+      "name": "syria.coverage.geojson",
+      "sha256": "080e3ae88282d82bc25ddabe6e337dd33dfc141028a6cc979ff599b9623c1b53",
+      "size": 47681
+     }
+    ],
+    "name": "syria.tar.zst",
+    "sha256": "ed3af0959c70fcc7214226d26e81c076901e273a31b33cdaeccb4e466ce3aa8c",
+    "size": 31986827
+   },
+   "epoch": "44a970047dccdb60",
+   "epoch_started": "2026-12-21T08:47:12Z",
+   "files": {
+    "areas": {
+     "name": "syria.areas",
+     "sha256": "b0fecd05e4ea5ceec62b78516b5ec582107727cc1b88166e472e6263edc6dcef",
+     "size": 34037
+    },
+    "hxb": {
+     "name": "syria.1m.hxb",
+     "sha256": "690d25ad3609bf36b54a4266cab12893d08689dd36cba56705bc2a6edcfbbc19",
+     "size": 22129438
+    },
+    "route": {
+     "name": "syria.route",
+     "sha256": "bc7cd1ba9cdfa411c217cda62e1be0a5ae3f72268ca8d6438b326d13b8e4a56b",
+     "size": 11464120
+    },
+    "search": {
+     "name": "syria.search",
+     "sha256": "7c95c54b064e0f66ef036ed3595a1bd7eabfc9dba8830a53bf49afd0c03105f9",
+     "size": 4097845
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "syria",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "44a970047dccdb60",
+ "region": "syria",
+ "schema": 1
+}
