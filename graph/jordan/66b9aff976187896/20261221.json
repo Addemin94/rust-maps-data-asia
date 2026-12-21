@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:58:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "jordan.1m.hxb",
+      "sha256": "1189c231c30a275d63d200d78a89be9974a29f8da73a377393f4180f563c6497",
+      "size": 7277281
+     },
+     {
+      "name": "jordan.route",
+      "sha256": "e94aa693445797208c843d3a757e2239d30728801429eddc54d90f337c446963",
+      "size": 5783328
+     },
+     {
+      "name": "jordan.areas",
+      "sha256": "02a790178c8b85dee10aec2e6537d369eb696034ab467128d94a714e1aed4f3a",
+      "size": 10032
+     },
+     {
+      "name": "jordan.search",
+      "sha256": "22b80b0296ecdb41df023737604f78bae7cae6077bf47d969ab5b73756af429e",
+      "size": 2513141
+     },
+     {
+      "name": "jordan.coverage.geojson",
+      "sha256": "bf5fb45114e36b14d9baa433b386a138fbcc27ce3a9b36c4d8099b9f70da8a58",
+      "size": 47976
+     }
+    ],
+    "name": "jordan.tar.zst",
+    "sha256": "32f186ba1eab504da8e1f3f28e10f630fd5daea0281a48edda74307e40b2414b",
+    "size": 12429019
+   },
+   "epoch": "66b9aff976187896",
+   "epoch_started": "2026-12-21T08:58:52Z",
+   "files": {
+    "areas": {
+     "name": "jordan.areas",
+     "sha256": "02a790178c8b85dee10aec2e6537d369eb696034ab467128d94a714e1aed4f3a",
+     "size": 10032
+    },
+    "hxb": {
+     "name": "jordan.1m.hxb",
+     "sha256": "1189c231c30a275d63d200d78a89be9974a29f8da73a377393f4180f563c6497",
+     "size": 7277281
+    },
+    "route": {
+     "name": "jordan.route",
+     "sha256": "e94aa693445797208c843d3a757e2239d30728801429eddc54d90f337c446963",
+     "size": 5783328
+    },
+    "search": {
+     "name": "jordan.search",
+     "sha256": "22b80b0296ecdb41df023737604f78bae7cae6077bf47d969ab5b73756af429e",
+     "size": 2513141
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "jordan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "66b9aff976187896",
+ "region": "jordan",
+ "schema": 1
+}
