@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:28:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "china.1m.hxb",
+      "sha256": "18dd18f6a08ec34c20473b38ab3e5eb70256133aebb7da9de617ab99b9a33e71",
+      "size": 523128418
+     },
+     {
+      "name": "china.route",
+      "sha256": "5108f0b56d8a38254ffb4a047455e803fbc4ac735aeba97cb2c553cbbaa820d6",
+      "size": 331470488
+     },
+     {
+      "name": "china.areas",
+      "sha256": "f1623ab404e3d1b12881df72aa9193ace829c4c61afa96f9358b0ea6aa2f31c9",
+      "size": 2035402
+     },
+     {
+      "name": "china.search",
+      "sha256": "87a4379c2ed16d4c6b3243e1c82f7e03a2bc57c6bad57e19f9dded6675d25333",
+      "size": 135957226
+     },
+     {
+      "name": "china.coverage.geojson",
+      "sha256": "beff0c5fbb6bdf52eae00003892997629389d0ebc22fc5ef0f9b3066f8615cb8",
+      "size": 6773
+     }
+    ],
+    "name": "china.tar.zst",
+    "sha256": "3fee12b97f5747db84e613c13e4e57c954feeb457ffc012bc6a5d85185a112d6",
+    "size": 784402758
+   },
+   "epoch": "4cfeef61eb6e1ba0",
+   "epoch_started": "2026-12-21T08:28:52Z",
+   "files": {
+    "areas": {
+     "name": "china.areas",
+     "sha256": "f1623ab404e3d1b12881df72aa9193ace829c4c61afa96f9358b0ea6aa2f31c9",
+     "size": 2035402
+    },
+    "hxb": {
+     "name": "china.1m.hxb",
+     "sha256": "18dd18f6a08ec34c20473b38ab3e5eb70256133aebb7da9de617ab99b9a33e71",
+     "size": 523128418
+    },
+    "route": {
+     "name": "china.route",
+     "sha256": "5108f0b56d8a38254ffb4a047455e803fbc4ac735aeba97cb2c553cbbaa820d6",
+     "size": 331470488
+    },
+    "search": {
+     "name": "china.search",
+     "sha256": "87a4379c2ed16d4c6b3243e1c82f7e03a2bc57c6bad57e19f9dded6675d25333",
+     "size": 135957226
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "china",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "4cfeef61eb6e1ba0",
+ "region": "china",
+ "schema": 1
+}
