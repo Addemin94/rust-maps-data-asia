@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:55:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tajikistan.1m.hxb",
+      "sha256": "12dd2b41ca4cf2839e0e77a44cada712cbf7a76a9674c0150503d2d3f428c35c",
+      "size": 13307002
+     },
+     {
+      "name": "tajikistan.route",
+      "sha256": "9ebb8775289f43912e7ba329e1a0098a2f1e29abb884a41e882c27c06229dfc5",
+      "size": 3951416
+     },
+     {
+      "name": "tajikistan.areas",
+      "sha256": "7ce11022993126844e6183473bcef4a2ea5de77545f1bf3c1604b3c97f2d27c2",
+      "size": 10562
+     },
+     {
+      "name": "tajikistan.search",
+      "sha256": "9a51ee62d3d408f291ce7bccd7488472b227e89c2383e7832d1c67cf7470c7e3",
+      "size": 1986516
+     },
+     {
+      "name": "tajikistan.coverage.geojson",
+      "sha256": "fde29c387cb7f663be7e0a1f84373037a1b74f3f76d353c614385151ff9c62a5",
+      "size": 47980
+     }
+    ],
+    "name": "tajikistan.tar.zst",
+    "sha256": "d592741c55c0dda0a9c080151eba28db4ad4d8876f9bdf69151b6833ab0543b6",
+    "size": 16887346
+   },
+   "epoch": "3627ebd4cd00e16f",
+   "epoch_started": "2026-12-21T08:55:24Z",
+   "files": {
+    "areas": {
+     "name": "tajikistan.areas",
+     "sha256": "7ce11022993126844e6183473bcef4a2ea5de77545f1bf3c1604b3c97f2d27c2",
+     "size": 10562
+    },
+    "hxb": {
+     "name": "tajikistan.1m.hxb",
+     "sha256": "12dd2b41ca4cf2839e0e77a44cada712cbf7a76a9674c0150503d2d3f428c35c",
+     "size": 13307002
+    },
+    "route": {
+     "name": "tajikistan.route",
+     "sha256": "9ebb8775289f43912e7ba329e1a0098a2f1e29abb884a41e882c27c06229dfc5",
+     "size": 3951416
+    },
+    "search": {
+     "name": "tajikistan.search",
+     "sha256": "9a51ee62d3d408f291ce7bccd7488472b227e89c2383e7832d1c67cf7470c7e3",
+     "size": 1986516
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "tajikistan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "3627ebd4cd00e16f",
+ "region": "tajikistan",
+ "schema": 1
+}
