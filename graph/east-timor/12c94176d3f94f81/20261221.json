@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T09:01:05Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "east-timor.1m.hxb",
+      "sha256": "d40ca64182f593df0a73e8e974b106ba2ecdcd060465726dcc890288f6be072a",
+      "size": 4607719
+     },
+     {
+      "name": "east-timor.route",
+      "sha256": "3780e95a9103006b7b99a91037500cf62b5504bd4f1077ddcfd0b88e17ac6dee",
+      "size": 428448
+     },
+     {
+      "name": "east-timor.areas",
+      "sha256": "7764f018ff2425a84708de13094f2b5c12a611fa2772f90ef1f4cb503f27be8b",
+      "size": 6212
+     },
+     {
+      "name": "east-timor.search",
+      "sha256": "803fd1586fdf300a3a9ee38d1a939f98c489bc88aafe919ba9ef6ecd4f3b4f25",
+      "size": 608046
+     },
+     {
+      "name": "east-timor.coverage.geojson",
+      "sha256": "2742d0cfe16e5287edb9990c9c1a2f9fedae813cac27e97b8aacdc56563d4f67",
+      "size": 3441
+     }
+    ],
+    "name": "east-timor.tar.zst",
+    "sha256": "df831fd7bd7d3061b4943f02256f323a5ff1e40b71d82a8043bd9db9fcd50c96",
+    "size": 5223319
+   },
+   "epoch": "12c94176d3f94f81",
+   "epoch_started": "2026-12-21T09:01:05Z",
+   "files": {
+    "areas": {
+     "name": "east-timor.areas",
+     "sha256": "7764f018ff2425a84708de13094f2b5c12a611fa2772f90ef1f4cb503f27be8b",
+     "size": 6212
+    },
+    "hxb": {
+     "name": "east-timor.1m.hxb",
+     "sha256": "d40ca64182f593df0a73e8e974b106ba2ecdcd060465726dcc890288f6be072a",
+     "size": 4607719
+    },
+    "route": {
+     "name": "east-timor.route",
+     "sha256": "3780e95a9103006b7b99a91037500cf62b5504bd4f1077ddcfd0b88e17ac6dee",
+     "size": 428448
+    },
+    "search": {
+     "name": "east-timor.search",
+     "sha256": "803fd1586fdf300a3a9ee38d1a939f98c489bc88aafe919ba9ef6ecd4f3b4f25",
+     "size": 608046
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "east-timor",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "12c94176d3f94f81",
+ "region": "east-timor",
+ "schema": 1
+}
