@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:53:36Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "azerbaijan.1m.hxb",
+      "sha256": "8246998f57c94600dfdd2984ba475f551ce97e2b638e21bdd4725662ab622e1d",
+      "size": 12973353
+     },
+     {
+      "name": "azerbaijan.route",
+      "sha256": "e855c4b9ead2b0c4a9e36f7262a35732f3b9b79bc3f4a32b4004e67fb8c2a187",
+      "size": 9913848
+     },
+     {
+      "name": "azerbaijan.areas",
+      "sha256": "0fcbd405965c2e97bfd5e6926e9c8b642c263068ce5e4f7842e74da4c4e844af",
+      "size": 7487
+     },
+     {
+      "name": "azerbaijan.search",
+      "sha256": "66387d5e12d03ab18b59ab8af839912b0b2c85f745d42d501c0b9202e8564776",
+      "size": 5442485
+     },
+     {
+      "name": "azerbaijan.coverage.geojson",
+      "sha256": "e8866e561bc4c73975362349e9886e4ff127aaa257ec337aa4c57f1102af093e",
+      "size": 47924
+     }
+    ],
+    "name": "azerbaijan.tar.zst",
+    "sha256": "2a575d446019ec34b07a00e3b0dc9afc2f5a1c8d95e75039a74c5a45762293c8",
+    "size": 22199778
+   },
+   "epoch": "d133bac4e0f91688",
+   "epoch_started": "2026-12-21T08:53:36Z",
+   "files": {
+    "areas": {
+     "name": "azerbaijan.areas",
+     "sha256": "0fcbd405965c2e97bfd5e6926e9c8b642c263068ce5e4f7842e74da4c4e844af",
+     "size": 7487
+    },
+    "hxb": {
+     "name": "azerbaijan.1m.hxb",
+     "sha256": "8246998f57c94600dfdd2984ba475f551ce97e2b638e21bdd4725662ab622e1d",
+     "size": 12973353
+    },
+    "route": {
+     "name": "azerbaijan.route",
+     "sha256": "e855c4b9ead2b0c4a9e36f7262a35732f3b9b79bc3f4a32b4004e67fb8c2a187",
+     "size": 9913848
+    },
+    "search": {
+     "name": "azerbaijan.search",
+     "sha256": "66387d5e12d03ab18b59ab8af839912b0b2c85f745d42d501c0b9202e8564776",
+     "size": 5442485
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "azerbaijan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d133bac4e0f91688",
+ "region": "azerbaijan",
+ "schema": 1
+}
