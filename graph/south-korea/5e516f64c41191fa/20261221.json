@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:31:25Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-korea.1m.hxb",
+      "sha256": "0d5c2236772c8a12a5fa51e83aa6314e27060a49346a79b0df4d971cf36d9452",
+      "size": 83240902
+     },
+     {
+      "name": "south-korea.route",
+      "sha256": "21ace4c569e5c9f1245063ac86e18bd2cc54785c356155aaadacb3739f32ba74",
+      "size": 64819264
+     },
+     {
+      "name": "south-korea.areas",
+      "sha256": "e14e65046cac440f3211d0bb605c46bf396418f1866bc81ed6cbceed3ff7739c",
+      "size": 476618
+     },
+     {
+      "name": "south-korea.search",
+      "sha256": "8bb2c1599b55405fe3d5459ce4450ecb85fd8d0f8c59af0d12ae6c1213492ded",
+      "size": 61672911
+     },
+     {
+      "name": "south-korea.coverage.geojson",
+      "sha256": "d01b6c9b5c95b4f1e49149e0892ea7c3f24e8f17f2579f4ec2a7d7628b35d338",
+      "size": 49954
+     }
+    ],
+    "name": "south-korea.tar.zst",
+    "sha256": "d4db97ef797ce0f785f80f20276ed772a53e827053830553f88c5cd7903a7f4a",
+    "size": 154062838
+   },
+   "epoch": "5e516f64c41191fa",
+   "epoch_started": "2026-12-21T08:31:25Z",
+   "files": {
+    "areas": {
+     "name": "south-korea.areas",
+     "sha256": "e14e65046cac440f3211d0bb605c46bf396418f1866bc81ed6cbceed3ff7739c",
+     "size": 476618
+    },
+    "hxb": {
+     "name": "south-korea.1m.hxb",
+     "sha256": "0d5c2236772c8a12a5fa51e83aa6314e27060a49346a79b0df4d971cf36d9452",
+     "size": 83240902
+    },
+    "route": {
+     "name": "south-korea.route",
+     "sha256": "21ace4c569e5c9f1245063ac86e18bd2cc54785c356155aaadacb3739f32ba74",
+     "size": 64819264
+    },
+    "search": {
+     "name": "south-korea.search",
+     "sha256": "8bb2c1599b55405fe3d5459ce4450ecb85fd8d0f8c59af0d12ae6c1213492ded",
+     "size": 61672911
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "south-korea",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "5e516f64c41191fa",
+ "region": "south-korea",
+ "schema": 1
+}
