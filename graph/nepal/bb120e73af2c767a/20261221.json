@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:18:13Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nepal.1m.hxb",
+      "sha256": "7ade55f2c288ee412dd935803b42e96ecbd24bbcec846b55881f123084ccc968",
+      "size": 101646835
+     },
+     {
+      "name": "nepal.route",
+      "sha256": "db7b362929d14bc38237c1f96ba5e4808a38f35bd0518397400cb8a11a673e30",
+      "size": 16683608
+     },
+     {
+      "name": "nepal.areas",
+      "sha256": "005f555b0d42dafe6bf708ded88f2258bfb4a7f5b55fb3f588be9f30a9e2b54d",
+      "size": 495787
+     },
+     {
+      "name": "nepal.search",
+      "sha256": "3f193c815741b1eeb42c2447ab9779b44658e9df31fb18b415977cb629132410",
+      "size": 13403348
+     },
+     {
+      "name": "nepal.coverage.geojson",
+      "sha256": "21ada98b58083831f3749dbdbb70b549f8de262698c8639e18b07fbc8a24ecca",
+      "size": 47286
+     }
+    ],
+    "name": "nepal.tar.zst",
+    "sha256": "397c0019170a849aec1b40c61d3a8315554be3713b2d456a65e5965fce93a318",
+    "size": 117536196
+   },
+   "epoch": "bb120e73af2c767a",
+   "epoch_started": "2026-12-21T08:18:13Z",
+   "files": {
+    "areas": {
+     "name": "nepal.areas",
+     "sha256": "005f555b0d42dafe6bf708ded88f2258bfb4a7f5b55fb3f588be9f30a9e2b54d",
+     "size": 495787
+    },
+    "hxb": {
+     "name": "nepal.1m.hxb",
+     "sha256": "7ade55f2c288ee412dd935803b42e96ecbd24bbcec846b55881f123084ccc968",
+     "size": 101646835
+    },
+    "route": {
+     "name": "nepal.route",
+     "sha256": "db7b362929d14bc38237c1f96ba5e4808a38f35bd0518397400cb8a11a673e30",
+     "size": 16683608
+    },
+    "search": {
+     "name": "nepal.search",
+     "sha256": "3f193c815741b1eeb42c2447ab9779b44658e9df31fb18b415977cb629132410",
+     "size": 13403348
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "nepal",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "bb120e73af2c767a",
+ "region": "nepal",
+ "schema": 1
+}
