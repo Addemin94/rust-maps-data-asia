@@ -5602,6 +5602,1406 @@
         }
       }
     },
+    "russia-central": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:30:26Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-central.1m.hxb",
+          "size": 238387653,
+          "sha256": "e15dcc8ab7f3155ea3c7741ffe52ff0ce92bed3e8ac2dda70a7ef9ff752635dc",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-central.route",
+          "size": 84087200,
+          "sha256": "1b3bced37d5aff55ccf98d63c8266558e00a70d53aa75a800c10b1b2a191168d"
+        },
+        "areas": {
+          "name": "russia-central.areas",
+          "size": 325741,
+          "sha256": "015ae50eb873bf9d41b1b2f0ab201d2ab3269d74214c283d83e9f650f49ca4ca"
+        },
+        "search": {
+          "name": "russia-central.search",
+          "size": 74300400,
+          "sha256": "708b91b20d315eb097f0f7353793b2e201e0ecdd21ae5055f8ff24ec2d97cd95"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-central.manifest.json",
+      "bundle": {
+        "name": "russia-central.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-central.tar.zst",
+        "size": 330320616,
+        "sha256": "53e1fb09576485182937b43ae1ac8c067aab59585bcab880538da6b781d1f6ad",
+        "members": [
+          {
+            "name": "russia-central.1m.hxb",
+            "size": 238387653,
+            "sha256": "e15dcc8ab7f3155ea3c7741ffe52ff0ce92bed3e8ac2dda70a7ef9ff752635dc"
+          },
+          {
+            "name": "russia-central.route",
+            "size": 84087200,
+            "sha256": "1b3bced37d5aff55ccf98d63c8266558e00a70d53aa75a800c10b1b2a191168d"
+          },
+          {
+            "name": "russia-central.areas",
+            "size": 325741,
+            "sha256": "015ae50eb873bf9d41b1b2f0ab201d2ab3269d74214c283d83e9f650f49ca4ca"
+          },
+          {
+            "name": "russia-central.search",
+            "size": 74300400,
+            "sha256": "708b91b20d315eb097f0f7353793b2e201e0ecdd21ae5055f8ff24ec2d97cd95"
+          },
+          {
+            "name": "russia-central.coverage.geojson",
+            "size": 7081,
+            "sha256": "b70f0a167c4c76157de91fba66f88500b231a2e05bd86811052d64af1d35b327"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/central_federal_district-latest.osm.pbf",
+        "sha256": "ed96a7eed1976b82dc98f66093eaee3bb90dd39b3f7da1779281182e5a83369e",
+        "size": 996546849,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-central.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-central.coverage.geojson",
+        "size": 7081,
+        "sha256": "b70f0a167c4c76157de91fba66f88500b231a2e05bd86811052d64af1d35b327",
+        "bbox": [
+          30.69976,
+          49.50446,
+          47.67023,
+          59.6533
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:30:26Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "00c0dcba74aa8781",
+        "epoch_started": "2026-12-21T15:30:26Z",
+        "files": {
+          "hxb": {
+            "name": "russia-central.1m.hxb",
+            "size": 238387653,
+            "sha256": "e15dcc8ab7f3155ea3c7741ffe52ff0ce92bed3e8ac2dda70a7ef9ff752635dc",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-central.route",
+            "size": 84087200,
+            "sha256": "1b3bced37d5aff55ccf98d63c8266558e00a70d53aa75a800c10b1b2a191168d",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-central.areas",
+            "size": 325741,
+            "sha256": "015ae50eb873bf9d41b1b2f0ab201d2ab3269d74214c283d83e9f650f49ca4ca",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-central.search",
+            "size": 74300400,
+            "sha256": "708b91b20d315eb097f0f7353793b2e201e0ecdd21ae5055f8ff24ec2d97cd95",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-central/00c0dcba74aa8781",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-central.tar.zst",
+          "size": 330320616,
+          "sha256": "53e1fb09576485182937b43ae1ac8c067aab59585bcab880538da6b781d1f6ad",
+          "members": [
+            {
+              "name": "russia-central.1m.hxb",
+              "size": 238387653,
+              "sha256": "e15dcc8ab7f3155ea3c7741ffe52ff0ce92bed3e8ac2dda70a7ef9ff752635dc"
+            },
+            {
+              "name": "russia-central.route",
+              "size": 84087200,
+              "sha256": "1b3bced37d5aff55ccf98d63c8266558e00a70d53aa75a800c10b1b2a191168d"
+            },
+            {
+              "name": "russia-central.areas",
+              "size": 325741,
+              "sha256": "015ae50eb873bf9d41b1b2f0ab201d2ab3269d74214c283d83e9f650f49ca4ca"
+            },
+            {
+              "name": "russia-central.search",
+              "size": 74300400,
+              "sha256": "708b91b20d315eb097f0f7353793b2e201e0ecdd21ae5055f8ff24ec2d97cd95"
+            },
+            {
+              "name": "russia-central.coverage.geojson",
+              "size": 7081,
+              "sha256": "b70f0a167c4c76157de91fba66f88500b231a2e05bd86811052d64af1d35b327"
+            }
+          ]
+        }
+      }
+    },
+    "russia-far-eastern": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:27:46Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-far-eastern.1m.hxb",
+          "size": 113519829,
+          "sha256": "0fe7154ab6d75c3eb070957b6a636941726e6afd6e8f9a6cffa43d7275bda2e4",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-far-eastern.route",
+          "size": 13126752,
+          "sha256": "fca1687603fd959f0fe111e6d15375c29dabfc47851d802cdd29da99a05608d9"
+        },
+        "areas": {
+          "name": "russia-far-eastern.areas",
+          "size": 75647,
+          "sha256": "4e0c95c6725958c4a29d96e2c732062bbf4519907d3fac6590eabe267f5f16c1"
+        },
+        "search": {
+          "name": "russia-far-eastern.search",
+          "size": 14980546,
+          "sha256": "751a56a94aa6c415c90331658ab93ebfc87d36e6e498a0a98c678e9478e4ed46"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-far-eastern.manifest.json",
+      "bundle": {
+        "name": "russia-far-eastern.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-far-eastern.tar.zst",
+        "size": 128669534,
+        "sha256": "1af1eb4115997d71dfa9ba17679434d0809fde2a28c6f8515066ca27ac674730",
+        "members": [
+          {
+            "name": "russia-far-eastern.1m.hxb",
+            "size": 113519829,
+            "sha256": "0fe7154ab6d75c3eb070957b6a636941726e6afd6e8f9a6cffa43d7275bda2e4"
+          },
+          {
+            "name": "russia-far-eastern.route",
+            "size": 13126752,
+            "sha256": "fca1687603fd959f0fe111e6d15375c29dabfc47851d802cdd29da99a05608d9"
+          },
+          {
+            "name": "russia-far-eastern.areas",
+            "size": 75647,
+            "sha256": "4e0c95c6725958c4a29d96e2c732062bbf4519907d3fac6590eabe267f5f16c1"
+          },
+          {
+            "name": "russia-far-eastern.search",
+            "size": 14980546,
+            "sha256": "751a56a94aa6c415c90331658ab93ebfc87d36e6e498a0a98c678e9478e4ed46"
+          },
+          {
+            "name": "russia-far-eastern.coverage.geojson",
+            "size": 6398,
+            "sha256": "1798b002ffa1907bb7ea9f8c7f996513169e6ec24571056b1b3bd7256832a20b"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district-latest.osm.pbf",
+        "sha256": "96ba71bb79fc071dfe9d95aed4bb5d61756e328cb4104a3119b487cbaf95fbd0",
+        "size": 433630476,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-far-eastern.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-far-eastern.coverage.geojson",
+        "size": 6398,
+        "sha256": "1798b002ffa1907bb7ea9f8c7f996513169e6ec24571056b1b3bd7256832a20b",
+        "bbox": [
+          -179.9999,
+          37.34659,
+          179.9999,
+          82.00023
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:27:46Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "82f9f28314d0ddaf",
+        "epoch_started": "2026-12-21T15:27:46Z",
+        "files": {
+          "hxb": {
+            "name": "russia-far-eastern.1m.hxb",
+            "size": 113519829,
+            "sha256": "0fe7154ab6d75c3eb070957b6a636941726e6afd6e8f9a6cffa43d7275bda2e4",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-far-eastern.route",
+            "size": 13126752,
+            "sha256": "fca1687603fd959f0fe111e6d15375c29dabfc47851d802cdd29da99a05608d9",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-far-eastern.areas",
+            "size": 75647,
+            "sha256": "4e0c95c6725958c4a29d96e2c732062bbf4519907d3fac6590eabe267f5f16c1",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-far-eastern.search",
+            "size": 14980546,
+            "sha256": "751a56a94aa6c415c90331658ab93ebfc87d36e6e498a0a98c678e9478e4ed46",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-far-eastern/82f9f28314d0ddaf",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-far-eastern.tar.zst",
+          "size": 128669534,
+          "sha256": "1af1eb4115997d71dfa9ba17679434d0809fde2a28c6f8515066ca27ac674730",
+          "members": [
+            {
+              "name": "russia-far-eastern.1m.hxb",
+              "size": 113519829,
+              "sha256": "0fe7154ab6d75c3eb070957b6a636941726e6afd6e8f9a6cffa43d7275bda2e4"
+            },
+            {
+              "name": "russia-far-eastern.route",
+              "size": 13126752,
+              "sha256": "fca1687603fd959f0fe111e6d15375c29dabfc47851d802cdd29da99a05608d9"
+            },
+            {
+              "name": "russia-far-eastern.areas",
+              "size": 75647,
+              "sha256": "4e0c95c6725958c4a29d96e2c732062bbf4519907d3fac6590eabe267f5f16c1"
+            },
+            {
+              "name": "russia-far-eastern.search",
+              "size": 14980546,
+              "sha256": "751a56a94aa6c415c90331658ab93ebfc87d36e6e498a0a98c678e9478e4ed46"
+            },
+            {
+              "name": "russia-far-eastern.coverage.geojson",
+              "size": 6398,
+              "sha256": "1798b002ffa1907bb7ea9f8c7f996513169e6ec24571056b1b3bd7256832a20b"
+            }
+          ]
+        }
+      }
+    },
+    "russia-north-caucasian": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:26:31Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-north-caucasian.1m.hxb",
+          "size": 36733107,
+          "sha256": "71398f39e36e9285c336e57d9dca12458ea7f1613dc3911d8276672d8425aa12",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-north-caucasian.route",
+          "size": 8460576,
+          "sha256": "41818fe8f23a548f5d37a96a4d3c034967fa74023b1c4c6e997b07d3ce2cd21f"
+        },
+        "areas": {
+          "name": "russia-north-caucasian.areas",
+          "size": 106227,
+          "sha256": "ab5bcf0637079c1e27b4908e1ebb9df21576c5b80b4a6bce6a9e25010241fe32"
+        },
+        "search": {
+          "name": "russia-north-caucasian.search",
+          "size": 17995374,
+          "sha256": "df6691850683986b9c2951b8d0f9ad2decea390542f6fc51241daba957231824"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-north-caucasian.manifest.json",
+      "bundle": {
+        "name": "russia-north-caucasian.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-north-caucasian.tar.zst",
+        "size": 52667897,
+        "sha256": "3fbd8d27e1e11130ca08f22787ab9926bd49fe1b9f462ae145eecc411a17207b",
+        "members": [
+          {
+            "name": "russia-north-caucasian.1m.hxb",
+            "size": 36733107,
+            "sha256": "71398f39e36e9285c336e57d9dca12458ea7f1613dc3911d8276672d8425aa12"
+          },
+          {
+            "name": "russia-north-caucasian.route",
+            "size": 8460576,
+            "sha256": "41818fe8f23a548f5d37a96a4d3c034967fa74023b1c4c6e997b07d3ce2cd21f"
+          },
+          {
+            "name": "russia-north-caucasian.areas",
+            "size": 106227,
+            "sha256": "ab5bcf0637079c1e27b4908e1ebb9df21576c5b80b4a6bce6a9e25010241fe32"
+          },
+          {
+            "name": "russia-north-caucasian.search",
+            "size": 17995374,
+            "sha256": "df6691850683986b9c2951b8d0f9ad2decea390542f6fc51241daba957231824"
+          },
+          {
+            "name": "russia-north-caucasian.coverage.geojson",
+            "size": 12668,
+            "sha256": "b0fdc357cc108cf8d1b24e9b432d583409ded48e7f09379e819c112405afcba0"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district-latest.osm.pbf",
+        "sha256": "ad08c151e6465c5a2d81fc3c7147f0b94b9e32ebd99cbe05da0324bb9870b476",
+        "size": 140400850,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-north-caucasian.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-north-caucasian.coverage.geojson",
+        "size": 12668,
+        "sha256": "b0fdc357cc108cf8d1b24e9b432d583409ded48e7f09379e819c112405afcba0",
+        "bbox": [
+          40.67265,
+          41.1355,
+          48.86453,
+          46.23914
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:26:31Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "58244039522f5474",
+        "epoch_started": "2026-12-21T15:26:31Z",
+        "files": {
+          "hxb": {
+            "name": "russia-north-caucasian.1m.hxb",
+            "size": 36733107,
+            "sha256": "71398f39e36e9285c336e57d9dca12458ea7f1613dc3911d8276672d8425aa12",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-north-caucasian.route",
+            "size": 8460576,
+            "sha256": "41818fe8f23a548f5d37a96a4d3c034967fa74023b1c4c6e997b07d3ce2cd21f",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-north-caucasian.areas",
+            "size": 106227,
+            "sha256": "ab5bcf0637079c1e27b4908e1ebb9df21576c5b80b4a6bce6a9e25010241fe32",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-north-caucasian.search",
+            "size": 17995374,
+            "sha256": "df6691850683986b9c2951b8d0f9ad2decea390542f6fc51241daba957231824",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-north-caucasian/58244039522f5474",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-north-caucasian.tar.zst",
+          "size": 52667897,
+          "sha256": "3fbd8d27e1e11130ca08f22787ab9926bd49fe1b9f462ae145eecc411a17207b",
+          "members": [
+            {
+              "name": "russia-north-caucasian.1m.hxb",
+              "size": 36733107,
+              "sha256": "71398f39e36e9285c336e57d9dca12458ea7f1613dc3911d8276672d8425aa12"
+            },
+            {
+              "name": "russia-north-caucasian.route",
+              "size": 8460576,
+              "sha256": "41818fe8f23a548f5d37a96a4d3c034967fa74023b1c4c6e997b07d3ce2cd21f"
+            },
+            {
+              "name": "russia-north-caucasian.areas",
+              "size": 106227,
+              "sha256": "ab5bcf0637079c1e27b4908e1ebb9df21576c5b80b4a6bce6a9e25010241fe32"
+            },
+            {
+              "name": "russia-north-caucasian.search",
+              "size": 17995374,
+              "sha256": "df6691850683986b9c2951b8d0f9ad2decea390542f6fc51241daba957231824"
+            },
+            {
+              "name": "russia-north-caucasian.coverage.geojson",
+              "size": 12668,
+              "sha256": "b0fdc357cc108cf8d1b24e9b432d583409ded48e7f09379e819c112405afcba0"
+            }
+          ]
+        }
+      }
+    },
+    "russia-northwestern": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:30:37Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-northwestern.1m.hxb",
+          "size": 176060305,
+          "sha256": "2e83c238cafac2d8f66436185538296dce91afe3f1ecc56547562f0b54e23da2",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-northwestern.route",
+          "size": 42334128,
+          "sha256": "7c3223529aa6688ce2c2a68bd241d93b4d893814a52916a5b53c71d7fefae1db"
+        },
+        "areas": {
+          "name": "russia-northwestern.areas",
+          "size": 103991,
+          "sha256": "f91e44887cbd47d1f97076bee9fec6ee8ddfab3e34370411ae8c6096f0c9400a"
+        },
+        "search": {
+          "name": "russia-northwestern.search",
+          "size": 38262283,
+          "sha256": "e2ae8c177d29e2b2511a4bb98c90ad0c4bc6d861504da89acea21c5f6a5749f7"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-northwestern.manifest.json",
+      "bundle": {
+        "name": "russia-northwestern.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-northwestern.tar.zst",
+        "size": 220595391,
+        "sha256": "bdd3a0b3029ee306179ba1ae2a28869e8f9e77d6c128ef9ab2bbcfd6c1dd8fa6",
+        "members": [
+          {
+            "name": "russia-northwestern.1m.hxb",
+            "size": 176060305,
+            "sha256": "2e83c238cafac2d8f66436185538296dce91afe3f1ecc56547562f0b54e23da2"
+          },
+          {
+            "name": "russia-northwestern.route",
+            "size": 42334128,
+            "sha256": "7c3223529aa6688ce2c2a68bd241d93b4d893814a52916a5b53c71d7fefae1db"
+          },
+          {
+            "name": "russia-northwestern.areas",
+            "size": 103991,
+            "sha256": "f91e44887cbd47d1f97076bee9fec6ee8ddfab3e34370411ae8c6096f0c9400a"
+          },
+          {
+            "name": "russia-northwestern.search",
+            "size": 38262283,
+            "sha256": "e2ae8c177d29e2b2511a4bb98c90ad0c4bc6d861504da89acea21c5f6a5749f7"
+          },
+          {
+            "name": "russia-northwestern.coverage.geojson",
+            "size": 13708,
+            "sha256": "7e4b11de9da28192ba1a0c549d09346f4ac9bef787e2a3ad9ab6206d614813d7"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district-latest.osm.pbf",
+        "sha256": "5931a58ccd3681472dedb8cb6c4c080390d10abe35aeeae39a45f9207763021c",
+        "size": 722482812,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-northwestern.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-northwestern.coverage.geojson",
+        "size": 13708,
+        "sha256": "7e4b11de9da28192ba1a0c549d09346f4ac9bef787e2a3ad9ab6206d614813d7",
+        "bbox": [
+          19.40837,
+          54.31282,
+          72.62481,
+          82.54561
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:30:37Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "9ab0305b2244cccf",
+        "epoch_started": "2026-12-21T15:30:37Z",
+        "files": {
+          "hxb": {
+            "name": "russia-northwestern.1m.hxb",
+            "size": 176060305,
+            "sha256": "2e83c238cafac2d8f66436185538296dce91afe3f1ecc56547562f0b54e23da2",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-northwestern.route",
+            "size": 42334128,
+            "sha256": "7c3223529aa6688ce2c2a68bd241d93b4d893814a52916a5b53c71d7fefae1db",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-northwestern.areas",
+            "size": 103991,
+            "sha256": "f91e44887cbd47d1f97076bee9fec6ee8ddfab3e34370411ae8c6096f0c9400a",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-northwestern.search",
+            "size": 38262283,
+            "sha256": "e2ae8c177d29e2b2511a4bb98c90ad0c4bc6d861504da89acea21c5f6a5749f7",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-northwestern/9ab0305b2244cccf",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-northwestern.tar.zst",
+          "size": 220595391,
+          "sha256": "bdd3a0b3029ee306179ba1ae2a28869e8f9e77d6c128ef9ab2bbcfd6c1dd8fa6",
+          "members": [
+            {
+              "name": "russia-northwestern.1m.hxb",
+              "size": 176060305,
+              "sha256": "2e83c238cafac2d8f66436185538296dce91afe3f1ecc56547562f0b54e23da2"
+            },
+            {
+              "name": "russia-northwestern.route",
+              "size": 42334128,
+              "sha256": "7c3223529aa6688ce2c2a68bd241d93b4d893814a52916a5b53c71d7fefae1db"
+            },
+            {
+              "name": "russia-northwestern.areas",
+              "size": 103991,
+              "sha256": "f91e44887cbd47d1f97076bee9fec6ee8ddfab3e34370411ae8c6096f0c9400a"
+            },
+            {
+              "name": "russia-northwestern.search",
+              "size": 38262283,
+              "sha256": "e2ae8c177d29e2b2511a4bb98c90ad0c4bc6d861504da89acea21c5f6a5749f7"
+            },
+            {
+              "name": "russia-northwestern.coverage.geojson",
+              "size": 13708,
+              "sha256": "7e4b11de9da28192ba1a0c549d09346f4ac9bef787e2a3ad9ab6206d614813d7"
+            }
+          ]
+        }
+      }
+    },
+    "russia-siberian": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:29:56Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-siberian.1m.hxb",
+          "size": 160918672,
+          "sha256": "b8960f242e7c4e1ecfd664aff38ba56223027991ba71980a12cf2d8fd5960641",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-siberian.route",
+          "size": 36901736,
+          "sha256": "31481c62ca5d37b5670994514c4bdb69740e052de3dce1368de86b815d60780b"
+        },
+        "areas": {
+          "name": "russia-siberian.areas",
+          "size": 179197,
+          "sha256": "c08bb8acaf40a7dddfe8777c9e0b0cd169ba8f3fb17948dea95210b55f59b1b7"
+        },
+        "search": {
+          "name": "russia-siberian.search",
+          "size": 36364616,
+          "sha256": "aea73fd19be7dba979aea801d200ad8a155755937d72039912a5a8eaa84312b4"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-siberian.manifest.json",
+      "bundle": {
+        "name": "russia-siberian.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-siberian.tar.zst",
+        "size": 205266372,
+        "sha256": "7204ce6afde23297abc4c0e3a45662e3831a5416909e95d950041025a0dbdd07",
+        "members": [
+          {
+            "name": "russia-siberian.1m.hxb",
+            "size": 160918672,
+            "sha256": "b8960f242e7c4e1ecfd664aff38ba56223027991ba71980a12cf2d8fd5960641"
+          },
+          {
+            "name": "russia-siberian.route",
+            "size": 36901736,
+            "sha256": "31481c62ca5d37b5670994514c4bdb69740e052de3dce1368de86b815d60780b"
+          },
+          {
+            "name": "russia-siberian.areas",
+            "size": 179197,
+            "sha256": "c08bb8acaf40a7dddfe8777c9e0b0cd169ba8f3fb17948dea95210b55f59b1b7"
+          },
+          {
+            "name": "russia-siberian.search",
+            "size": 36364616,
+            "sha256": "aea73fd19be7dba979aea801d200ad8a155755937d72039912a5a8eaa84312b4"
+          },
+          {
+            "name": "russia-siberian.coverage.geojson",
+            "size": 15394,
+            "sha256": "f56841fe22d71fe3dd1fff1daaa500f5c25a50a15c7bc11c3811c7a857ed5936"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district-latest.osm.pbf",
+        "sha256": "ce20b1eda8bea217619bddbc0a90a61687b16e0be651789c6e9bf800d7e56b0b",
+        "size": 633423954,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-siberian.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-siberian.coverage.geojson",
+        "size": 15394,
+        "sha256": "f56841fe22d71fe3dd1fff1daaa500f5c25a50a15c7bc11c3811c7a857ed5936",
+        "bbox": [
+          70.27478,
+          49.02101,
+          147.7133,
+          81.88747
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:29:56Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "5dd17bfa0ad33e50",
+        "epoch_started": "2026-12-21T15:29:56Z",
+        "files": {
+          "hxb": {
+            "name": "russia-siberian.1m.hxb",
+            "size": 160918672,
+            "sha256": "b8960f242e7c4e1ecfd664aff38ba56223027991ba71980a12cf2d8fd5960641",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-siberian.route",
+            "size": 36901736,
+            "sha256": "31481c62ca5d37b5670994514c4bdb69740e052de3dce1368de86b815d60780b",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-siberian.areas",
+            "size": 179197,
+            "sha256": "c08bb8acaf40a7dddfe8777c9e0b0cd169ba8f3fb17948dea95210b55f59b1b7",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-siberian.search",
+            "size": 36364616,
+            "sha256": "aea73fd19be7dba979aea801d200ad8a155755937d72039912a5a8eaa84312b4",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-siberian/5dd17bfa0ad33e50",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-siberian.tar.zst",
+          "size": 205266372,
+          "sha256": "7204ce6afde23297abc4c0e3a45662e3831a5416909e95d950041025a0dbdd07",
+          "members": [
+            {
+              "name": "russia-siberian.1m.hxb",
+              "size": 160918672,
+              "sha256": "b8960f242e7c4e1ecfd664aff38ba56223027991ba71980a12cf2d8fd5960641"
+            },
+            {
+              "name": "russia-siberian.route",
+              "size": 36901736,
+              "sha256": "31481c62ca5d37b5670994514c4bdb69740e052de3dce1368de86b815d60780b"
+            },
+            {
+              "name": "russia-siberian.areas",
+              "size": 179197,
+              "sha256": "c08bb8acaf40a7dddfe8777c9e0b0cd169ba8f3fb17948dea95210b55f59b1b7"
+            },
+            {
+              "name": "russia-siberian.search",
+              "size": 36364616,
+              "sha256": "aea73fd19be7dba979aea801d200ad8a155755937d72039912a5a8eaa84312b4"
+            },
+            {
+              "name": "russia-siberian.coverage.geojson",
+              "size": 15394,
+              "sha256": "f56841fe22d71fe3dd1fff1daaa500f5c25a50a15c7bc11c3811c7a857ed5936"
+            }
+          ]
+        }
+      }
+    },
+    "russia-southern": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:27:10Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-southern.1m.hxb",
+          "size": 85356801,
+          "sha256": "fd4d0bdebb6b415a5fea1a8b5679db75f5b60958683f3c0147fdfc27da55dd1d",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-southern.route",
+          "size": 26576088,
+          "sha256": "d8340900c7c50d4099866130fb29e5ecc5b17ac43175e7da1dcfc4e6ac967c18"
+        },
+        "areas": {
+          "name": "russia-southern.areas",
+          "size": 127467,
+          "sha256": "3882a36393524bc81aeea3ecaf5aad70cc940adeb99e76fc17660ee36601c7f0"
+        },
+        "search": {
+          "name": "russia-southern.search",
+          "size": 41105215,
+          "sha256": "c2bf6ae5c8c5b28a2019dec991b144362d60727441afe718a8f1097d2de5392e"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-southern.manifest.json",
+      "bundle": {
+        "name": "russia-southern.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-southern.tar.zst",
+        "size": 126746391,
+        "sha256": "4227cc5c2857eeac56580ee55552411888005a866961b203b2866c0e7d60440c",
+        "members": [
+          {
+            "name": "russia-southern.1m.hxb",
+            "size": 85356801,
+            "sha256": "fd4d0bdebb6b415a5fea1a8b5679db75f5b60958683f3c0147fdfc27da55dd1d"
+          },
+          {
+            "name": "russia-southern.route",
+            "size": 26576088,
+            "sha256": "d8340900c7c50d4099866130fb29e5ecc5b17ac43175e7da1dcfc4e6ac967c18"
+          },
+          {
+            "name": "russia-southern.areas",
+            "size": 127467,
+            "sha256": "3882a36393524bc81aeea3ecaf5aad70cc940adeb99e76fc17660ee36601c7f0"
+          },
+          {
+            "name": "russia-southern.search",
+            "size": 41105215,
+            "sha256": "c2bf6ae5c8c5b28a2019dec991b144362d60727441afe718a8f1097d2de5392e"
+          },
+          {
+            "name": "russia-southern.coverage.geojson",
+            "size": 10766,
+            "sha256": "f1a013cf85191c9698e7fa8907f820d68ad2905a6deb2eec07eab5b08115fc68"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/southern_federal_district-latest.osm.pbf",
+        "sha256": "d94cc1ebe321831581dfc36fd26ec8dde9af7a7fe225195683c63748bd537965",
+        "size": 349879545,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-southern.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-southern.coverage.geojson",
+        "size": 10766,
+        "sha256": "f1a013cf85191c9698e7fa8907f820d68ad2905a6deb2eec07eab5b08115fc68",
+        "bbox": [
+          36.52315,
+          43.18958,
+          49.93666,
+          51.2554
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:27:10Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "d2a65da1c192983b",
+        "epoch_started": "2026-12-21T15:27:10Z",
+        "files": {
+          "hxb": {
+            "name": "russia-southern.1m.hxb",
+            "size": 85356801,
+            "sha256": "fd4d0bdebb6b415a5fea1a8b5679db75f5b60958683f3c0147fdfc27da55dd1d",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-southern.route",
+            "size": 26576088,
+            "sha256": "d8340900c7c50d4099866130fb29e5ecc5b17ac43175e7da1dcfc4e6ac967c18",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-southern.areas",
+            "size": 127467,
+            "sha256": "3882a36393524bc81aeea3ecaf5aad70cc940adeb99e76fc17660ee36601c7f0",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-southern.search",
+            "size": 41105215,
+            "sha256": "c2bf6ae5c8c5b28a2019dec991b144362d60727441afe718a8f1097d2de5392e",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-southern/d2a65da1c192983b",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-southern.tar.zst",
+          "size": 126746391,
+          "sha256": "4227cc5c2857eeac56580ee55552411888005a866961b203b2866c0e7d60440c",
+          "members": [
+            {
+              "name": "russia-southern.1m.hxb",
+              "size": 85356801,
+              "sha256": "fd4d0bdebb6b415a5fea1a8b5679db75f5b60958683f3c0147fdfc27da55dd1d"
+            },
+            {
+              "name": "russia-southern.route",
+              "size": 26576088,
+              "sha256": "d8340900c7c50d4099866130fb29e5ecc5b17ac43175e7da1dcfc4e6ac967c18"
+            },
+            {
+              "name": "russia-southern.areas",
+              "size": 127467,
+              "sha256": "3882a36393524bc81aeea3ecaf5aad70cc940adeb99e76fc17660ee36601c7f0"
+            },
+            {
+              "name": "russia-southern.search",
+              "size": 41105215,
+              "sha256": "c2bf6ae5c8c5b28a2019dec991b144362d60727441afe718a8f1097d2de5392e"
+            },
+            {
+              "name": "russia-southern.coverage.geojson",
+              "size": 10766,
+              "sha256": "f1a013cf85191c9698e7fa8907f820d68ad2905a6deb2eec07eab5b08115fc68"
+            }
+          ]
+        }
+      }
+    },
+    "russia-ural": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:28:44Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-ural.1m.hxb",
+          "size": 100680190,
+          "sha256": "bf38634a19c90e30aed6480561df071cfc9c213bf1f07cd26d35934874bdb262",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-ural.route",
+          "size": 27018960,
+          "sha256": "c4575c6b340a258fe87cbf3ff22665d90727df71d4c2a529bb085a700acfe68f"
+        },
+        "areas": {
+          "name": "russia-ural.areas",
+          "size": 41378,
+          "sha256": "5ee47872f10267554406826384ee1a3aab4266a72b7cdb8a5995925d4f9e34ed"
+        },
+        "search": {
+          "name": "russia-ural.search",
+          "size": 28001219,
+          "sha256": "6ff29d1ae7759f172271f3fd9f142a58fd1b047755307b4c87e2801eb30b472d"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-ural.manifest.json",
+      "bundle": {
+        "name": "russia-ural.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-ural.tar.zst",
+        "size": 133872657,
+        "sha256": "4cafab1f658bce8929a9afbccce64aae20deae862426660d40fdd18cfe1acbcb",
+        "members": [
+          {
+            "name": "russia-ural.1m.hxb",
+            "size": 100680190,
+            "sha256": "bf38634a19c90e30aed6480561df071cfc9c213bf1f07cd26d35934874bdb262"
+          },
+          {
+            "name": "russia-ural.route",
+            "size": 27018960,
+            "sha256": "c4575c6b340a258fe87cbf3ff22665d90727df71d4c2a529bb085a700acfe68f"
+          },
+          {
+            "name": "russia-ural.areas",
+            "size": 41378,
+            "sha256": "5ee47872f10267554406826384ee1a3aab4266a72b7cdb8a5995925d4f9e34ed"
+          },
+          {
+            "name": "russia-ural.search",
+            "size": 28001219,
+            "sha256": "6ff29d1ae7759f172271f3fd9f142a58fd1b047755307b4c87e2801eb30b472d"
+          },
+          {
+            "name": "russia-ural.coverage.geojson",
+            "size": 6188,
+            "sha256": "df8ecc7cd7edf80bf8b627cbf356d2eb93fb24ae048908be06bd63976db3c5b4"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district-latest.osm.pbf",
+        "sha256": "3ab1d235b43f941a1c26f0199d12cced8b99be8f7c1a2456cc5799ea23dc8e4d",
+        "size": 434228827,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-ural.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-ural.coverage.geojson",
+        "size": 6188,
+        "sha256": "df8ecc7cd7edf80bf8b627cbf356d2eb93fb24ae048908be06bd63976db3c5b4",
+        "bbox": [
+          57.04259,
+          51.8264,
+          86.0952,
+          75.011
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:28:44Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "fe76f8328d78106e",
+        "epoch_started": "2026-12-21T15:28:44Z",
+        "files": {
+          "hxb": {
+            "name": "russia-ural.1m.hxb",
+            "size": 100680190,
+            "sha256": "bf38634a19c90e30aed6480561df071cfc9c213bf1f07cd26d35934874bdb262",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-ural.route",
+            "size": 27018960,
+            "sha256": "c4575c6b340a258fe87cbf3ff22665d90727df71d4c2a529bb085a700acfe68f",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-ural.areas",
+            "size": 41378,
+            "sha256": "5ee47872f10267554406826384ee1a3aab4266a72b7cdb8a5995925d4f9e34ed",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-ural.search",
+            "size": 28001219,
+            "sha256": "6ff29d1ae7759f172271f3fd9f142a58fd1b047755307b4c87e2801eb30b472d",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-ural/fe76f8328d78106e",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-ural.tar.zst",
+          "size": 133872657,
+          "sha256": "4cafab1f658bce8929a9afbccce64aae20deae862426660d40fdd18cfe1acbcb",
+          "members": [
+            {
+              "name": "russia-ural.1m.hxb",
+              "size": 100680190,
+              "sha256": "bf38634a19c90e30aed6480561df071cfc9c213bf1f07cd26d35934874bdb262"
+            },
+            {
+              "name": "russia-ural.route",
+              "size": 27018960,
+              "sha256": "c4575c6b340a258fe87cbf3ff22665d90727df71d4c2a529bb085a700acfe68f"
+            },
+            {
+              "name": "russia-ural.areas",
+              "size": 41378,
+              "sha256": "5ee47872f10267554406826384ee1a3aab4266a72b7cdb8a5995925d4f9e34ed"
+            },
+            {
+              "name": "russia-ural.search",
+              "size": 28001219,
+              "sha256": "6ff29d1ae7759f172271f3fd9f142a58fd1b047755307b4c87e2801eb30b472d"
+            },
+            {
+              "name": "russia-ural.coverage.geojson",
+              "size": 6188,
+              "sha256": "df8ecc7cd7edf80bf8b627cbf356d2eb93fb24ae048908be06bd63976db3c5b4"
+            }
+          ]
+        }
+      }
+    },
+    "russia-volga": {
+      "release": "data-2026-12-21-r50832929663",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "sequenceNumber": 125120,
+      "pipeline_version": "hxb5-route8-ovl2-areas3-search2-r2",
+      "tolerance_m": 1,
+      "code_sha": "eb37f4b903cb445341ed3b8549b564347bea6605",
+      "built": "2026-12-21T15:29:35Z",
+      "formats": {
+        "hxb": 5,
+        "route": 8,
+        "route_mode": "a (exact .osmc-array weights, HXB references)",
+        "areas": 3,
+        "search": 2,
+        "overlay": 2
+      },
+      "files": {
+        "hxb": {
+          "name": "russia-volga.1m.hxb",
+          "size": 212110300,
+          "sha256": "47b3f529932ded7014b0b903cbe5fcc99e6bea61e284cf4aa0c603317a23a8d8",
+          "patches": []
+        },
+        "route": {
+          "name": "russia-volga.route",
+          "size": 62564920,
+          "sha256": "c7d121e6a7fa91d597789920b7d6ce1aecb4df9478339546e2342a35b87c6a1f"
+        },
+        "areas": {
+          "name": "russia-volga.areas",
+          "size": 355563,
+          "sha256": "089003092b4b7f5d120411ad32723032521028f667b546625524198044d6034e"
+        },
+        "search": {
+          "name": "russia-volga.search",
+          "size": 66649756,
+          "sha256": "286df8e4e1c333397c473dd018bbd7461555899928c19eebf8ea05728e888d18"
+        }
+      },
+      "manifest_url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-volga.manifest.json",
+      "bundle": {
+        "name": "russia-volga.tar.zst",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-volga.tar.zst",
+        "size": 290303280,
+        "sha256": "070b4e3fc46fa99b700f274c320637928ffb45423ffed3e035498f3ba20005e6",
+        "members": [
+          {
+            "name": "russia-volga.1m.hxb",
+            "size": 212110300,
+            "sha256": "47b3f529932ded7014b0b903cbe5fcc99e6bea61e284cf4aa0c603317a23a8d8"
+          },
+          {
+            "name": "russia-volga.route",
+            "size": 62564920,
+            "sha256": "c7d121e6a7fa91d597789920b7d6ce1aecb4df9478339546e2342a35b87c6a1f"
+          },
+          {
+            "name": "russia-volga.areas",
+            "size": 355563,
+            "sha256": "089003092b4b7f5d120411ad32723032521028f667b546625524198044d6034e"
+          },
+          {
+            "name": "russia-volga.search",
+            "size": 66649756,
+            "sha256": "286df8e4e1c333397c473dd018bbd7461555899928c19eebf8ea05728e888d18"
+          },
+          {
+            "name": "russia-volga.coverage.geojson",
+            "size": 7581,
+            "sha256": "efed318de3a96a78ec71364c2d42b3e5a45255ce41aa3dbbd0ccb99ee733984a"
+          }
+        ]
+      },
+      "binaries": {
+        "tag": "bin-0.1.0-eb37f4b",
+        "version": "0.1.0-eb37f4b",
+        "commit": "eb37f4b903cb445341ed3b8549b564347bea6605"
+      },
+      "source": {
+        "name": "openstreetmap.fr",
+        "url": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district-latest.osm.pbf",
+        "sha256": "4b417f98717b4251424c6e9748c0b5f472a2a1c319b1dbe4168f1763a095870b",
+        "size": 853877108,
+        "timestamp": "2026-12-21T15:00:00Z"
+      },
+      "coverage": {
+        "name": "russia-volga.coverage.geojson",
+        "url": "https://github.com/Addemin94/rust-maps-data-asia/releases/download/data-2026-12-21-r50832929663/russia-volga.coverage.geojson",
+        "size": 7581,
+        "sha256": "efed318de3a96a78ec71364c2d42b3e5a45255ce41aa3dbbd0ccb99ee733984a",
+        "bbox": [
+          41.72107,
+          49.75097,
+          61.73371,
+          61.71971
+        ],
+        "source": "openstreetmap.fr"
+      },
+      "head": {
+        "build": "20261221T1500Z",
+        "release": "data-2026-12-21-r50832929663",
+        "full": true,
+        "level": 1,
+        "timestamp": "2026-12-21T15:00:00Z",
+        "sequenceNumber": 125120,
+        "built": "2026-12-21T15:29:35Z",
+        "stream": "https://planet.openstreetmap.org/replication/hour",
+        "epoch": "8f41e1b81f8f482a",
+        "epoch_started": "2026-12-21T15:29:35Z",
+        "files": {
+          "hxb": {
+            "name": "russia-volga.1m.hxb",
+            "size": 212110300,
+            "sha256": "47b3f529932ded7014b0b903cbe5fcc99e6bea61e284cf4aa0c603317a23a8d8",
+            "patches": []
+          },
+          "route": {
+            "name": "russia-volga.route",
+            "size": 62564920,
+            "sha256": "c7d121e6a7fa91d597789920b7d6ce1aecb4df9478339546e2342a35b87c6a1f",
+            "patches": []
+          },
+          "areas": {
+            "name": "russia-volga.areas",
+            "size": 355563,
+            "sha256": "089003092b4b7f5d120411ad32723032521028f667b546625524198044d6034e",
+            "patches": []
+          },
+          "search": {
+            "name": "russia-volga.search",
+            "size": 66649756,
+            "sha256": "286df8e4e1c333397c473dd018bbd7461555899928c19eebf8ea05728e888d18",
+            "patches": []
+          }
+        },
+        "graph": {
+          "path": "graph/russia-volga/8f41e1b81f8f482a",
+          "days": [
+            "20261221"
+          ]
+        },
+        "bundle": {
+          "name": "russia-volga.tar.zst",
+          "size": 290303280,
+          "sha256": "070b4e3fc46fa99b700f274c320637928ffb45423ffed3e035498f3ba20005e6",
+          "members": [
+            {
+              "name": "russia-volga.1m.hxb",
+              "size": 212110300,
+              "sha256": "47b3f529932ded7014b0b903cbe5fcc99e6bea61e284cf4aa0c603317a23a8d8"
+            },
+            {
+              "name": "russia-volga.route",
+              "size": 62564920,
+              "sha256": "c7d121e6a7fa91d597789920b7d6ce1aecb4df9478339546e2342a35b87c6a1f"
+            },
+            {
+              "name": "russia-volga.areas",
+              "size": 355563,
+              "sha256": "089003092b4b7f5d120411ad32723032521028f667b546625524198044d6034e"
+            },
+            {
+              "name": "russia-volga.search",
+              "size": 66649756,
+              "sha256": "286df8e4e1c333397c473dd018bbd7461555899928c19eebf8ea05728e888d18"
+            },
+            {
+              "name": "russia-volga.coverage.geojson",
+              "size": 7581,
+              "sha256": "efed318de3a96a78ec71364c2d42b3e5a45255ce41aa3dbbd0ccb99ee733984a"
+            }
+          ]
+        }
+      }
+    },
     "saudi-arabia": {
       "release": "data-2026-12-21-r50757322016",
       "timestamp": "2026-12-21T08:00:00Z",
@@ -7878,5 +9278,5 @@
       }
     }
   },
-  "updated": "2026-12-21T09:07:42Z"
+  "updated": "2026-12-21T15:33:27Z"
 }
