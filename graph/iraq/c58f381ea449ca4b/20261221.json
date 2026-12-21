@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:46:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "iraq.1m.hxb",
+      "sha256": "6be808160eba4214b5cb2319783ebc9941477ba8781e29c9237691bcbc8d027d",
+      "size": 27481377
+     },
+     {
+      "name": "iraq.route",
+      "sha256": "0aaf4e85632490dae89b6a919c746b89a4570a4cb8fa11a5d8878118b9f67c57",
+      "size": 20861696
+     },
+     {
+      "name": "iraq.areas",
+      "sha256": "b292a7d3ff03eb43ec3a115ac59f36d33bff63c250cb8655595874a9b7e40535",
+      "size": 99794
+     },
+     {
+      "name": "iraq.search",
+      "sha256": "272cb4a136f29707bd6f62b9cc8acb6163027dff6c2c7eb6093e336f62d12528",
+      "size": 17922747
+     },
+     {
+      "name": "iraq.coverage.geojson",
+      "sha256": "dd30d01ba524ae950a3afa0b6e9f3d906828b95c7277ba5ffe630b5bfb4eea76",
+      "size": 45818
+     }
+    ],
+    "name": "iraq.tar.zst",
+    "sha256": "9739098ddc2d1a46b82bc257f19e5a94a0e60ac7bff0f506239d229e0a101a96",
+    "size": 46418006
+   },
+   "epoch": "c58f381ea449ca4b",
+   "epoch_started": "2026-12-21T08:46:19Z",
+   "files": {
+    "areas": {
+     "name": "iraq.areas",
+     "sha256": "b292a7d3ff03eb43ec3a115ac59f36d33bff63c250cb8655595874a9b7e40535",
+     "size": 99794
+    },
+    "hxb": {
+     "name": "iraq.1m.hxb",
+     "sha256": "6be808160eba4214b5cb2319783ebc9941477ba8781e29c9237691bcbc8d027d",
+     "size": 27481377
+    },
+    "route": {
+     "name": "iraq.route",
+     "sha256": "0aaf4e85632490dae89b6a919c746b89a4570a4cb8fa11a5d8878118b9f67c57",
+     "size": 20861696
+    },
+    "search": {
+     "name": "iraq.search",
+     "sha256": "272cb4a136f29707bd6f62b9cc8acb6163027dff6c2c7eb6093e336f62d12528",
+     "size": 17922747
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "iraq",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "c58f381ea449ca4b",
+ "region": "iraq",
+ "schema": 1
+}
