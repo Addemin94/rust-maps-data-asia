@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1500Z",
+   "built": "2026-12-21T15:30:37Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-northwestern.1m.hxb",
+      "sha256": "2e83c238cafac2d8f66436185538296dce91afe3f1ecc56547562f0b54e23da2",
+      "size": 176060305
+     },
+     {
+      "name": "russia-northwestern.route",
+      "sha256": "7c3223529aa6688ce2c2a68bd241d93b4d893814a52916a5b53c71d7fefae1db",
+      "size": 42334128
+     },
+     {
+      "name": "russia-northwestern.areas",
+      "sha256": "f91e44887cbd47d1f97076bee9fec6ee8ddfab3e34370411ae8c6096f0c9400a",
+      "size": 103991
+     },
+     {
+      "name": "russia-northwestern.search",
+      "sha256": "e2ae8c177d29e2b2511a4bb98c90ad0c4bc6d861504da89acea21c5f6a5749f7",
+      "size": 38262283
+     },
+     {
+      "name": "russia-northwestern.coverage.geojson",
+      "sha256": "7e4b11de9da28192ba1a0c549d09346f4ac9bef787e2a3ad9ab6206d614813d7",
+      "size": 13708
+     }
+    ],
+    "name": "russia-northwestern.tar.zst",
+    "sha256": "bdd3a0b3029ee306179ba1ae2a28869e8f9e77d6c128ef9ab2bbcfd6c1dd8fa6",
+    "size": 220595391
+   },
+   "epoch": "9ab0305b2244cccf",
+   "epoch_started": "2026-12-21T15:30:37Z",
+   "files": {
+    "areas": {
+     "name": "russia-northwestern.areas",
+     "sha256": "f91e44887cbd47d1f97076bee9fec6ee8ddfab3e34370411ae8c6096f0c9400a",
+     "size": 103991
+    },
+    "hxb": {
+     "name": "russia-northwestern.1m.hxb",
+     "sha256": "2e83c238cafac2d8f66436185538296dce91afe3f1ecc56547562f0b54e23da2",
+     "size": 176060305
+    },
+    "route": {
+     "name": "russia-northwestern.route",
+     "sha256": "7c3223529aa6688ce2c2a68bd241d93b4d893814a52916a5b53c71d7fefae1db",
+     "size": 42334128
+    },
+    "search": {
+     "name": "russia-northwestern.search",
+     "sha256": "e2ae8c177d29e2b2511a4bb98c90ad0c4bc6d861504da89acea21c5f6a5749f7",
+     "size": 38262283
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "russia-northwestern",
+   "release": "data-2026-12-21-r50832929663",
+   "sequenceNumber": 125120,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T15:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "9ab0305b2244cccf",
+ "region": "russia-northwestern",
+ "schema": 1
+}
