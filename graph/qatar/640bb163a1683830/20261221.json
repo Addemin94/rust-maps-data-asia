@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T09:02:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "qatar.1m.hxb",
+      "sha256": "883bac20183c43d381a8a94ce507fd43746fdd3d27b7bb412a4a1d139a6c10e5",
+      "size": 5876159
+     },
+     {
+      "name": "qatar.route",
+      "sha256": "994ad2c94bba29144a9359d757f005c5c5759f35e4ed95b542c9909451de8703",
+      "size": 5098336
+     },
+     {
+      "name": "qatar.areas",
+      "sha256": "98974b09ad8d276069701dc26000742b301f33ae4a6b5597a78ced4b08e5d36e",
+      "size": 4626
+     },
+     {
+      "name": "qatar.search",
+      "sha256": "77a34563902697ed16793bb7517a2a2a95e8c461cc3122391bccbd3167900a82",
+      "size": 1944167
+     },
+     {
+      "name": "qatar.coverage.geojson",
+      "sha256": "7a3d9826e2d3ff6ffe79a4a164e0cb3a8eee98edf967cea0c5f5c3a5fbf8d117",
+      "size": 2746
+     }
+    ],
+    "name": "qatar.tar.zst",
+    "sha256": "307591233044508d0d3f9f93b548ba606073e8343de5c3616d365ff9d2339e54",
+    "size": 10188165
+   },
+   "epoch": "640bb163a1683830",
+   "epoch_started": "2026-12-21T09:02:12Z",
+   "files": {
+    "areas": {
+     "name": "qatar.areas",
+     "sha256": "98974b09ad8d276069701dc26000742b301f33ae4a6b5597a78ced4b08e5d36e",
+     "size": 4626
+    },
+    "hxb": {
+     "name": "qatar.1m.hxb",
+     "sha256": "883bac20183c43d381a8a94ce507fd43746fdd3d27b7bb412a4a1d139a6c10e5",
+     "size": 5876159
+    },
+    "route": {
+     "name": "qatar.route",
+     "sha256": "994ad2c94bba29144a9359d757f005c5c5759f35e4ed95b542c9909451de8703",
+     "size": 5098336
+    },
+    "search": {
+     "name": "qatar.search",
+     "sha256": "77a34563902697ed16793bb7517a2a2a95e8c461cc3122391bccbd3167900a82",
+     "size": 1944167
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "qatar",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "640bb163a1683830",
+ "region": "qatar",
+ "schema": 1
+}
