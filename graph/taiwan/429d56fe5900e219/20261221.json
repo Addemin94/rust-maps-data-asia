@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:33:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "taiwan.1m.hxb",
+      "sha256": "0538373e1e04dc977b2cf2dc04efad79bbc7d3897f9f7f2b8e4b81ce0523bcf2",
+      "size": 140366304
+     },
+     {
+      "name": "taiwan.route",
+      "sha256": "d406f80beb7528b6153878b8b19891b9a6c103ee8a3fd003393b48714623aec6",
+      "size": 30917368
+     },
+     {
+      "name": "taiwan.areas",
+      "sha256": "d46d3f6bce4ef78f4d3e0588a807e6045a55d67ae40dfd33ce24557da6843e54",
+      "size": 428968
+     },
+     {
+      "name": "taiwan.search",
+      "sha256": "bedc8049e2f20ffb93a3cea3fc918531b1ac92ac53e0036e0b27997722f244d6",
+      "size": 177583711
+     },
+     {
+      "name": "taiwan.coverage.geojson",
+      "sha256": "fba4611414ca4de9d97ca7aa1dd8432ffdf94dc55dd3e3f9d0b7bc6d06636d0e",
+      "size": 16734
+     }
+    ],
+    "name": "taiwan.tar.zst",
+    "sha256": "a80537a81cae9dffd11dd285c200b6413d6235b28641455d832baff567566f94",
+    "size": 227273586
+   },
+   "epoch": "429d56fe5900e219",
+   "epoch_started": "2026-12-21T08:33:12Z",
+   "files": {
+    "areas": {
+     "name": "taiwan.areas",
+     "sha256": "d46d3f6bce4ef78f4d3e0588a807e6045a55d67ae40dfd33ce24557da6843e54",
+     "size": 428968
+    },
+    "hxb": {
+     "name": "taiwan.1m.hxb",
+     "sha256": "0538373e1e04dc977b2cf2dc04efad79bbc7d3897f9f7f2b8e4b81ce0523bcf2",
+     "size": 140366304
+    },
+    "route": {
+     "name": "taiwan.route",
+     "sha256": "d406f80beb7528b6153878b8b19891b9a6c103ee8a3fd003393b48714623aec6",
+     "size": 30917368
+    },
+    "search": {
+     "name": "taiwan.search",
+     "sha256": "bedc8049e2f20ffb93a3cea3fc918531b1ac92ac53e0036e0b27997722f244d6",
+     "size": 177583711
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "taiwan",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "429d56fe5900e219",
+ "region": "taiwan",
+ "schema": 1
+}
