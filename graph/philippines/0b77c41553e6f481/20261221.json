@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:22:21Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "philippines.1m.hxb",
+      "sha256": "0e8836cad03f6e760b84ace0ae74fb4a54b01ace6458c6e4823666a35f64d748",
+      "size": 152423617
+     },
+     {
+      "name": "philippines.route",
+      "sha256": "d87fbdf8c000e0db89c0b5841cc7d79404ca6bfe517ac01c0888adf9dc4af0df",
+      "size": 44156144
+     },
+     {
+      "name": "philippines.areas",
+      "sha256": "7a0052e83b09246f4bce4faad6ff397746a016a90d21dca44eeeeb231466ac1b",
+      "size": 447745
+     },
+     {
+      "name": "philippines.search",
+      "sha256": "f6f38cf2d1cd8006db773765f053f8c3ff886a66aa3f7623043d527376ae97da",
+      "size": 38834711
+     },
+     {
+      "name": "philippines.coverage.geojson",
+      "sha256": "d5a6fb8e69d7b65b9ea9f01913654cf7abacea2adecdfc2b17c0911da9b148ba",
+      "size": 1499
+     }
+    ],
+    "name": "philippines.tar.zst",
+    "sha256": "a24acc1f41a663b7a0aba478d9a4f471f1bec7d58a42358727f4866f95511417",
+    "size": 197231712
+   },
+   "epoch": "0b77c41553e6f481",
+   "epoch_started": "2026-12-21T08:22:21Z",
+   "files": {
+    "areas": {
+     "name": "philippines.areas",
+     "sha256": "7a0052e83b09246f4bce4faad6ff397746a016a90d21dca44eeeeb231466ac1b",
+     "size": 447745
+    },
+    "hxb": {
+     "name": "philippines.1m.hxb",
+     "sha256": "0e8836cad03f6e760b84ace0ae74fb4a54b01ace6458c6e4823666a35f64d748",
+     "size": 152423617
+    },
+    "route": {
+     "name": "philippines.route",
+     "sha256": "d87fbdf8c000e0db89c0b5841cc7d79404ca6bfe517ac01c0888adf9dc4af0df",
+     "size": 44156144
+    },
+    "search": {
+     "name": "philippines.search",
+     "sha256": "f6f38cf2d1cd8006db773765f053f8c3ff886a66aa3f7623043d527376ae97da",
+     "size": 38834711
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "philippines",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "0b77c41553e6f481",
+ "region": "philippines",
+ "schema": 1
+}
