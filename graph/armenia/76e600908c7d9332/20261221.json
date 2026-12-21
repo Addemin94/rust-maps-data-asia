@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:48:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "armenia.1m.hxb",
+      "sha256": "39ea3833739e2e89a31212dd8ff521b62b465a95a5f97f468622f2874ae15cbf",
+      "size": 15033268
+     },
+     {
+      "name": "armenia.route",
+      "sha256": "1ce05629fb52762e47893b8397b7b87e3f834c796a94a1d6662c73dadf4253cf",
+      "size": 4997520
+     },
+     {
+      "name": "armenia.areas",
+      "sha256": "e45fc8a9694d5272703e1e42ed69af1a6e19e7f3139a6cd0bb4a278c941e1f5b",
+      "size": 19685
+     },
+     {
+      "name": "armenia.search",
+      "sha256": "36ffdf6a4a77fefb5cd273fc78093dd11e19b5a0b6090f7e88cbf8475b5468f6",
+      "size": 4654771
+     },
+     {
+      "name": "armenia.coverage.geojson",
+      "sha256": "0a723c2cd3caf8e07cec511e97b6d8a240b9acce803427f1af03d8b5360e67cc",
+      "size": 6565
+     }
+    ],
+    "name": "armenia.tar.zst",
+    "sha256": "a28f53521b27d5990e5e1670897764c95f26d009a0499be9df1630b6e8266545",
+    "size": 20828779
+   },
+   "epoch": "76e600908c7d9332",
+   "epoch_started": "2026-12-21T08:48:54Z",
+   "files": {
+    "areas": {
+     "name": "armenia.areas",
+     "sha256": "e45fc8a9694d5272703e1e42ed69af1a6e19e7f3139a6cd0bb4a278c941e1f5b",
+     "size": 19685
+    },
+    "hxb": {
+     "name": "armenia.1m.hxb",
+     "sha256": "39ea3833739e2e89a31212dd8ff521b62b465a95a5f97f468622f2874ae15cbf",
+     "size": 15033268
+    },
+    "route": {
+     "name": "armenia.route",
+     "sha256": "1ce05629fb52762e47893b8397b7b87e3f834c796a94a1d6662c73dadf4253cf",
+     "size": 4997520
+    },
+    "search": {
+     "name": "armenia.search",
+     "sha256": "36ffdf6a4a77fefb5cd273fc78093dd11e19b5a0b6090f7e88cbf8475b5468f6",
+     "size": 4654771
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "armenia",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "76e600908c7d9332",
+ "region": "armenia",
+ "schema": 1
+}
