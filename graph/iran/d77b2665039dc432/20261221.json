@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:37:30Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "iran.1m.hxb",
+      "sha256": "59d8def38ba45f127df83b0cfca1a21d816188c0ade446ed819a76a56f77c7b0",
+      "size": 68811852
+     },
+     {
+      "name": "iran.route",
+      "sha256": "3952854949fce72da2a9453049c0dbd8db4a9ad6776a35639cd3fff98ad8c950",
+      "size": 66391328
+     },
+     {
+      "name": "iran.areas",
+      "sha256": "9953394330af1d60362e0a17854519b4b5e0984ce0606a71b8bad80609ded2c5",
+      "size": 587620
+     },
+     {
+      "name": "iran.search",
+      "sha256": "d04f49731d31bd30bfd65e8d72e6080befd7591ae068c385975f0f93616e7b69",
+      "size": 65921871
+     },
+     {
+      "name": "iran.coverage.geojson",
+      "sha256": "63a91c761bd859f6f3a6293ee8e078f0d46d6c93d77ad357c9cf893a55535673",
+      "size": 46613
+     }
+    ],
+    "name": "iran.tar.zst",
+    "sha256": "43e85592c57a3fbb3a72177e9e10315305e3d141911d731b0a9a1ab6af0350ae",
+    "size": 138562038
+   },
+   "epoch": "d77b2665039dc432",
+   "epoch_started": "2026-12-21T08:37:30Z",
+   "files": {
+    "areas": {
+     "name": "iran.areas",
+     "sha256": "9953394330af1d60362e0a17854519b4b5e0984ce0606a71b8bad80609ded2c5",
+     "size": 587620
+    },
+    "hxb": {
+     "name": "iran.1m.hxb",
+     "sha256": "59d8def38ba45f127df83b0cfca1a21d816188c0ade446ed819a76a56f77c7b0",
+     "size": 68811852
+    },
+    "route": {
+     "name": "iran.route",
+     "sha256": "3952854949fce72da2a9453049c0dbd8db4a9ad6776a35639cd3fff98ad8c950",
+     "size": 66391328
+    },
+    "search": {
+     "name": "iran.search",
+     "sha256": "d04f49731d31bd30bfd65e8d72e6080befd7591ae068c385975f0f93616e7b69",
+     "size": 65921871
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "iran",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d77b2665039dc432",
+ "region": "iran",
+ "schema": 1
+}
