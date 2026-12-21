@@ -1,6 +1,6 @@
 # rust-maps-data-asia
 
-Prebuilt map data of **Asia** for **rust-maps**, a compact OpenStreetMap backend (reverse and
+Prebuilt map data of **Asia** (Russia included, as its 8 federal districts) for **rust-maps**, a compact OpenStreetMap backend (reverse and
 forward geocoding, routing, road snapping, map matching) meant to serve a whole region, and one
 day the planet, from a Raspberry Pi.
 
