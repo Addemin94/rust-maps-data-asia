@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:22:30Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "vietnam.1m.hxb",
+      "sha256": "9b309135411e26fb69d8e3a24a9b9af28b15f343e26656a2abdff6bfc9434c64",
+      "size": 115909351
+     },
+     {
+      "name": "vietnam.route",
+      "sha256": "a17ffe228a38d5178d3b997f44b9d2d8a7ab50ec05edfe4c52fac3b684e803fd",
+      "size": 120724672
+     },
+     {
+      "name": "vietnam.areas",
+      "sha256": "9ccbe7feba5ee1edff01372de28bf4280b6a3b435b9b4bfddca746c4f4f4a231",
+      "size": 597851
+     },
+     {
+      "name": "vietnam.search",
+      "sha256": "4fc385a60c6b99a66c0ed7a1b12457f95627e1593268337987616560e7670ab1",
+      "size": 29023262
+     },
+     {
+      "name": "vietnam.coverage.geojson",
+      "sha256": "64b0ccdc322186cd7b8a69faa7558ea18cad20d0d210bc0ba892aa82013b33b3",
+      "size": 120579
+     }
+    ],
+    "name": "vietnam.tar.zst",
+    "sha256": "61fea239cb8ff38741cde2538558331264f37b94cf71fd599b34bfb563b3aaf8",
+    "size": 199499647
+   },
+   "epoch": "415494fbee709aa3",
+   "epoch_started": "2026-12-21T08:22:30Z",
+   "files": {
+    "areas": {
+     "name": "vietnam.areas",
+     "sha256": "9ccbe7feba5ee1edff01372de28bf4280b6a3b435b9b4bfddca746c4f4f4a231",
+     "size": 597851
+    },
+    "hxb": {
+     "name": "vietnam.1m.hxb",
+     "sha256": "9b309135411e26fb69d8e3a24a9b9af28b15f343e26656a2abdff6bfc9434c64",
+     "size": 115909351
+    },
+    "route": {
+     "name": "vietnam.route",
+     "sha256": "a17ffe228a38d5178d3b997f44b9d2d8a7ab50ec05edfe4c52fac3b684e803fd",
+     "size": 120724672
+    },
+    "search": {
+     "name": "vietnam.search",
+     "sha256": "4fc385a60c6b99a66c0ed7a1b12457f95627e1593268337987616560e7670ab1",
+     "size": 29023262
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "vietnam",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "415494fbee709aa3",
+ "region": "vietnam",
+ "schema": 1
+}
