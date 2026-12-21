@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T1500Z",
+   "built": "2026-12-21T15:29:56Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-siberian.1m.hxb",
+      "sha256": "b8960f242e7c4e1ecfd664aff38ba56223027991ba71980a12cf2d8fd5960641",
+      "size": 160918672
+     },
+     {
+      "name": "russia-siberian.route",
+      "sha256": "31481c62ca5d37b5670994514c4bdb69740e052de3dce1368de86b815d60780b",
+      "size": 36901736
+     },
+     {
+      "name": "russia-siberian.areas",
+      "sha256": "c08bb8acaf40a7dddfe8777c9e0b0cd169ba8f3fb17948dea95210b55f59b1b7",
+      "size": 179197
+     },
+     {
+      "name": "russia-siberian.search",
+      "sha256": "aea73fd19be7dba979aea801d200ad8a155755937d72039912a5a8eaa84312b4",
+      "size": 36364616
+     },
+     {
+      "name": "russia-siberian.coverage.geojson",
+      "sha256": "f56841fe22d71fe3dd1fff1daaa500f5c25a50a15c7bc11c3811c7a857ed5936",
+      "size": 15394
+     }
+    ],
+    "name": "russia-siberian.tar.zst",
+    "sha256": "7204ce6afde23297abc4c0e3a45662e3831a5416909e95d950041025a0dbdd07",
+    "size": 205266372
+   },
+   "epoch": "5dd17bfa0ad33e50",
+   "epoch_started": "2026-12-21T15:29:56Z",
+   "files": {
+    "areas": {
+     "name": "russia-siberian.areas",
+     "sha256": "c08bb8acaf40a7dddfe8777c9e0b0cd169ba8f3fb17948dea95210b55f59b1b7",
+     "size": 179197
+    },
+    "hxb": {
+     "name": "russia-siberian.1m.hxb",
+     "sha256": "b8960f242e7c4e1ecfd664aff38ba56223027991ba71980a12cf2d8fd5960641",
+     "size": 160918672
+    },
+    "route": {
+     "name": "russia-siberian.route",
+     "sha256": "31481c62ca5d37b5670994514c4bdb69740e052de3dce1368de86b815d60780b",
+     "size": 36901736
+    },
+    "search": {
+     "name": "russia-siberian.search",
+     "sha256": "aea73fd19be7dba979aea801d200ad8a155755937d72039912a5a8eaa84312b4",
+     "size": 36364616
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "russia-siberian",
+   "release": "data-2026-12-21-r50832929663",
+   "sequenceNumber": 125120,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T15:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "5dd17bfa0ad33e50",
+ "region": "russia-siberian",
+ "schema": 1
+}
