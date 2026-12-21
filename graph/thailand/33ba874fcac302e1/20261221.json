@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:18:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "thailand.1m.hxb",
+      "sha256": "a6bbe0f68384a7066cf389aa8e823cb2bd83716c7ddd09711fa65818a5cd5d68",
+      "size": 89306955
+     },
+     {
+      "name": "thailand.route",
+      "sha256": "9ef2aadbe24c9e2c0a07a16215cf26c4a6ddb2290089c9b9704614ba2390d827",
+      "size": 92669088
+     },
+     {
+      "name": "thailand.areas",
+      "sha256": "b2d0a5f9d7545115b1ed5f2b1a9e426aec737604b68aa3a38c2684a6d6d278b6",
+      "size": 193100
+     },
+     {
+      "name": "thailand.search",
+      "sha256": "df108b864f8c770541301ea28bc4e00671b4340fb5d2fff5fc04847a0ad008f4",
+      "size": 27788960
+     },
+     {
+      "name": "thailand.coverage.geojson",
+      "sha256": "3b0acb09b4e1feb439a605990d1d74c1edb102b3d24f0f0f579b09eb6b1e9424",
+      "size": 46314
+     }
+    ],
+    "name": "thailand.tar.zst",
+    "sha256": "ad2f0d28e8522ab262fc7e9d34932b67cc17558d66bf71098e27a8be41f3642b",
+    "size": 157076528
+   },
+   "epoch": "33ba874fcac302e1",
+   "epoch_started": "2026-12-21T08:18:54Z",
+   "files": {
+    "areas": {
+     "name": "thailand.areas",
+     "sha256": "b2d0a5f9d7545115b1ed5f2b1a9e426aec737604b68aa3a38c2684a6d6d278b6",
+     "size": 193100
+    },
+    "hxb": {
+     "name": "thailand.1m.hxb",
+     "sha256": "a6bbe0f68384a7066cf389aa8e823cb2bd83716c7ddd09711fa65818a5cd5d68",
+     "size": 89306955
+    },
+    "route": {
+     "name": "thailand.route",
+     "sha256": "9ef2aadbe24c9e2c0a07a16215cf26c4a6ddb2290089c9b9704614ba2390d827",
+     "size": 92669088
+    },
+    "search": {
+     "name": "thailand.search",
+     "sha256": "df108b864f8c770541301ea28bc4e00671b4340fb5d2fff5fc04847a0ad008f4",
+     "size": 27788960
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "thailand",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "33ba874fcac302e1",
+ "region": "thailand",
+ "schema": 1
+}
