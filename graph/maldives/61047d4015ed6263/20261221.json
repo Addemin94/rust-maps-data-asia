@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T09:05:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "maldives.1m.hxb",
+      "sha256": "20900da2f3e1b75c406e0a9f863027b01286359e09f093a7052465eaf0832af9",
+      "size": 1210605
+     },
+     {
+      "name": "maldives.route",
+      "sha256": "3af9280e946b2e012da6c7f17ecc0324016f372bbc36167b2181aeced906141e",
+      "size": 352680
+     },
+     {
+      "name": "maldives.areas",
+      "sha256": "54de87cc6aa14b8978a26609861f3e560e2ce632ab580220484ed0b4b995931c",
+      "size": 1904
+     },
+     {
+      "name": "maldives.search",
+      "sha256": "15ef94ad098f6e0cfd4598f39c1ab0152d98359bb6deebe8572120b535c4e696",
+      "size": 684913
+     },
+     {
+      "name": "maldives.coverage.geojson",
+      "sha256": "775591dd40b61ef7a2a36d7617768eb122ca3327e0ba52c3b012f0ddbf9763c4",
+      "size": 992
+     }
+    ],
+    "name": "maldives.tar.zst",
+    "sha256": "d9cfdd6a23149fb0fbee2c2621a2d84e97d5bf02e0674c5d3c469b74b161114a",
+    "size": 1776593
+   },
+   "epoch": "61047d4015ed6263",
+   "epoch_started": "2026-12-21T09:05:10Z",
+   "files": {
+    "areas": {
+     "name": "maldives.areas",
+     "sha256": "54de87cc6aa14b8978a26609861f3e560e2ce632ab580220484ed0b4b995931c",
+     "size": 1904
+    },
+    "hxb": {
+     "name": "maldives.1m.hxb",
+     "sha256": "20900da2f3e1b75c406e0a9f863027b01286359e09f093a7052465eaf0832af9",
+     "size": 1210605
+    },
+    "route": {
+     "name": "maldives.route",
+     "sha256": "3af9280e946b2e012da6c7f17ecc0324016f372bbc36167b2181aeced906141e",
+     "size": 352680
+    },
+    "search": {
+     "name": "maldives.search",
+     "sha256": "15ef94ad098f6e0cfd4598f39c1ab0152d98359bb6deebe8572120b535c4e696",
+     "size": 684913
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "maldives",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "61047d4015ed6263",
+ "region": "maldives",
+ "schema": 1
+}
