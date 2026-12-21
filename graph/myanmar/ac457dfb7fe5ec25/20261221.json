@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:30:43Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "myanmar.1m.hxb",
+      "sha256": "e8e8e803b9a5dde1cc14ab7378a1c734a59ccf05defb904ee4eb107f4ed4eb97",
+      "size": 78990839
+     },
+     {
+      "name": "myanmar.route",
+      "sha256": "6cb36108ccbc7b5730ad1cc2d63fd0c5d644878cadd66afd3a405df544803068",
+      "size": 28016952
+     },
+     {
+      "name": "myanmar.areas",
+      "sha256": "c3b15865d0704d76ac3582bf00f1d68bc08ed4b455143d8dca7eda83fecf754f",
+      "size": 145512
+     },
+     {
+      "name": "myanmar.search",
+      "sha256": "596c5c249e4199e6556f6181860fef7ca0906846892d2491617491ba0a7ce7b4",
+      "size": 13588343
+     },
+     {
+      "name": "myanmar.coverage.geojson",
+      "sha256": "36a3b3c458fb0818cab948f592af12201750f977315b1414ee0248c23f8abf33",
+      "size": 14407
+     }
+    ],
+    "name": "myanmar.tar.zst",
+    "sha256": "860e39a5635f670da4ee2ff35921d006a4148e71ea824c3c8ec68fe2ca9a77f6",
+    "size": 102252966
+   },
+   "epoch": "ac457dfb7fe5ec25",
+   "epoch_started": "2026-12-21T08:30:43Z",
+   "files": {
+    "areas": {
+     "name": "myanmar.areas",
+     "sha256": "c3b15865d0704d76ac3582bf00f1d68bc08ed4b455143d8dca7eda83fecf754f",
+     "size": 145512
+    },
+    "hxb": {
+     "name": "myanmar.1m.hxb",
+     "sha256": "e8e8e803b9a5dde1cc14ab7378a1c734a59ccf05defb904ee4eb107f4ed4eb97",
+     "size": 78990839
+    },
+    "route": {
+     "name": "myanmar.route",
+     "sha256": "6cb36108ccbc7b5730ad1cc2d63fd0c5d644878cadd66afd3a405df544803068",
+     "size": 28016952
+    },
+    "search": {
+     "name": "myanmar.search",
+     "sha256": "596c5c249e4199e6556f6181860fef7ca0906846892d2491617491ba0a7ce7b4",
+     "size": 13588343
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "myanmar",
+   "release": "data-2026-12-21-r50757322016",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "ac457dfb7fe5ec25",
+ "region": "myanmar",
+ "schema": 1
+}
