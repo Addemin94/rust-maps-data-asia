@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T08:24:38Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "maldives.1m.hxb",
+      "sha256": "9a98046c9a9a88034121a73d42893f3f98b6e40587cee69c0e24e2d74c292f8d",
+      "size": 1210626
+     },
+     {
+      "name": "maldives.route",
+      "sha256": "981c47cdec053a3893ded57318d143763a35211d96f30722a9900b2cbdb36df0",
+      "size": 352680
+     },
+     {
+      "name": "maldives.areas",
+      "sha256": "69a6b3be373d0b7c150dee3ec8f5b5668d5634f6fdf7c347a2abee186272aed2",
+      "size": 1904
+     },
+     {
+      "name": "maldives.search",
+      "sha256": "bcec1d42ac2125f2dd753063219a8f6d4bae47baf9b77579e4d19bb80c3994b5",
+      "size": 684977
+     },
+     {
+      "name": "maldives.coverage.geojson",
+      "sha256": "775591dd40b61ef7a2a36d7617768eb122ca3327e0ba52c3b012f0ddbf9763c4",
+      "size": 992
+     }
+    ],
+    "name": "maldives.tar.zst",
+    "sha256": "3162d0713a5c1afaa3e1dbd9509d6173b7ce8322484904e0976a2ce70c166fb3",
+    "size": 1776789
+   },
+   "epoch": "61047d4015ed6263",
+   "epoch_started": "2026-12-21T09:05:10Z",
+   "files": {
+    "areas": {
+     "name": "maldives.areas",
+     "sha256": "69a6b3be373d0b7c150dee3ec8f5b5668d5634f6fdf7c347a2abee186272aed2",
+     "size": 1904
+    },
+    "hxb": {
+     "logical_sha256": "b96eabf72f8d891a39dba0483ccabd2eb94f1697d705639e35e17d1000ba9ea9",
+     "name": "maldives.1m.hxb",
+     "sha256": "9a98046c9a9a88034121a73d42893f3f98b6e40587cee69c0e24e2d74c292f8d",
+     "size": 1210626
+    },
+    "route": {
+     "name": "maldives.route",
+     "sha256": "981c47cdec053a3893ded57318d143763a35211d96f30722a9900b2cbdb36df0",
+     "size": 352680
+    },
+    "search": {
+     "name": "maldives.search",
+     "sha256": "bcec1d42ac2125f2dd753063219a8f6d4bae47baf9b77579e4d19bb80c3994b5",
+     "size": 684977
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "54de87cc6aa14b8978a26609861f3e560e2ce632ab580220484ed0b4b995931c",
+      "from": "20261221T0800Z",
+      "name": "maldives.areas.from-54de87cc6aa1.patch",
+      "sha256": "9095683f04e6896bbbb0f969f588857f1fb39ce083f97eb5f9ff4f5258009237",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "20900da2f3e1b75c406e0a9f863027b01286359e09f093a7052465eaf0832af9",
+      "from": "20261221T0800Z",
+      "name": "maldives.1m.from-20900da2f3e1.patch",
+      "sha256": "908de9fc9a59998c858649348cfc5e12634b8797c1ff3db6ed9b17870e1db910",
+      "size": 25572
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3af9280e946b2e012da6c7f17ecc0324016f372bbc36167b2181aeced906141e",
+      "from": "20261221T0800Z",
+      "name": "maldives.route.from-3af9280e946b.patch",
+      "sha256": "8d9d2cb7e38980f8bcd3138c544601c811f2fcae93165e8def4d0112ce17b88a",
+      "size": 1598
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "15ef94ad098f6e0cfd4598f39c1ab0152d98359bb6deebe8572120b535c4e696",
+      "from": "20261221T0800Z",
+      "name": "maldives.search.from-15ef94ad098f.patch",
+      "sha256": "0272e3d030d7f3efd3398d5f7eb6f6106f44aca03d92a3b3c4dae44f378a375f",
+      "size": 651
+     }
+    ]
+   },
+   "region": "maldives",
+   "release": "data-2026-12-22-r51005506447",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "61047d4015ed6263",
+ "region": "maldives",
+ "schema": 1
+}
