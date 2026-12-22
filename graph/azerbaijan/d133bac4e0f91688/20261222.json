@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T08:22:04Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "azerbaijan.1m.hxb",
+      "sha256": "1b1be4c1345fa57cf5ca36ca2b2751811622ab66ece831db5a32157cdf2f09a8",
+      "size": 12980080
+     },
+     {
+      "name": "azerbaijan.route",
+      "sha256": "d7f381fd1bb18b716977abd7bcb64b55465a3b733650f2138fd18514e738cb6e",
+      "size": 9916024
+     },
+     {
+      "name": "azerbaijan.areas",
+      "sha256": "6ae38a11e994db75257a102eea33fe202ebc038471337516f5088e0631cb1038",
+      "size": 7487
+     },
+     {
+      "name": "azerbaijan.search",
+      "sha256": "bdb25e6401661656ec437cf272b59e857142ab2933076e1d54672b35858a5c65",
+      "size": 5442781
+     },
+     {
+      "name": "azerbaijan.coverage.geojson",
+      "sha256": "e8866e561bc4c73975362349e9886e4ff127aaa257ec337aa4c57f1102af093e",
+      "size": 47924
+     }
+    ],
+    "name": "azerbaijan.tar.zst",
+    "sha256": "e28541a9de98c085151960657313f3410d6c88ce6a86d4958d302240c7665f6c",
+    "size": 22213458
+   },
+   "epoch": "d133bac4e0f91688",
+   "epoch_started": "2026-12-21T08:53:36Z",
+   "files": {
+    "areas": {
+     "name": "azerbaijan.areas",
+     "sha256": "6ae38a11e994db75257a102eea33fe202ebc038471337516f5088e0631cb1038",
+     "size": 7487
+    },
+    "hxb": {
+     "logical_sha256": "eac1bc933c02c562a01a8a94dc514a90d733b8ac3c349a2590e26d906d97712b",
+     "name": "azerbaijan.1m.hxb",
+     "sha256": "1b1be4c1345fa57cf5ca36ca2b2751811622ab66ece831db5a32157cdf2f09a8",
+     "size": 12980080
+    },
+    "route": {
+     "name": "azerbaijan.route",
+     "sha256": "d7f381fd1bb18b716977abd7bcb64b55465a3b733650f2138fd18514e738cb6e",
+     "size": 9916024
+    },
+    "search": {
+     "name": "azerbaijan.search",
+     "sha256": "bdb25e6401661656ec437cf272b59e857142ab2933076e1d54672b35858a5c65",
+     "size": 5442781
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0fcbd405965c2e97bfd5e6926e9c8b642c263068ce5e4f7842e74da4c4e844af",
+      "from": "20261221T0800Z",
+      "name": "azerbaijan.areas.from-0fcbd405965c.patch",
+      "sha256": "752f7eb73f3e86828857469a3dbea6a63a7fe0efd274955c1e3ed176f3c41bee",
+      "size": 138
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8246998f57c94600dfdd2984ba475f551ce97e2b638e21bdd4725662ab622e1d",
+      "from": "20261221T0800Z",
+      "name": "azerbaijan.1m.from-8246998f57c9.patch",
+      "sha256": "777bae10df79d09c95f1197996d94a15a07f6c8b014e453f360dca1a8bd52f70",
+      "size": 625982
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e855c4b9ead2b0c4a9e36f7262a35732f3b9b79bc3f4a32b4004e67fb8c2a187",
+      "from": "20261221T0800Z",
+      "name": "azerbaijan.route.from-e855c4b9ead2.patch",
+      "sha256": "6f2f29f312bc28926c881e02456c42b124acb6522f3e60806ef9739230d60e44",
+      "size": 24850
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "66387d5e12d03ab18b59ab8af839912b0b2c85f745d42d501c0b9202e8564776",
+      "from": "20261221T0800Z",
+      "name": "azerbaijan.search.from-66387d5e12d0.patch",
+      "sha256": "6ff50b3064fbf8a1caf37ce905b53d2b1616071afb3989a2a796189082a1389b",
+      "size": 1093
+     }
+    ]
+   },
+   "region": "azerbaijan",
+   "release": "data-2026-12-22-r51005506447",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "d133bac4e0f91688",
+ "region": "azerbaijan",
+ "schema": 1
+}
