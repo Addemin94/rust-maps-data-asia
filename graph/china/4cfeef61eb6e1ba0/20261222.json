@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T08:10:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "china.1m.hxb",
+      "sha256": "53886658c0e80b4cf2a695dbd581ffe9952204bc7fb031101c1f447899b63796",
+      "size": 523456960
+     },
+     {
+      "name": "china.route",
+      "sha256": "3761cc60c3455405f6082f10e253f35ebcd7929081cc824f091107dd069e8ef2",
+      "size": 331633440
+     },
+     {
+      "name": "china.areas",
+      "sha256": "9170cb60a0582f8c55ab42eb7bbda09700d34bcc5145dbcfd06c06eceebac6bc",
+      "size": 2036761
+     },
+     {
+      "name": "china.search",
+      "sha256": "bf990920957cc7db1127fdd9e47b52dfb0b587514a320ba841da376bc7af572b",
+      "size": 136065831
+     },
+     {
+      "name": "china.coverage.geojson",
+      "sha256": "beff0c5fbb6bdf52eae00003892997629389d0ebc22fc5ef0f9b3066f8615cb8",
+      "size": 6773
+     }
+    ],
+    "name": "china.tar.zst",
+    "sha256": "2a162bff21ec6c72e8755242ee3cf9226d6a5246db094bc884233d6a0d5dee0f",
+    "size": 784968313
+   },
+   "epoch": "4cfeef61eb6e1ba0",
+   "epoch_started": "2026-12-21T08:28:52Z",
+   "files": {
+    "areas": {
+     "name": "china.areas",
+     "sha256": "9170cb60a0582f8c55ab42eb7bbda09700d34bcc5145dbcfd06c06eceebac6bc",
+     "size": 2036761
+    },
+    "hxb": {
+     "logical_sha256": "4850e9029dbb5802b882f40123fd8ecc1950136a3ba3160dc7ba96922e27e4c0",
+     "name": "china.1m.hxb",
+     "sha256": "53886658c0e80b4cf2a695dbd581ffe9952204bc7fb031101c1f447899b63796",
+     "size": 523456960
+    },
+    "route": {
+     "name": "china.route",
+     "sha256": "3761cc60c3455405f6082f10e253f35ebcd7929081cc824f091107dd069e8ef2",
+     "size": 331633440
+    },
+    "search": {
+     "name": "china.search",
+     "sha256": "bf990920957cc7db1127fdd9e47b52dfb0b587514a320ba841da376bc7af572b",
+     "size": 136065831
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f1623ab404e3d1b12881df72aa9193ace829c4c61afa96f9358b0ea6aa2f31c9",
+      "from": "20261221T0800Z",
+      "name": "china.areas.from-f1623ab404e3.patch",
+      "sha256": "8f2a88aec48c7a1300cf5f0c2e9c0f48c1178983227dc5030945388b832be042",
+      "size": 146467
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "18dd18f6a08ec34c20473b38ab3e5eb70256133aebb7da9de617ab99b9a33e71",
+      "from": "20261221T0800Z",
+      "name": "china.1m.from-18dd18f6a08e.patch",
+      "sha256": "270b29e42295ed47719e81955dc457131aebab78900a1bade3b2e1a21114b4ec",
+      "size": 32206437
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5108f0b56d8a38254ffb4a047455e803fbc4ac735aeba97cb2c553cbbaa820d6",
+      "from": "20261221T0800Z",
+      "name": "china.route.from-5108f0b56d8a.patch",
+      "sha256": "0dc9ba156ebfe327407d6164bf0f898b0c21c43929dee47d54cadffa43b38672",
+      "size": 2242132
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "87a4379c2ed16d4c6b3243e1c82f7e03a2bc57c6bad57e19f9dded6675d25333",
+      "from": "20261221T0800Z",
+      "name": "china.search.from-87a4379c2ed1.patch",
+      "sha256": "f26fd79038647102077c4338644c5930ac7a82caf1e41fbb04441ea771f25e5c",
+      "size": 46350
+     }
+    ]
+   },
+   "region": "china",
+   "release": "data-2026-12-22-r51005506447",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "4cfeef61eb6e1ba0",
+ "region": "china",
+ "schema": 1
+}
