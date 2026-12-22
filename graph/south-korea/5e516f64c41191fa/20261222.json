@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T08:14:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-korea.1m.hxb",
+      "sha256": "a3cb8cd41f9854202da456da9245d6b13736051f74e994194ee51ed34b2143ab",
+      "size": 83331519
+     },
+     {
+      "name": "south-korea.route",
+      "sha256": "6d4e9bca613aaa71a48434563ab3b23fae23af252f9138ec44dbe4c32c0d827e",
+      "size": 64872928
+     },
+     {
+      "name": "south-korea.areas",
+      "sha256": "26db32cc6f3f259b4b1644752f079fd0f3772b5353cb665d210863c608ead565",
+      "size": 476617
+     },
+     {
+      "name": "south-korea.search",
+      "sha256": "d81eb3a349edd960d665e9e6ff3c5ca04186d84c88c7e3462126b1eba7593a2c",
+      "size": 61720703
+     },
+     {
+      "name": "south-korea.coverage.geojson",
+      "sha256": "d01b6c9b5c95b4f1e49149e0892ea7c3f24e8f17f2579f4ec2a7d7628b35d338",
+      "size": 49954
+     }
+    ],
+    "name": "south-korea.tar.zst",
+    "sha256": "0822be83d14857c250d33abc6aca7d753875eda1766f370e5889fd8de55a1180",
+    "size": 154218847
+   },
+   "epoch": "5e516f64c41191fa",
+   "epoch_started": "2026-12-21T08:31:25Z",
+   "files": {
+    "areas": {
+     "name": "south-korea.areas",
+     "sha256": "26db32cc6f3f259b4b1644752f079fd0f3772b5353cb665d210863c608ead565",
+     "size": 476617
+    },
+    "hxb": {
+     "logical_sha256": "83b9b34099d92c60fecfec37beb9d5439b9ee951c8af6232d6087885877bc4d7",
+     "name": "south-korea.1m.hxb",
+     "sha256": "a3cb8cd41f9854202da456da9245d6b13736051f74e994194ee51ed34b2143ab",
+     "size": 83331519
+    },
+    "route": {
+     "name": "south-korea.route",
+     "sha256": "6d4e9bca613aaa71a48434563ab3b23fae23af252f9138ec44dbe4c32c0d827e",
+     "size": 64872928
+    },
+    "search": {
+     "name": "south-korea.search",
+     "sha256": "d81eb3a349edd960d665e9e6ff3c5ca04186d84c88c7e3462126b1eba7593a2c",
+     "size": 61720703
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e14e65046cac440f3211d0bb605c46bf396418f1866bc81ed6cbceed3ff7739c",
+      "from": "20261221T0800Z",
+      "name": "south-korea.areas.from-e14e65046cac.patch",
+      "sha256": "16c2d5d119977a9851d7c50ad3062b1a49705a889105c8488b9b3d930d71de5e",
+      "size": 4649
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0d5c2236772c8a12a5fa51e83aa6314e27060a49346a79b0df4d971cf36d9452",
+      "from": "20261221T0800Z",
+      "name": "south-korea.1m.from-0d5c2236772c.patch",
+      "sha256": "58d8bda369aa5884c0be4bdeee6bf9a67bb9c0ba9e24c1acd159e728ef4cabc5",
+      "size": 4223454
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "21ace4c569e5c9f1245063ac86e18bd2cc54785c356155aaadacb3739f32ba74",
+      "from": "20261221T0800Z",
+      "name": "south-korea.route.from-21ace4c569e5.patch",
+      "sha256": "2f874a3eb0f59da3b8efce316e1b8c5353db98b86e37767d20f893f14d404a1a",
+      "size": 730038
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8bb2c1599b55405fe3d5459ce4450ecb85fd8d0f8c59af0d12ae6c1213492ded",
+      "from": "20261221T0800Z",
+      "name": "south-korea.search.from-8bb2c1599b55.patch",
+      "sha256": "d8a79a73d3d1e421e3322d91c77204a7393f2d2a48b97fcbec06d7d9842d3474",
+      "size": 26474
+     }
+    ]
+   },
+   "region": "south-korea",
+   "release": "data-2026-12-22-r51005506447",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "5e516f64c41191fa",
+ "region": "south-korea",
+ "schema": 1
+}
