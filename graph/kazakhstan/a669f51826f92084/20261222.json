@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T08:16:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kazakhstan.1m.hxb",
+      "sha256": "4c8b19da5b5c319a6330ee500c820165484ac29290a013d2b97907d7a527a954",
+      "size": 62226726
+     },
+     {
+      "name": "kazakhstan.route",
+      "sha256": "936997666f220d11ddd912ba97bfc8f14ce0bb1272a2fd35aca2b266c6a0216e",
+      "size": 24103040
+     },
+     {
+      "name": "kazakhstan.areas",
+      "sha256": "47e800740f0f778f04169b902e17a4078ccb0d2ac59a3b1ea4137d9184e68a71",
+      "size": 111514
+     },
+     {
+      "name": "kazakhstan.search",
+      "sha256": "1b9db13a2ea14896aa301ecc69d0bf6228b8246219f8e296140723deb788894e",
+      "size": 26222858
+     },
+     {
+      "name": "kazakhstan.coverage.geojson",
+      "sha256": "13b3b1339ce8af5606d5c10c081c52ede28731058ccb6e3c828c7b405d4618d5",
+      "size": 47632
+     }
+    ],
+    "name": "kazakhstan.tar.zst",
+    "sha256": "f69a3b8446a78dad97c43431927a9ae7d3bebc13fea263e844bfd7144664f76b",
+    "size": 93090502
+   },
+   "epoch": "a669f51826f92084",
+   "epoch_started": "2026-12-21T08:41:06Z",
+   "files": {
+    "areas": {
+     "name": "kazakhstan.areas",
+     "sha256": "47e800740f0f778f04169b902e17a4078ccb0d2ac59a3b1ea4137d9184e68a71",
+     "size": 111514
+    },
+    "hxb": {
+     "logical_sha256": "2afcfc0dad3c0a3f848f7aadacf40b6bc8aa79effaaff1786ce0f4fa7ec690ac",
+     "name": "kazakhstan.1m.hxb",
+     "sha256": "4c8b19da5b5c319a6330ee500c820165484ac29290a013d2b97907d7a527a954",
+     "size": 62226726
+    },
+    "route": {
+     "name": "kazakhstan.route",
+     "sha256": "936997666f220d11ddd912ba97bfc8f14ce0bb1272a2fd35aca2b266c6a0216e",
+     "size": 24103040
+    },
+    "search": {
+     "name": "kazakhstan.search",
+     "sha256": "1b9db13a2ea14896aa301ecc69d0bf6228b8246219f8e296140723deb788894e",
+     "size": 26222858
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4549dee05a143b901c510d1fdfeed6878a901d0443df77c309f353fbc2b90549",
+      "from": "20261221T0800Z",
+      "name": "kazakhstan.areas.from-4549dee05a14.patch",
+      "sha256": "bc67ffaf194b5aac9c3649320092bcb358e518bdbf7428ed9998c4f6452e5164",
+      "size": 2956
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "729cb52828f627fa1287a069a8bd97beb473b877e463654c77502a128dde66d2",
+      "from": "20261221T0800Z",
+      "name": "kazakhstan.1m.from-729cb52828f6.patch",
+      "sha256": "c95fee868bac2f2dd82e4f7efadbca3d858221e04e9f5068ae564711f4af1b3e",
+      "size": 3613870
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ace3029d25f6dfc3e1a28545232860b8b944be0b9e6b7e79fc70aad79dd75839",
+      "from": "20261221T0800Z",
+      "name": "kazakhstan.route.from-ace3029d25f6.patch",
+      "sha256": "f412608c21a7f4e8adcb61a32988c8ea273a717122a9e0ae721d0ba4a216aa31",
+      "size": 1231276
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4126c966ae23b0f649ba9463a285a571cdfe3532364532006581371ae708369c",
+      "from": "20261221T0800Z",
+      "name": "kazakhstan.search.from-4126c966ae23.patch",
+      "sha256": "be0981d2e61ba866b5a518209b3cae1193b88fd65bac61b7f3acb0cb4208b7cd",
+      "size": 36091
+     }
+    ]
+   },
+   "region": "kazakhstan",
+   "release": "data-2026-12-22-r51005506447",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "a669f51826f92084",
+ "region": "kazakhstan",
+ "schema": 1
+}
