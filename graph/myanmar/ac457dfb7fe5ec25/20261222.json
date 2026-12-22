@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T08:14:25Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "myanmar.1m.hxb",
+      "sha256": "8b548764c64d44678373dd7eb12f09601f963928fc84df1ccc5ac9c109a15c77",
+      "size": 79010773
+     },
+     {
+      "name": "myanmar.route",
+      "sha256": "a58cb01282e4729acb49f1aeabb4ad8b3932cd012f68b4d8f3553d33b17e0f13",
+      "size": 28038648
+     },
+     {
+      "name": "myanmar.areas",
+      "sha256": "cfa2428bcdef06b45695ca125a5b0bc67e02f7d0fa7d835147dc2e9734b7d232",
+      "size": 145512
+     },
+     {
+      "name": "myanmar.search",
+      "sha256": "bf2a350a119ff3ab72034c9f0de3b209f85e88300672620ec7f4b7b893d23443",
+      "size": 13591049
+     },
+     {
+      "name": "myanmar.coverage.geojson",
+      "sha256": "36a3b3c458fb0818cab948f592af12201750f977315b1414ee0248c23f8abf33",
+      "size": 14407
+     }
+    ],
+    "name": "myanmar.tar.zst",
+    "sha256": "c751acaf5f6ae5e5df53c8e9cbf715f9f353f73ea943c6134a1de8cfbdbfb160",
+    "size": 102469280
+   },
+   "epoch": "ac457dfb7fe5ec25",
+   "epoch_started": "2026-12-21T08:30:43Z",
+   "files": {
+    "areas": {
+     "name": "myanmar.areas",
+     "sha256": "cfa2428bcdef06b45695ca125a5b0bc67e02f7d0fa7d835147dc2e9734b7d232",
+     "size": 145512
+    },
+    "hxb": {
+     "logical_sha256": "6bb4f73b2265589fc6ab253a5708f5edf63eb69790bb164cab27b4b213ea82ae",
+     "name": "myanmar.1m.hxb",
+     "sha256": "8b548764c64d44678373dd7eb12f09601f963928fc84df1ccc5ac9c109a15c77",
+     "size": 79010773
+    },
+    "route": {
+     "name": "myanmar.route",
+     "sha256": "a58cb01282e4729acb49f1aeabb4ad8b3932cd012f68b4d8f3553d33b17e0f13",
+     "size": 28038648
+    },
+    "search": {
+     "name": "myanmar.search",
+     "sha256": "bf2a350a119ff3ab72034c9f0de3b209f85e88300672620ec7f4b7b893d23443",
+     "size": 13591049
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c3b15865d0704d76ac3582bf00f1d68bc08ed4b455143d8dca7eda83fecf754f",
+      "from": "20261221T0800Z",
+      "name": "myanmar.areas.from-c3b15865d070.patch",
+      "sha256": "81ba7e1fd660ae6343236608791358c6e5f99de61496e7dd51d401a43ccb5d81",
+      "size": 265
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e8e8e803b9a5dde1cc14ab7378a1c734a59ccf05defb904ee4eb107f4ed4eb97",
+      "from": "20261221T0800Z",
+      "name": "myanmar.1m.from-e8e8e803b9a5.patch",
+      "sha256": "44641325dba37c34e9a1329d83b02db79bf7e8f5d1755e141cda4ba751ec4467",
+      "size": 1435576
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6cb36108ccbc7b5730ad1cc2d63fd0c5d644878cadd66afd3a405df544803068",
+      "from": "20261221T0800Z",
+      "name": "myanmar.route.from-6cb36108ccbc.patch",
+      "sha256": "3483cfceb3c200057e3d7cd8d1a70b938f6f5d542ab309a81499a0c0d2dd87fa",
+      "size": 82257
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "596c5c249e4199e6556f6181860fef7ca0906846892d2491617491ba0a7ce7b4",
+      "from": "20261221T0800Z",
+      "name": "myanmar.search.from-596c5c249e41.patch",
+      "sha256": "23370a782924a450866e0f7a3dff946da943c7ef628407d1f9e5369a247b5640",
+      "size": 1906
+     }
+    ]
+   },
+   "region": "myanmar",
+   "release": "data-2026-12-22-r51005506447",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "ac457dfb7fe5ec25",
+ "region": "myanmar",
+ "schema": 1
+}
