@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261222T0700Z",
+   "built": "2026-12-22T08:12:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "thailand.1m.hxb",
+      "sha256": "911c2ea2e7e693e44c20ece2e2fe75ab178796ef879a1d16ed3369de8a626ddf",
+      "size": 89348693
+     },
+     {
+      "name": "thailand.route",
+      "sha256": "5764ec5576f2821e6e88a029ed262400faf2862733ba60961682a13dd751ea33",
+      "size": 92689744
+     },
+     {
+      "name": "thailand.areas",
+      "sha256": "60c3c4e85bc6f98ba182b8bb2f243884dc8d2fbeb493bd0affcd92d303e3ff3b",
+      "size": 193100
+     },
+     {
+      "name": "thailand.search",
+      "sha256": "ab06991ac37f7974b954af3a8350e0e2032bdbb38947ad437fefcc4b17d2929e",
+      "size": 27798837
+     },
+     {
+      "name": "thailand.coverage.geojson",
+      "sha256": "3b0acb09b4e1feb439a605990d1d74c1edb102b3d24f0f0f579b09eb6b1e9424",
+      "size": 46314
+     }
+    ],
+    "name": "thailand.tar.zst",
+    "sha256": "5d7874b7629a5de0571ba46e438d49d3846500aaffea077a13aa9dc3fb8557fe",
+    "size": 157141622
+   },
+   "epoch": "33ba874fcac302e1",
+   "epoch_started": "2026-12-21T08:18:54Z",
+   "files": {
+    "areas": {
+     "name": "thailand.areas",
+     "sha256": "60c3c4e85bc6f98ba182b8bb2f243884dc8d2fbeb493bd0affcd92d303e3ff3b",
+     "size": 193100
+    },
+    "hxb": {
+     "logical_sha256": "e6bb12d6de2bb9f743ca5dfae406139863336ca520a95dafb4d182c7a45a653e",
+     "name": "thailand.1m.hxb",
+     "sha256": "911c2ea2e7e693e44c20ece2e2fe75ab178796ef879a1d16ed3369de8a626ddf",
+     "size": 89348693
+    },
+    "route": {
+     "name": "thailand.route",
+     "sha256": "5764ec5576f2821e6e88a029ed262400faf2862733ba60961682a13dd751ea33",
+     "size": 92689744
+    },
+    "search": {
+     "name": "thailand.search",
+     "sha256": "ab06991ac37f7974b954af3a8350e0e2032bdbb38947ad437fefcc4b17d2929e",
+     "size": 27798837
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b2d0a5f9d7545115b1ed5f2b1a9e426aec737604b68aa3a38c2684a6d6d278b6",
+      "from": "20261221T0800Z",
+      "name": "thailand.areas.from-b2d0a5f9d754.patch",
+      "sha256": "3d2a7a1a2d6a0681620c646b5eadca4ddc93da71d568c903a7ebe013b24a8983",
+      "size": 398
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a6bbe0f68384a7066cf389aa8e823cb2bd83716c7ddd09711fa65818a5cd5d68",
+      "from": "20261221T0800Z",
+      "name": "thailand.1m.from-a6bbe0f68384.patch",
+      "sha256": "c2a729d0975404138e301ef2332d1281ec69bb4bb43c202b4791fdad104f99af",
+      "size": 3878234
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9ef2aadbe24c9e2c0a07a16215cf26c4a6ddb2290089c9b9704614ba2390d827",
+      "from": "20261221T0800Z",
+      "name": "thailand.route.from-9ef2aadbe24c.patch",
+      "sha256": "4b5f0150a09eaab15e5111fbeb6ff3a12914452204f06032c3375edd114d1f0f",
+      "size": 179241
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "df108b864f8c770541301ea28bc4e00671b4340fb5d2fff5fc04847a0ad008f4",
+      "from": "20261221T0800Z",
+      "name": "thailand.search.from-df108b864f8c.patch",
+      "sha256": "ab178661d5ee71d273f30f3f0ee7ef60afdeb5f44be9d6661f5e4e45840f4726",
+      "size": 6052
+     }
+    ]
+   },
+   "region": "thailand",
+   "release": "data-2026-12-22-r51005506447",
+   "sequenceNumber": 125136,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T07:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "33ba874fcac302e1",
+ "region": "thailand",
+ "schema": 1
+}
