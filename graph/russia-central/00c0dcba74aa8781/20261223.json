@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:00:59Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-central.1m.hxb",
+      "sha256": "3eb18522a6d48923a67e714e28ee87aa82aa31760552b68fef7d16aac2005c12",
+      "size": 238622855
+     },
+     {
+      "name": "russia-central.route",
+      "sha256": "ff674b523b4604c8680ee619c82b4c3cc4d1ec57365e9a130e0232d8637ad715",
+      "size": 84112656
+     },
+     {
+      "name": "russia-central.areas",
+      "sha256": "982ffbff15a3cf4a16db7d06fda257c2b724607dd33358f5594af73372c79e5a",
+      "size": 325682
+     },
+     {
+      "name": "russia-central.search",
+      "sha256": "bb907ea094e419857bf12bfef591205338e6a44a5d55f9a4bf50d545dc7da5fb",
+      "size": 74340471
+     },
+     {
+      "name": "russia-central.coverage.geojson",
+      "sha256": "b70f0a167c4c76157de91fba66f88500b231a2e05bd86811052d64af1d35b327",
+      "size": 7081
+     }
+    ],
+    "name": "russia-central.tar.zst",
+    "sha256": "9ff99a7860374f9d050b13ac95b97af804712ad6462c7576a832aafc47370eb8",
+    "size": 330637662
+   },
+   "epoch": "00c0dcba74aa8781",
+   "epoch_started": "2026-12-21T15:30:26Z",
+   "files": {
+    "areas": {
+     "name": "russia-central.areas",
+     "sha256": "982ffbff15a3cf4a16db7d06fda257c2b724607dd33358f5594af73372c79e5a",
+     "size": 325682
+    },
+    "hxb": {
+     "logical_sha256": "f70662185491cd8a3e89da11530fce12b5eddd7cc92efb5b7e0636266963043d",
+     "name": "russia-central.1m.hxb",
+     "sha256": "3eb18522a6d48923a67e714e28ee87aa82aa31760552b68fef7d16aac2005c12",
+     "size": 238622855
+    },
+    "route": {
+     "name": "russia-central.route",
+     "sha256": "ff674b523b4604c8680ee619c82b4c3cc4d1ec57365e9a130e0232d8637ad715",
+     "size": 84112656
+    },
+    "search": {
+     "name": "russia-central.search",
+     "sha256": "bb907ea094e419857bf12bfef591205338e6a44a5d55f9a4bf50d545dc7da5fb",
+     "size": 74340471
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "89a85ff1b83fc6da829a51af78d4ef0bdbaa7823f0d2780e1519be0aa16f5122",
+      "from": "20261222T0700Z",
+      "name": "russia-central.areas.from-89a85ff1b83f.patch",
+      "sha256": "899e5266814261365aaa66735abd5ede065fc8f36bbb19b1738e6d9a38cc546d",
+      "size": 8236
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "770736beeff4518797ae0c7f74bc368467f84c136d12fa9ee903e5c8d85b2030",
+      "from": "20261222T0700Z",
+      "name": "russia-central.1m.from-770736beeff4.patch",
+      "sha256": "4098e4db997388fa87b705e28da8ea84885a2ddbe5f2c481d34ca8a43f824f19",
+      "size": 12431688
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "83072f85b50460a3bd4a91d632efc99122e527b4c4ed69ceb8bd11ec6bb6bc12",
+      "from": "20261222T0700Z",
+      "name": "russia-central.route.from-83072f85b504.patch",
+      "sha256": "0af86b2f00fd44d4af9c81296835cce4bc317885292067af03e39d9c04ab3a78",
+      "size": 455535
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "9957c403467a4cb45125970d220bf4489f44649e48da3abdd2ba00c56e0e0c4d",
+      "from": "20261222T0700Z",
+      "name": "russia-central.search.from-9957c403467a.patch",
+      "sha256": "5af80fa3c2801d308f7d45b2b939b7206efce7d5a1dc91eb6319132df4600581",
+      "size": 64588
+     }
+    ]
+   },
+   "region": "russia-central",
+   "release": "data-2026-12-23-r51280734237",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "00c0dcba74aa8781",
+ "region": "russia-central",
+ "schema": 1
+}
