@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0700Z",
+   "built": "2026-12-23T08:18:23Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "jordan.1m.hxb",
+      "sha256": "d3850d376907f48d5ac37f40eae826037ab02e1a45bfc3218862d7498e4dba39",
+      "size": 7305852
+     },
+     {
+      "name": "jordan.route",
+      "sha256": "21bd2651fbe8b58201505ca756a5dd2d5b458d78c9890b8d58e0298f71578c32",
+      "size": 5801720
+     },
+     {
+      "name": "jordan.areas",
+      "sha256": "6cb71816079879d6d1f929a0854137999fee994ac652cb9d443e92cfc83808d0",
+      "size": 10032
+     },
+     {
+      "name": "jordan.search",
+      "sha256": "35a78093795033717de73bf9288897bc9d8d48ba4a010583838cb3d055aec71a",
+      "size": 2514261
+     },
+     {
+      "name": "jordan.coverage.geojson",
+      "sha256": "bf5fb45114e36b14d9baa433b386a138fbcc27ce3a9b36c4d8099b9f70da8a58",
+      "size": 47976
+     }
+    ],
+    "name": "jordan.tar.zst",
+    "sha256": "bdd3d9a56dcfb531e04e88a047acd40e00f2ca6442b4df13db136ca3849c6b7e",
+    "size": 12470118
+   },
+   "epoch": "66b9aff976187896",
+   "epoch_started": "2026-12-21T08:58:52Z",
+   "files": {
+    "areas": {
+     "name": "jordan.areas",
+     "sha256": "6cb71816079879d6d1f929a0854137999fee994ac652cb9d443e92cfc83808d0",
+     "size": 10032
+    },
+    "hxb": {
+     "logical_sha256": "9f376f42c020724a3e2a0735e50e60589c3d63c8892e642f357bf9a7df902652",
+     "name": "jordan.1m.hxb",
+     "sha256": "d3850d376907f48d5ac37f40eae826037ab02e1a45bfc3218862d7498e4dba39",
+     "size": 7305852
+    },
+    "route": {
+     "name": "jordan.route",
+     "sha256": "21bd2651fbe8b58201505ca756a5dd2d5b458d78c9890b8d58e0298f71578c32",
+     "size": 5801720
+    },
+    "search": {
+     "name": "jordan.search",
+     "sha256": "35a78093795033717de73bf9288897bc9d8d48ba4a010583838cb3d055aec71a",
+     "size": 2514261
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "eb5e978fea396542deb4ee74890f789dd1c961082713afe64ab256f4ab7e25f8",
+      "from": "20261222T0700Z",
+      "name": "jordan.areas.from-eb5e978fea39.patch",
+      "sha256": "dcda4ea2a175ad20ebe1b406b6960022d43e575358f6a6b535ca26dc5e3ac347",
+      "size": 150
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0c4ef469e6a469fcc59defe88e5279175e73d73a5650455167f1829d718c87d6",
+      "from": "20261222T0700Z",
+      "name": "jordan.1m.from-0c4ef469e6a4.patch",
+      "sha256": "c0411396fa736c00134d042c5f7d325e84c8763f2d112239fdfa12c7aad65a02",
+      "size": 703954
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7be0240762b19192e8fa3dcf4ad8bb9f745ae03aaddc8ae79b2dc77e6f727328",
+      "from": "20261222T0700Z",
+      "name": "jordan.route.from-7be0240762b1.patch",
+      "sha256": "080016b41d5c53519218232e7b265c94127fa9c6b0cba870fdc0822ed89222b6",
+      "size": 242226
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "68114235cbcc10bdfc905b325aa5e4bfa01b33a44a314a9999bd467893fa150f",
+      "from": "20261222T0700Z",
+      "name": "jordan.search.from-68114235cbcc.patch",
+      "sha256": "ed39c302f5af5757f22898cc6618b7efb2484ea741ddcdc4e759f17e3a44be77",
+      "size": 2124
+     }
+    ]
+   },
+   "region": "jordan",
+   "release": "data-2026-12-23-r51280734237",
+   "sequenceNumber": 125160,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T07:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "66b9aff976187896",
+ "region": "jordan",
+ "schema": 1
+}
