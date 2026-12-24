@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:19:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "yemen.1m.hxb",
+      "sha256": "878dc65bf57d1e5d4b0427e0271af35e644a576596868a122cb09073cd16e8a0",
+      "size": 13983027
+     },
+     {
+      "name": "yemen.route",
+      "sha256": "83321b905b4feeda79e58411f953832fc2766e5ef0fb36b89a69ae72a705658d",
+      "size": 4300696
+     },
+     {
+      "name": "yemen.areas",
+      "sha256": "68f62ea3c62ffd9e26b74ca27a487cff503ee0523215324e3f2ab9a5d85cb326",
+      "size": 21915
+     },
+     {
+      "name": "yemen.search",
+      "sha256": "24677b9121cfc2f90168a52ad020374d609b3fa46a3a08ece2de98c817fbc4f3",
+      "size": 8507241
+     },
+     {
+      "name": "yemen.coverage.geojson",
+      "sha256": "f116af25eeafb2b138b7157cbf823297d3e4c75e70cb595735ddb6e954a80c43",
+      "size": 35609
+     }
+    ],
+    "name": "yemen.tar.zst",
+    "sha256": "89633ec213158c5b67d3d5c1292656085b0bf8afa0120cd66cb24b8abcb1156d",
+    "size": 20545068
+   },
+   "epoch": "55341553944fa3ef",
+   "epoch_started": "2026-12-21T08:54:59Z",
+   "files": {
+    "areas": {
+     "name": "yemen.areas",
+     "sha256": "68f62ea3c62ffd9e26b74ca27a487cff503ee0523215324e3f2ab9a5d85cb326",
+     "size": 21915
+    },
+    "hxb": {
+     "logical_sha256": "35d688ea5c5b8698aac4fbb091f969316a37b9af3ea16dd48b99dc1ff3bca467",
+     "name": "yemen.1m.hxb",
+     "sha256": "878dc65bf57d1e5d4b0427e0271af35e644a576596868a122cb09073cd16e8a0",
+     "size": 13983027
+    },
+    "route": {
+     "name": "yemen.route",
+     "sha256": "83321b905b4feeda79e58411f953832fc2766e5ef0fb36b89a69ae72a705658d",
+     "size": 4300696
+    },
+    "search": {
+     "name": "yemen.search",
+     "sha256": "24677b9121cfc2f90168a52ad020374d609b3fa46a3a08ece2de98c817fbc4f3",
+     "size": 8507241
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9170ecb9668b6a86275cc842993597dc8e5c652adfc25ffa49c65f42273033b8",
+      "from": "20261223T0700Z",
+      "name": "yemen.areas.from-9170ecb9668b.patch",
+      "sha256": "533f25fae10cf3ce84e959dd3bce643714d32780e3426206827745fdf0b5a2a9",
+      "size": 128
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c9cee90d952e4da99509a1703675422bc6ff98554d634fbc2e3b59b880861824",
+      "from": "20261223T0700Z",
+      "name": "yemen.1m.from-c9cee90d952e.patch",
+      "sha256": "e45d37b03a5d70b3474a06808d6f8f53fdb1b17138eb4799a4ac30230f7b32cf",
+      "size": 122711
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "11761aa2016efa18ddb2797ec85cf8ef262739827576f1b2f758de9a7e085c75",
+      "from": "20261223T0700Z",
+      "name": "yemen.route.from-11761aa2016e.patch",
+      "sha256": "2c69fb839288026bc102b8931a7e8b1a5199197d3393a78253eb3a1ba039a921",
+      "size": 7685
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2cc76caeb794a6cd9e4f5f82721b333de291373d52a789b8e2151642942f84ae",
+      "from": "20261223T0700Z",
+      "name": "yemen.search.from-2cc76caeb794.patch",
+      "sha256": "bccd68a47d290f113b7e393eff53b5e7ecae74736d8944c98e726ff4c3d2545a",
+      "size": 628
+     }
+    ]
+   },
+   "region": "yemen",
+   "release": "data-2026-12-24-r51549615695",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "55341553944fa3ef",
+ "region": "yemen",
+ "schema": 1
+}
