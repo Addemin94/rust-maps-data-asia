@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:13:56Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "pakistan.1m.hxb",
+      "sha256": "0da5d8a2b19833d7615eb7acf57fc8b3685578c487a11c91c24fc640a0c21e89",
+      "size": 44645891
+     },
+     {
+      "name": "pakistan.route",
+      "sha256": "dfcb78aadfaf6a1b54664e1937bb5b6cc75340b39e54d49fa170bf32dbcdbd84",
+      "size": 43324392
+     },
+     {
+      "name": "pakistan.areas",
+      "sha256": "f67d7109d5cf4c47429a0fbf01f0e340176dae8e6251e0bb3a31b74f51f7c3ca",
+      "size": 71832
+     },
+     {
+      "name": "pakistan.search",
+      "sha256": "f2c4d32b0c3f0945fab8405e9da05d4daac3db707548e2d6db5130d80f2caf94",
+      "size": 15480544
+     },
+     {
+      "name": "pakistan.coverage.geojson",
+      "sha256": "d8866d2373fe1e4760656edbcc0f2888a10935ac2b1c4a65a628331243b8f72a",
+      "size": 45346
+     }
+    ],
+    "name": "pakistan.tar.zst",
+    "sha256": "1fd1d2c45b3958b99854c504117c47a26cc7bb64e0beeec26a510428a1a02b2e",
+    "size": 78081517
+   },
+   "epoch": "2a914988aabf7700",
+   "epoch_started": "2026-12-21T08:40:59Z",
+   "files": {
+    "areas": {
+     "name": "pakistan.areas",
+     "sha256": "f67d7109d5cf4c47429a0fbf01f0e340176dae8e6251e0bb3a31b74f51f7c3ca",
+     "size": 71832
+    },
+    "hxb": {
+     "logical_sha256": "89095b5e182bacbd9919bfe3cc956bde863c2a8334bb802cb7154e91b7893db0",
+     "name": "pakistan.1m.hxb",
+     "sha256": "0da5d8a2b19833d7615eb7acf57fc8b3685578c487a11c91c24fc640a0c21e89",
+     "size": 44645891
+    },
+    "route": {
+     "name": "pakistan.route",
+     "sha256": "dfcb78aadfaf6a1b54664e1937bb5b6cc75340b39e54d49fa170bf32dbcdbd84",
+     "size": 43324392
+    },
+    "search": {
+     "name": "pakistan.search",
+     "sha256": "f2c4d32b0c3f0945fab8405e9da05d4daac3db707548e2d6db5130d80f2caf94",
+     "size": 15480544
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a64377bacef3ca554116aa13b3e778c54675144f2135e7cb85adab50cb75d2b1",
+      "from": "20261223T0700Z",
+      "name": "pakistan.areas.from-a64377bacef3.patch",
+      "sha256": "ac23062e1520b4ee5daa5b3b450169e0cfb78f47cdbd87f3f9474776dc85f5b7",
+      "size": 1407
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "cb27c9e03dbd3f69912174e0f58dd144365a55506c1ba480b54b5e8cf90ff68e",
+      "from": "20261223T0700Z",
+      "name": "pakistan.1m.from-cb27c9e03dbd.patch",
+      "sha256": "acdc7393080ae6f67707910639ea7c79a91523a9d964339f50d71be0cfaebafb",
+      "size": 2570539
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "17c109ebc699983751e2818ae9ee87020fa80f7f29c52ff296763d9ea6c58f4e",
+      "from": "20261223T0700Z",
+      "name": "pakistan.route.from-17c109ebc699.patch",
+      "sha256": "852ff89f889811395a7c11ba669436d230cd87c0c70c18d391d856ac062c0389",
+      "size": 80995
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "528568551e3be9a3381d48b42872f3697f4ee3f39167b5be1d2afe99dd790048",
+      "from": "20261223T0700Z",
+      "name": "pakistan.search.from-528568551e3b.patch",
+      "sha256": "d0066d0b00c01b19edb08a3d0ffbcdb2671d91ced0f52b6cd9417a46349ab275",
+      "size": 6350
+     }
+    ]
+   },
+   "region": "pakistan",
+   "release": "data-2026-12-24-r51549615695",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "2a914988aabf7700",
+ "region": "pakistan",
+ "schema": 1
+}
