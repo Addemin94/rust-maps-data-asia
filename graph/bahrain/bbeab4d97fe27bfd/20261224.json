@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:21:30Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bahrain.1m.hxb",
+      "sha256": "a468f044be94b81bed4e784de1904caf846deb1f60dfa766f69e8b02edef9f5b",
+      "size": 2179314
+     },
+     {
+      "name": "bahrain.route",
+      "sha256": "2f32824e4ca20963aef83c392cdf583dbce8cf24993673db5d9f7cf1ee68584d",
+      "size": 2018072
+     },
+     {
+      "name": "bahrain.areas",
+      "sha256": "6e1223e26eb03a3db9f83fa28652c645429307e7b1e003ab7f86c9151dc4cbd7",
+      "size": 690
+     },
+     {
+      "name": "bahrain.search",
+      "sha256": "e4526f2e7194b99fd00b6fa96a0ec66105f36e87c225acbfcf283835cb3f869f",
+      "size": 1647453
+     },
+     {
+      "name": "bahrain.coverage.geojson",
+      "sha256": "52eb28669e8ffab11c2f6f791ca2bbce03acd7d20fbc30e0b538d34797d1aae4",
+      "size": 1085
+     }
+    ],
+    "name": "bahrain.tar.zst",
+    "sha256": "3370bdcb815b5cf8aa2031be0d6976ee391f073cf39579b97461da27ee73bb7e",
+    "size": 4326181
+   },
+   "epoch": "bbeab4d97fe27bfd",
+   "epoch_started": "2026-12-21T09:01:09Z",
+   "files": {
+    "areas": {
+     "name": "bahrain.areas",
+     "sha256": "6e1223e26eb03a3db9f83fa28652c645429307e7b1e003ab7f86c9151dc4cbd7",
+     "size": 690
+    },
+    "hxb": {
+     "logical_sha256": "ecf252fb616d451d5f4e1ee9569aeb107b3e24865f501cd1227b1ac1dae9687e",
+     "name": "bahrain.1m.hxb",
+     "sha256": "a468f044be94b81bed4e784de1904caf846deb1f60dfa766f69e8b02edef9f5b",
+     "size": 2179314
+    },
+    "route": {
+     "name": "bahrain.route",
+     "sha256": "2f32824e4ca20963aef83c392cdf583dbce8cf24993673db5d9f7cf1ee68584d",
+     "size": 2018072
+    },
+    "search": {
+     "name": "bahrain.search",
+     "sha256": "e4526f2e7194b99fd00b6fa96a0ec66105f36e87c225acbfcf283835cb3f869f",
+     "size": 1647453
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9f8181bafbbfee7bec17b9f7867335e897ebdb1b1ba63ccf87a54bce0073cd04",
+      "from": "20261223T0700Z",
+      "name": "bahrain.areas.from-9f8181bafbbf.patch",
+      "sha256": "9f3c8a7925d9b319c8d5925b75932d945bd86613cb93dba9acd4854de75abe2c",
+      "size": 165
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d290664078c43a8cdc51ea31838a791606bdf4031b40b5ed0bc18fc54e134b83",
+      "from": "20261223T0700Z",
+      "name": "bahrain.1m.from-d290664078c4.patch",
+      "sha256": "c57ab1b7afc7da7c69bd4d9b1875d3d9f2accaa4c56f5dbc98f09062461c480a",
+      "size": 582269
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2022f5cbf7695168a7eab6d74b63204a5f75d05a2408faa12a67366c566c1d06",
+      "from": "20261223T0700Z",
+      "name": "bahrain.route.from-2022f5cbf769.patch",
+      "sha256": "a772268979d01ed6ee7fe5c3aca13658a5d5b0094336da38f46f10855ba7ac78",
+      "size": 92260
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "aee9b52387676f71987f05598cd18aa2285e6cd9c6949f911c106760d7674b43",
+      "from": "20261223T0700Z",
+      "name": "bahrain.search.from-aee9b5238767.patch",
+      "sha256": "0dd68cac78823b389a8bc619c31ee34df534671e3ff1dc7bd4d7dc274a68aaf7",
+      "size": 1559
+     }
+    ]
+   },
+   "region": "bahrain",
+   "release": "data-2026-12-24-r51549615695",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "bbeab4d97fe27bfd",
+ "region": "bahrain",
+ "schema": 1
+}
