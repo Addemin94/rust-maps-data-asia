@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:16:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "syria.1m.hxb",
+      "sha256": "55cc8f0787f531105a49b59b0dd79365554244073c4203864012539fa6f90ae8",
+      "size": 22146481
+     },
+     {
+      "name": "syria.route",
+      "sha256": "8b5c34411c4cb233e9d94275050be55f13ecc5b3f6fbe509908306225ef232ba",
+      "size": 11470584
+     },
+     {
+      "name": "syria.areas",
+      "sha256": "278771debeb30b3245cd1d9fd892b6b9329e64522be2553455ba1b9e6c0f01ea",
+      "size": 34041
+     },
+     {
+      "name": "syria.search",
+      "sha256": "fb916deabd058dbcac26f5f240e401bf64cf1e126acb19ac2dfa328cdfb861cb",
+      "size": 4099488
+     },
+     {
+      "name": "syria.coverage.geojson",
+      "sha256": "080e3ae88282d82bc25ddabe6e337dd33dfc141028a6cc979ff599b9623c1b53",
+      "size": 47681
+     }
+    ],
+    "name": "syria.tar.zst",
+    "sha256": "cef48902eaf10d419ac8aef9f2e8d90078d5a2341a8c4e566f0ae38613829259",
+    "size": 32015505
+   },
+   "epoch": "44a970047dccdb60",
+   "epoch_started": "2026-12-21T08:47:12Z",
+   "files": {
+    "areas": {
+     "name": "syria.areas",
+     "sha256": "278771debeb30b3245cd1d9fd892b6b9329e64522be2553455ba1b9e6c0f01ea",
+     "size": 34041
+    },
+    "hxb": {
+     "logical_sha256": "bad1d3b8212b45bf87791cde3381986805b54f28b926b75754f0a739fdf9fbf2",
+     "name": "syria.1m.hxb",
+     "sha256": "55cc8f0787f531105a49b59b0dd79365554244073c4203864012539fa6f90ae8",
+     "size": 22146481
+    },
+    "route": {
+     "name": "syria.route",
+     "sha256": "8b5c34411c4cb233e9d94275050be55f13ecc5b3f6fbe509908306225ef232ba",
+     "size": 11470584
+    },
+    "search": {
+     "name": "syria.search",
+     "sha256": "fb916deabd058dbcac26f5f240e401bf64cf1e126acb19ac2dfa328cdfb861cb",
+     "size": 4099488
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d91cf95715cbcafbd74c56105f7a2222bb88ca6e300be09ed998d77d0f7add4c",
+      "from": "20261223T0700Z",
+      "name": "syria.areas.from-d91cf95715cb.patch",
+      "sha256": "65bafb0f3be1a9e9a46558566799fb3e8d303d590268cea97e1225791047b076",
+      "size": 179
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "bdf9c8bee68f521c3c4168f7f97ec5a372e5fdf3ec2e916bb707fd9b9e5d7f82",
+      "from": "20261223T0700Z",
+      "name": "syria.1m.from-bdf9c8bee68f.patch",
+      "sha256": "ac9cd756166d19f1d583c488ef1c09a7c022e418d919c3a3f9d8b2069827475e",
+      "size": 427749
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e36836d7199bf8d537988fb2ba9df157e3a9952c2118407a9ebbfbae88c15dbe",
+      "from": "20261223T0700Z",
+      "name": "syria.route.from-e36836d7199b.patch",
+      "sha256": "37a3f0e7dd41598488c00803638ca15292f350e0126826da57ab9f46dbc78f4a",
+      "size": 18802
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2289b1727bb787e6e617f9eace891e4c08cecb198c66a20b59402f3df7ba2393",
+      "from": "20261223T0700Z",
+      "name": "syria.search.from-2289b1727bb7.patch",
+      "sha256": "e112625aba3c1f97bd3efd53e8fde9b390da5a48dd6e75e2c30b6702b3e7e4ed",
+      "size": 896
+     }
+    ]
+   },
+   "region": "syria",
+   "release": "data-2026-12-24-r51549615695",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "44a970047dccdb60",
+ "region": "syria",
+ "schema": 1
+}
