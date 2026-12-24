@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:13:59Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "israel-and-palestine.1m.hxb",
+      "sha256": "3f8191e5c5488a7a2c863824be80997166d35a02f9816dfd37ce0f47c2fbe09f",
+      "size": 34227131
+     },
+     {
+      "name": "israel-and-palestine.route",
+      "sha256": "27e0d152a3f57e65131421d8f839e03b35fc997a1f6a1024f9488e9ca22f7146",
+      "size": 18232928
+     },
+     {
+      "name": "israel-and-palestine.areas",
+      "sha256": "b82f1a9c075931c6273931f726f8ab32a7d4a3bbe0bdcb2623f49981315532f5",
+      "size": 49956
+     },
+     {
+      "name": "israel-and-palestine.search",
+      "sha256": "bcdc4352b5b011fc416cda6d20697b898e555f991425a8cee7e44ffdf3636ffe",
+      "size": 12382142
+     },
+     {
+      "name": "israel-and-palestine.coverage.geojson",
+      "sha256": "4ea60d520003d9d96c1ff18c8463f85bad930ded39c189134f8ddf7642abb4d4",
+      "size": 789
+     }
+    ],
+    "name": "israel-and-palestine.tar.zst",
+    "sha256": "dcbea494541d4516e0c822467f14a98e3ce9633f6084339ca140d4114a1b5277",
+    "size": 51240586
+   },
+   "epoch": "e6cb01d99ccfe128",
+   "epoch_started": "2026-12-21T08:38:46Z",
+   "files": {
+    "areas": {
+     "name": "israel-and-palestine.areas",
+     "sha256": "b82f1a9c075931c6273931f726f8ab32a7d4a3bbe0bdcb2623f49981315532f5",
+     "size": 49956
+    },
+    "hxb": {
+     "logical_sha256": "377ba6a82c8f25e376ba947841de6649b4e2bcc5dc7c007dc34b79ce767fde35",
+     "name": "israel-and-palestine.1m.hxb",
+     "sha256": "3f8191e5c5488a7a2c863824be80997166d35a02f9816dfd37ce0f47c2fbe09f",
+     "size": 34227131
+    },
+    "route": {
+     "name": "israel-and-palestine.route",
+     "sha256": "27e0d152a3f57e65131421d8f839e03b35fc997a1f6a1024f9488e9ca22f7146",
+     "size": 18232928
+    },
+    "search": {
+     "name": "israel-and-palestine.search",
+     "sha256": "bcdc4352b5b011fc416cda6d20697b898e555f991425a8cee7e44ffdf3636ffe",
+     "size": 12382142
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "dc4487c7f86c82c0af5879bd6aee112d19b7872431942db676520846ec243deb",
+      "from": "20261223T0700Z",
+      "name": "israel-and-palestine.areas.from-dc4487c7f86c.patch",
+      "sha256": "430915af9abd86020c819951507788ada086ad0b04fd4aff730fdbc9ce7f9ede",
+      "size": 271
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3630640e9e174a9f875780426ed99659c4de147b5be02ac5439845896fe9af49",
+      "from": "20261223T0700Z",
+      "name": "israel-and-palestine.1m.from-3630640e9e17.patch",
+      "sha256": "791dfe04166de6dafe194801d27dd8d39e450136ffd507d0c6465844a3caf75f",
+      "size": 2583441
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0536cfd751266f4150c5c1d2a8dc2b824dfc8e0045e8e68f2ff71a9a4589cd19",
+      "from": "20261223T0700Z",
+      "name": "israel-and-palestine.route.from-0536cfd75126.patch",
+      "sha256": "79a30c5b2933d3322a06d2fd2f7e1e5bc270080fc4c641f5ec1334a5544c80a3",
+      "size": 152328
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "65b7e30e53be12ebb74aa6cb7d4c444e617182016f61cdb959c92f6ab59521b7",
+      "from": "20261223T0700Z",
+      "name": "israel-and-palestine.search.from-65b7e30e53be.patch",
+      "sha256": "b6cb74c18aa6ebbf4440f24e3006240e5b23aa604d2bdfcdbb98a4ee0d32ec2c",
+      "size": 3844
+     }
+    ]
+   },
+   "region": "israel-and-palestine",
+   "release": "data-2026-12-24-r51549615695",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "e6cb01d99ccfe128",
+ "region": "israel-and-palestine",
+ "schema": 1
+}
