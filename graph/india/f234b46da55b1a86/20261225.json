@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:13:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "india.1m.hxb",
+      "sha256": "c9967187044a8c76a9ec7f91fd07df2c4298edf5ad2443bd03466a3f325a91f8",
+      "size": 459352852
+     },
+     {
+      "name": "india.route",
+      "sha256": "74fe951702b8d42f4549faab273ac64de43b9ecc16cc68c5032ba98216f135d0",
+      "size": 392367648
+     },
+     {
+      "name": "india.areas",
+      "sha256": "418b6177b19bde80c39b079023f919be6b6eb8e58c0478dbfefaf4431b712dfd",
+      "size": 3127687
+     },
+     {
+      "name": "india.search",
+      "sha256": "7c9e7be0599e11c594a94b71d3ce8721488a99ae267882d9c880650cc5c7f53f",
+      "size": 101568444
+     },
+     {
+      "name": "india.coverage.geojson",
+      "sha256": "140bde1cb9de47460b1a6a1efa7ee9a9b878cc667bbcb4f313e6d86d475b6b3b",
+      "size": 24779
+     }
+    ],
+    "name": "india.tar.zst",
+    "sha256": "9e571983dee738c946b2e4b359f084aad88dc2280416c54fd3bbf1d7ef99c9f6",
+    "size": 740514411
+   },
+   "epoch": "f234b46da55b1a86",
+   "epoch_started": "2026-12-21T08:28:41Z",
+   "files": {
+    "areas": {
+     "name": "india.areas",
+     "sha256": "418b6177b19bde80c39b079023f919be6b6eb8e58c0478dbfefaf4431b712dfd",
+     "size": 3127687
+    },
+    "hxb": {
+     "logical_sha256": "26555c4cbef3573a755906f78754a4e72dd475f7fb3f1a5449ab20a535203309",
+     "name": "india.1m.hxb",
+     "sha256": "c9967187044a8c76a9ec7f91fd07df2c4298edf5ad2443bd03466a3f325a91f8",
+     "size": 459352852
+    },
+    "route": {
+     "name": "india.route",
+     "sha256": "74fe951702b8d42f4549faab273ac64de43b9ecc16cc68c5032ba98216f135d0",
+     "size": 392367648
+    },
+    "search": {
+     "name": "india.search",
+     "sha256": "7c9e7be0599e11c594a94b71d3ce8721488a99ae267882d9c880650cc5c7f53f",
+     "size": 101568444
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4bf99c27961c53b91dcf70968dd08c3ac1ca74f891cbacbdf480505ef04e1bf9",
+      "from": "20261224T0800Z",
+      "name": "india.areas.from-4bf99c27961c.patch",
+      "sha256": "7f2eb3b92ab9f2dbb1b08ccc20aae853cd8e1ee7e84439834c624b8ee3dd1a76",
+      "size": 253467
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "392120212dc320689dda8866f28de5994434e305f602ed5fb752926a6b306cd5",
+      "from": "20261224T0800Z",
+      "name": "india.1m.from-392120212dc3.patch",
+      "sha256": "7a16a096f29e940592d094b5b3dcd1586da86cf28789349d79a236bfd4b218d7",
+      "size": 5978682
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0d0c189f6dd25016a9d0bb45dd35309925b043394c7a1599c08477d24ae0661e",
+      "from": "20261224T0800Z",
+      "name": "india.route.from-0d0c189f6dd2.patch",
+      "sha256": "a7c9e311a378d839f15159e8ab38c07e85a70d057dc180008e63b5e22a12c6cf",
+      "size": 1102804
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ab293b3aeec042afb2fb237fa4fce764312ef9b18bb41352753d61c5216211f9",
+      "from": "20261224T0800Z",
+      "name": "india.search.from-ab293b3aeec0.patch",
+      "sha256": "6f82c0bf38ccd75c92dedcbf2355f3b9d1e88a9843d592872b41c527acf89761",
+      "size": 17795
+     }
+    ]
+   },
+   "region": "india",
+   "release": "data-2026-12-25-r51759449870",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "f234b46da55b1a86",
+ "region": "india",
+ "schema": 1
+}
