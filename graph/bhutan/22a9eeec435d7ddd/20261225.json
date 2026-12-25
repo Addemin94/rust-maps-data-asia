@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:26:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bhutan.1m.hxb",
+      "sha256": "32a0081298c4e86a7b9f46969337c12b208a43a15a4aa5092e1c0536c07f56ba",
+      "size": 6936838
+     },
+     {
+      "name": "bhutan.route",
+      "sha256": "a878be4ad74e92bc7a54d2789d07a5f175c0a5df4d8f528678921da36810983b",
+      "size": 858024
+     },
+     {
+      "name": "bhutan.areas",
+      "sha256": "d40de5a832d19fc9f5b8245ae3334e625b0be7cc273b341e650638d43e647aae",
+      "size": 69667
+     },
+     {
+      "name": "bhutan.search",
+      "sha256": "a71bfba3a23b6b73c5053df401c1c21ba49834b7fbb312b0d0529119d7a26208",
+      "size": 1090230
+     },
+     {
+      "name": "bhutan.coverage.geojson",
+      "sha256": "2788603c009ae9e383194ff37c516c035353e8438fa077db52a69642228d7c7d",
+      "size": 4669
+     }
+    ],
+    "name": "bhutan.tar.zst",
+    "sha256": "e28c0300e8a99ec73217d9cc7922e667d33be4d747da48513dc80d55d2c38bd4",
+    "size": 8065168
+   },
+   "epoch": "22a9eeec435d7ddd",
+   "epoch_started": "2026-12-21T09:00:21Z",
+   "files": {
+    "areas": {
+     "name": "bhutan.areas",
+     "sha256": "d40de5a832d19fc9f5b8245ae3334e625b0be7cc273b341e650638d43e647aae",
+     "size": 69667
+    },
+    "hxb": {
+     "logical_sha256": "802f11ce0345c096cb52546a0e183320ad56a4adee31968142405f47e6f7c909",
+     "name": "bhutan.1m.hxb",
+     "sha256": "32a0081298c4e86a7b9f46969337c12b208a43a15a4aa5092e1c0536c07f56ba",
+     "size": 6936838
+    },
+    "route": {
+     "name": "bhutan.route",
+     "sha256": "a878be4ad74e92bc7a54d2789d07a5f175c0a5df4d8f528678921da36810983b",
+     "size": 858024
+    },
+    "search": {
+     "name": "bhutan.search",
+     "sha256": "a71bfba3a23b6b73c5053df401c1c21ba49834b7fbb312b0d0529119d7a26208",
+     "size": 1090230
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "345d1bb0fa90ea540a05f89811a83320401b9c49b281541949ddfb78b2472c5f",
+      "from": "20261224T0800Z",
+      "name": "bhutan.areas.from-345d1bb0fa90.patch",
+      "sha256": "083a468b7a77e24a6548ecccea74e0e7f9cf4ba9204cff67ba23a501468955b2",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9b05c871723edd04a2efe6a24e9559f4b9713efc7114fe51b7928dd079f34c48",
+      "from": "20261224T0800Z",
+      "name": "bhutan.1m.from-9b05c871723e.patch",
+      "sha256": "7515321f6ad083b1e645eadeb301bbe69228bda5273a33f79f732572aedc9363",
+      "size": 112030
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "fbd555b85c302cd7cd601a404d0182085b89b78318088af4d32e230f53101143",
+      "from": "20261224T0800Z",
+      "name": "bhutan.route.from-fbd555b85c30.patch",
+      "sha256": "00cbaf16fe6c6e19967de75f29c681b9608df15fdde9815ac737302925a7cbf5",
+      "size": 1714
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "86f86664ad4d2aef0acd095b1979e72d545eb7e21aafdf64c56b813664131716",
+      "from": "20261224T0800Z",
+      "name": "bhutan.search.from-86f86664ad4d.patch",
+      "sha256": "b3e7d91fe6dd8c94fc2f039ae554d5bf993ab8d3c0c8a3c64d5dc8855131781b",
+      "size": 650
+     }
+    ]
+   },
+   "region": "bhutan",
+   "release": "data-2026-12-25-r51759449870",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "22a9eeec435d7ddd",
+ "region": "bhutan",
+ "schema": 1
+}
