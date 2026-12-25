@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T0800Z",
+   "built": "2026-12-25T09:20:48Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "uzbekistan.1m.hxb",
+      "sha256": "862d4153a8ee3cf42a299f3b07963253dc29edec573c84bec8340d3bf0b2b99c",
+      "size": 36252368
+     },
+     {
+      "name": "uzbekistan.route",
+      "sha256": "444c005e2c69c31548bfdb7cf255a865b6c09af27b0d6845291f924a2d11cf6e",
+      "size": 19825984
+     },
+     {
+      "name": "uzbekistan.areas",
+      "sha256": "7e078573c3bee3837ed1711abe322958f6dcb8365de86df48ab5e1df6ba8e5de",
+      "size": 61059
+     },
+     {
+      "name": "uzbekistan.search",
+      "sha256": "08e05c80b02f4cb1aa0e1f67923282cf82614e81e1dc1eddfe2b7d0c78b340ef",
+      "size": 13251995
+     },
+     {
+      "name": "uzbekistan.coverage.geojson",
+      "sha256": "d6adf8a7e31326408dae523276f064c2b11b810d88baad7f62f0457b2999d24d",
+      "size": 47862
+     }
+    ],
+    "name": "uzbekistan.tar.zst",
+    "sha256": "5cb6a773fcdab82947170ea1b94255bdb3eea5caf583fd6811ffd709259e8471",
+    "size": 54078639
+   },
+   "epoch": "225acc21a6671e16",
+   "epoch_started": "2026-12-21T08:40:23Z",
+   "files": {
+    "areas": {
+     "name": "uzbekistan.areas",
+     "sha256": "7e078573c3bee3837ed1711abe322958f6dcb8365de86df48ab5e1df6ba8e5de",
+     "size": 61059
+    },
+    "hxb": {
+     "logical_sha256": "a9aaebde23e385b512c53328e589d2df4524282b61a247a89aad174dcc2dab81",
+     "name": "uzbekistan.1m.hxb",
+     "sha256": "862d4153a8ee3cf42a299f3b07963253dc29edec573c84bec8340d3bf0b2b99c",
+     "size": 36252368
+    },
+    "route": {
+     "name": "uzbekistan.route",
+     "sha256": "444c005e2c69c31548bfdb7cf255a865b6c09af27b0d6845291f924a2d11cf6e",
+     "size": 19825984
+    },
+    "search": {
+     "name": "uzbekistan.search",
+     "sha256": "08e05c80b02f4cb1aa0e1f67923282cf82614e81e1dc1eddfe2b7d0c78b340ef",
+     "size": 13251995
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "203bd9211c8a59e8b18266dc9bc117ac0e0a67e12119363d89e4fefa8cebe97f",
+      "from": "20261224T0800Z",
+      "name": "uzbekistan.areas.from-203bd9211c8a.patch",
+      "sha256": "5cee4aa34a7e8e7c0666362a9f3d46d86b94dced4c45572960915f708f2207cc",
+      "size": 301
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5375d673dd1a85a3b4454994745e5299ce8ed4b8fd8ff43add28ae2effe2b789",
+      "from": "20261224T0800Z",
+      "name": "uzbekistan.1m.from-5375d673dd1a.patch",
+      "sha256": "02dc00b9a14e1861bca65a577619722880a9ffff3585600eec381b36c87bc8ee",
+      "size": 2760534
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9afa3df469be0d5c1e6e16dbd0f887f6106c65f6b7c0211417969e40b69965bf",
+      "from": "20261224T0800Z",
+      "name": "uzbekistan.route.from-9afa3df469be.patch",
+      "sha256": "17834c901410b492b6d255e4ebe1a6abef1f05bd3f582e652ecf896abfa1a69d",
+      "size": 59988
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3af01928402dd76e49bf853b1987b10b2ac7e17a130a56a6405fc08f553fb95c",
+      "from": "20261224T0800Z",
+      "name": "uzbekistan.search.from-3af01928402d.patch",
+      "sha256": "a3bf64c320580b1b04a1677b2a1ebfcab9efd07265058373a513103a52e68267",
+      "size": 4400
+     }
+    ]
+   },
+   "region": "uzbekistan",
+   "release": "data-2026-12-25-r51759449870",
+   "sequenceNumber": 125209,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T08:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "225acc21a6671e16",
+ "region": "uzbekistan",
+ "schema": 1
+}
