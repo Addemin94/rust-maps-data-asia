@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T09:00:35Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mongolia.1m.hxb",
+      "sha256": "df74ca50f534e4bccfe51d24481da1a14c29e1cac5cf2fdb12aede186b98519c",
+      "size": 16009130
+     },
+     {
+      "name": "mongolia.route",
+      "sha256": "5241d6ef5b8549571b367d15e227fa5a51d28e58456301ae371e50132f28db1f",
+      "size": 3595632
+     },
+     {
+      "name": "mongolia.areas",
+      "sha256": "f87e0976b87e70a22b39a7f896a983645e906bf71dc225601ad16dd1aab7a0b0",
+      "size": 23824
+     },
+     {
+      "name": "mongolia.search",
+      "sha256": "253a4783ecce0600bb4f584bec68f5b51dad9ceee4f1ce4dbcb3a767f5d0a420",
+      "size": 2017468
+     },
+     {
+      "name": "mongolia.coverage.geojson",
+      "sha256": "f5d2982fd8b13a75f42ba7035ae146529a07131f46c75431a26df89f406dad7e",
+      "size": 48701
+     }
+    ],
+    "name": "mongolia.tar.zst",
+    "sha256": "3a020055c332e729df684412883061ecd8804df02b036c63e2193d195430f971",
+    "size": 19395344
+   },
+   "epoch": "d0338cbe525e7445",
+   "epoch_started": "2026-12-21T08:47:46Z",
+   "files": {
+    "areas": {
+     "name": "mongolia.areas",
+     "sha256": "f87e0976b87e70a22b39a7f896a983645e906bf71dc225601ad16dd1aab7a0b0",
+     "size": 23824
+    },
+    "hxb": {
+     "logical_sha256": "f4e965a5748302bb43cf997b8d8d7235f7db9b21a52cf6c4e2cf53b72033dea9",
+     "name": "mongolia.1m.hxb",
+     "sha256": "df74ca50f534e4bccfe51d24481da1a14c29e1cac5cf2fdb12aede186b98519c",
+     "size": 16009130
+    },
+    "route": {
+     "name": "mongolia.route",
+     "sha256": "5241d6ef5b8549571b367d15e227fa5a51d28e58456301ae371e50132f28db1f",
+     "size": 3595632
+    },
+    "search": {
+     "name": "mongolia.search",
+     "sha256": "253a4783ecce0600bb4f584bec68f5b51dad9ceee4f1ce4dbcb3a767f5d0a420",
+     "size": 2017468
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d2cc3b830fd007c977c0b678f7c0d29aaa04bedf84a47623fb05cad5d4dd400d",
+      "from": "20261225T0800Z",
+      "name": "mongolia.areas.from-d2cc3b830fd0.patch",
+      "sha256": "8073b0ca0d840dc2ff2f19d9864cfb0b3ca2238e3a12d2abb24240e60581c40f",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6ac8d80df653b204be9fabf16aed710deccaa3456181e32886df46830239dc2f",
+      "from": "20261225T0800Z",
+      "name": "mongolia.1m.from-6ac8d80df653.patch",
+      "sha256": "3c871dba49c2edc97e291e7ff0607169788b97d629eb904e829e74d7734d6ba1",
+      "size": 69385
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "79e4af6eaf6cf5b04b342565b9bc8feac4f2392d36c2cc8780ef20c492148f4b",
+      "from": "20261225T0800Z",
+      "name": "mongolia.route.from-79e4af6eaf6c.patch",
+      "sha256": "116acfc2b908084e803b30bd43268f42f25b0eb6c7e788f082412ba807318224",
+      "size": 2383
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "475946b81b41550cd609c2016cbca8316f9eec8795b8009d0b97a7c14e9f10ba",
+      "from": "20261225T0800Z",
+      "name": "mongolia.search.from-475946b81b41.patch",
+      "sha256": "c441e3048d4398ab75c7806a3399b5a3e5f92c89ab961ef7bc108b82b6bddfd5",
+      "size": 611
+     }
+    ]
+   },
+   "region": "mongolia",
+   "release": "data-2026-12-26-r51923056955",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "d0338cbe525e7445",
+ "region": "mongolia",
+ "schema": 1
+}
