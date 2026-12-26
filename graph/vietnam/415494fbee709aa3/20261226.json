@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T08:48:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "vietnam.1m.hxb",
+      "sha256": "759a921dee016495476549591187dec34e51f0dc5ee1dcd302363e039cd7a789",
+      "size": 116160783
+     },
+     {
+      "name": "vietnam.route",
+      "sha256": "cc0d1c190abc49a658373d6c01ea9dcac492d41931c21e6a595ee7ac504fd393",
+      "size": 120876032
+     },
+     {
+      "name": "vietnam.areas",
+      "sha256": "8ce4ab2680b330daca079f7adf2720fb22e38e842df4a1575f076e4f37c5c2c6",
+      "size": 597851
+     },
+     {
+      "name": "vietnam.search",
+      "sha256": "f384876ba5dd47158296d9e4c05227d866cfa80f5148a77a096f21752158ea05",
+      "size": 29063051
+     },
+     {
+      "name": "vietnam.coverage.geojson",
+      "sha256": "64b0ccdc322186cd7b8a69faa7558ea18cad20d0d210bc0ba892aa82013b33b3",
+      "size": 120579
+     }
+    ],
+    "name": "vietnam.tar.zst",
+    "sha256": "5e470a2e0e07843ab58f6ab35b4d34fd0efce75de27d3c4faf93633b5702a6df",
+    "size": 199857726
+   },
+   "epoch": "415494fbee709aa3",
+   "epoch_started": "2026-12-21T08:22:30Z",
+   "files": {
+    "areas": {
+     "name": "vietnam.areas",
+     "sha256": "8ce4ab2680b330daca079f7adf2720fb22e38e842df4a1575f076e4f37c5c2c6",
+     "size": 597851
+    },
+    "hxb": {
+     "logical_sha256": "39149d956e55e5a1efe855231c3ae01f97a9180e7a9d41be1ba90ba18725f695",
+     "name": "vietnam.1m.hxb",
+     "sha256": "759a921dee016495476549591187dec34e51f0dc5ee1dcd302363e039cd7a789",
+     "size": 116160783
+    },
+    "route": {
+     "name": "vietnam.route",
+     "sha256": "cc0d1c190abc49a658373d6c01ea9dcac492d41931c21e6a595ee7ac504fd393",
+     "size": 120876032
+    },
+    "search": {
+     "name": "vietnam.search",
+     "sha256": "f384876ba5dd47158296d9e4c05227d866cfa80f5148a77a096f21752158ea05",
+     "size": 29063051
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f5f26357a676e275fd940d4d918b3f5a51f839446e0579f4a5bd9fb5fdde4a61",
+      "from": "20261225T0800Z",
+      "name": "vietnam.areas.from-f5f26357a676.patch",
+      "sha256": "c66105b84ca0614e0dc91f523419ac9acafeaab924b7908363588fffa57a8c07",
+      "size": 13493
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a6489fe5404fe5466c76b0cffd25adab03f0fbbbe4f3945a6d6024ad51feea81",
+      "from": "20261225T0800Z",
+      "name": "vietnam.1m.from-a6489fe5404f.patch",
+      "sha256": "7064dfa23974e70ad1892ac5027d5f5823526ca8bffae7486e7cdfcd046aee55",
+      "size": 3734105
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "10196ed3ca35eabcea92dc4ea7f4ba2eb622d24960296d61bfadf1642111dacb",
+      "from": "20261225T0800Z",
+      "name": "vietnam.route.from-10196ed3ca35.patch",
+      "sha256": "c5f9a85caa725041273f37fc9d05c9e9a00f3764dffa3b389585144e0c50daf1",
+      "size": 1714381
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d77c3ea7bc3ce322395b1281114f60d22ce5ebb52c028c6113f7d3f7f249cc3c",
+      "from": "20261225T0800Z",
+      "name": "vietnam.search.from-d77c3ea7bc3c.patch",
+      "sha256": "5f756da50ea441acc7d5c7c0cf147f526be6a4ed89aea96c197fedcc3a6c42af",
+      "size": 6231
+     }
+    ]
+   },
+   "region": "vietnam",
+   "release": "data-2026-12-26-r51923056955",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "415494fbee709aa3",
+ "region": "vietnam",
+ "schema": 1
+}
