@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T08:52:05Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "bangladesh.1m.hxb",
+      "sha256": "c2656f07fccc740dc5c8ebc76518cfed800621bdbe106bd57c32b7490d346b6a",
+      "size": 89380497
+     },
+     {
+      "name": "bangladesh.route",
+      "sha256": "71b3688b58464e6358e06b6aebd880d885e857b5cca986352bd4ec78ead45df8",
+      "size": 16538160
+     },
+     {
+      "name": "bangladesh.areas",
+      "sha256": "7e005d56b2632def2594ee33281565fcce4f24ccd65d8de11eb2928cb3562bf6",
+      "size": 82966
+     },
+     {
+      "name": "bangladesh.search",
+      "sha256": "0dd3bc165f407744ff9e06f63ea672c37a04cfa098a2a8fee203585d94e86bf9",
+      "size": 11863958
+     },
+     {
+      "name": "bangladesh.coverage.geojson",
+      "sha256": "81dfdad7506efd324864dec20c7d7b93d4ef500f87e38ac632db5324bfada87f",
+      "size": 47827
+     }
+    ],
+    "name": "bangladesh.tar.zst",
+    "sha256": "f193db54bae99bb344aef5ca22567deb962533c71af317ce87c641d02adaa920",
+    "size": 104255825
+   },
+   "epoch": "0f2972803ef540da",
+   "epoch_started": "2026-12-21T08:26:31Z",
+   "files": {
+    "areas": {
+     "name": "bangladesh.areas",
+     "sha256": "7e005d56b2632def2594ee33281565fcce4f24ccd65d8de11eb2928cb3562bf6",
+     "size": 82966
+    },
+    "hxb": {
+     "logical_sha256": "79889f63abf147e22ce805fc4839af2668078efa445dff060f506737795830b6",
+     "name": "bangladesh.1m.hxb",
+     "sha256": "c2656f07fccc740dc5c8ebc76518cfed800621bdbe106bd57c32b7490d346b6a",
+     "size": 89380497
+    },
+    "route": {
+     "name": "bangladesh.route",
+     "sha256": "71b3688b58464e6358e06b6aebd880d885e857b5cca986352bd4ec78ead45df8",
+     "size": 16538160
+    },
+    "search": {
+     "name": "bangladesh.search",
+     "sha256": "0dd3bc165f407744ff9e06f63ea672c37a04cfa098a2a8fee203585d94e86bf9",
+     "size": 11863958
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "1ee7acbd3fdb99e2fd6a17bfbf31153d0ce0cafcdf972c22fca5ed8e6b4cdd3f",
+      "from": "20261225T0800Z",
+      "name": "bangladesh.areas.from-1ee7acbd3fdb.patch",
+      "sha256": "a6dc58acfab4fac6f789f84031ed180d851f7935b0f04b978cfcef232d2de6ea",
+      "size": 209
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "dcc8aa1cf7fcc74a699ce76825d07fb0366276bd0f3c165f06af0eefcbabdfcc",
+      "from": "20261225T0800Z",
+      "name": "bangladesh.1m.from-dcc8aa1cf7fc.patch",
+      "sha256": "f7aee67ed6b103afbddc1ba6a621160fab4c0ccd4826ff599f7e50d1927200c8",
+      "size": 285292
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "869a156fe18e5d17baf81db90719be0eb98f44b9cd259cb435c5bd2556fb366b",
+      "from": "20261225T0800Z",
+      "name": "bangladesh.route.from-869a156fe18e.patch",
+      "sha256": "b15752bee450a4eec02855385617a3f20dea74934724f070f30c288b3f0a0eee",
+      "size": 6286
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b74ceb84629719f021301b131b41c4b27103eb02192185abf5d9eb32de53b979",
+      "from": "20261225T0800Z",
+      "name": "bangladesh.search.from-b74ceb846297.patch",
+      "sha256": "78dbd2380e4bfa2a2d3af61c4cfc2e97f9c2c06eaada721831a08bd10ba3a7c2",
+      "size": 1130
+     }
+    ]
+   },
+   "region": "bangladesh",
+   "release": "data-2026-12-26-r51923056955",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "0f2972803ef540da",
+ "region": "bangladesh",
+ "schema": 1
+}
