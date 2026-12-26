@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T0800Z",
+   "built": "2026-12-26T08:57:41Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "japan.1m.hxb",
+      "sha256": "a9ced974454604a51e7f8e7d66cf78b446839bf57971bfc3273af70bc23b831b",
+      "size": 658830568
+     },
+     {
+      "name": "japan.route",
+      "sha256": "db1003c829377a8d60e78afd3ebcd5eed84a4f7f2c8b4f55723d6b2ae1eb67b4",
+      "size": 406229504
+     },
+     {
+      "name": "japan.areas",
+      "sha256": "762fdf7f65c55a394e23c93862cc5fb17df0e745e8b951cfe0b1071c335f4196",
+      "size": 1391866
+     },
+     {
+      "name": "japan.search",
+      "sha256": "8b349c7900f189f0b914a59e18572dea33b928beb30aaf5f2d06eedd7f31774d",
+      "size": 145679681
+     },
+     {
+      "name": "japan.coverage.geojson",
+      "sha256": "6216a4d5db56318ea0e39a9a8bddd9a581e54aae43062abd46591ea4af004cf3",
+      "size": 650
+     }
+    ],
+    "name": "japan.tar.zst",
+    "sha256": "71a538874c38313d720cb51a6fc65e32e7ea8870f8b6f94100152d2e3193123a",
+    "size": 968393913
+   },
+   "epoch": "e455c0f784416e3c",
+   "epoch_started": "2026-12-21T08:30:59Z",
+   "files": {
+    "areas": {
+     "name": "japan.areas",
+     "sha256": "762fdf7f65c55a394e23c93862cc5fb17df0e745e8b951cfe0b1071c335f4196",
+     "size": 1391866
+    },
+    "hxb": {
+     "logical_sha256": "5562454125203a7312a40070af2ef02d35b46761d8512cf7a09bf64b0352a489",
+     "name": "japan.1m.hxb",
+     "sha256": "a9ced974454604a51e7f8e7d66cf78b446839bf57971bfc3273af70bc23b831b",
+     "size": 658830568
+    },
+    "route": {
+     "name": "japan.route",
+     "sha256": "db1003c829377a8d60e78afd3ebcd5eed84a4f7f2c8b4f55723d6b2ae1eb67b4",
+     "size": 406229504
+    },
+    "search": {
+     "name": "japan.search",
+     "sha256": "8b349c7900f189f0b914a59e18572dea33b928beb30aaf5f2d06eedd7f31774d",
+     "size": 145679681
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "58ca825e0e60118cc36e38cb07c3b1e96af67d5893d90baddc8f3d0adffc4e36",
+      "from": "20261225T0800Z",
+      "name": "japan.areas.from-58ca825e0e60.patch",
+      "sha256": "41411d6ecdc31f84c6bb3c3f7413ccd77c1771f18e2cdcb2e26d16d217ae4186",
+      "size": 54238
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5eb1e7fb7bce8cae5d99699d4e2e7405a27a6fbf2942c9e9ecf720591a789893",
+      "from": "20261225T0800Z",
+      "name": "japan.1m.from-5eb1e7fb7bce.patch",
+      "sha256": "f1951610b61519cce3cbd54489e7587c02ee41764075467de776b4ba45c0885f",
+      "size": 12794777
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d12986ee308abbb63658a44e2241475e9590e6da9887f97ee8a9984b7d91ad73",
+      "from": "20261225T0800Z",
+      "name": "japan.route.from-d12986ee308a.patch",
+      "sha256": "827d86b280d08b4d04073f1c07a1f60d831e40190feebf41d9e220c4c915538f",
+      "size": 4765498
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "0a62bc4d363ea6486c890e83a2d62c718b5a2b165311517fb5697643a6359569",
+      "from": "20261225T0800Z",
+      "name": "japan.search.from-0a62bc4d363e.patch",
+      "sha256": "40f02aeb65f22f7794db295ceb024adadfac7e9a0084eea196c4276c1ad35843",
+      "size": 15928
+     }
+    ]
+   },
+   "region": "japan",
+   "release": "data-2026-12-26-r51923056955",
+   "sequenceNumber": 125233,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T08:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "e455c0f784416e3c",
+ "region": "japan",
+ "schema": 1
+}
