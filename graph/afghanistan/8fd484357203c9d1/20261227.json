@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0900Z",
+   "built": "2026-12-27T09:45:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "afghanistan.1m.hxb",
+      "sha256": "e40b7829f0c87b3c46b4ee1173945e1aebe312ee083937c11bc4659cfd2d6ee5",
+      "size": 30276875
+     },
+     {
+      "name": "afghanistan.route",
+      "sha256": "0390c8de3099b000b17f3dbbb725fe6aee85ae6db30f3c50c1188d00148bf3ad",
+      "size": 8822448
+     },
+     {
+      "name": "afghanistan.areas",
+      "sha256": "92c9021117fadf7eb3b76fba882b0a4e82b8bcb92e75b7735e10f2f3e9956347",
+      "size": 33935
+     },
+     {
+      "name": "afghanistan.search",
+      "sha256": "0a954f09648b43f6a5aadc67e73ce53db142a35fa901a42f682af0de0aa80529",
+      "size": 1892082
+     },
+     {
+      "name": "afghanistan.coverage.geojson",
+      "sha256": "e2ac75f69095e32310d8b9b99076c1d85715f22655b5872ba9519efc44afebd2",
+      "size": 9559
+     }
+    ],
+    "name": "afghanistan.tar.zst",
+    "sha256": "6b3999cb75901cadcd4d3a09693327cb5619230947cefd8fac11ee2794179b02",
+    "size": 37292392
+   },
+   "epoch": "8fd484357203c9d1",
+   "epoch_started": "2026-12-21T08:42:58Z",
+   "files": {
+    "areas": {
+     "name": "afghanistan.areas",
+     "sha256": "92c9021117fadf7eb3b76fba882b0a4e82b8bcb92e75b7735e10f2f3e9956347",
+     "size": 33935
+    },
+    "hxb": {
+     "logical_sha256": "8722349a021ce14990f38cc1a6ff9a74737a1d80ea09dd62a3f8858694da3a7e",
+     "name": "afghanistan.1m.hxb",
+     "sha256": "e40b7829f0c87b3c46b4ee1173945e1aebe312ee083937c11bc4659cfd2d6ee5",
+     "size": 30276875
+    },
+    "route": {
+     "name": "afghanistan.route",
+     "sha256": "0390c8de3099b000b17f3dbbb725fe6aee85ae6db30f3c50c1188d00148bf3ad",
+     "size": 8822448
+    },
+    "search": {
+     "name": "afghanistan.search",
+     "sha256": "0a954f09648b43f6a5aadc67e73ce53db142a35fa901a42f682af0de0aa80529",
+     "size": 1892082
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "fc7cdc82177eac1682beeee2f06cff173c24c41ea33c72448ba219bdc0b9b634",
+      "from": "20261226T0800Z",
+      "name": "afghanistan.areas.from-fc7cdc82177e.patch",
+      "sha256": "aaba6e74ab3f83c447c41ff39d1414ae79d18f6faf166e707f4287349f79bc9a",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a44d9c9682a67fb1ebe7c9ecc48ad347363e84d538ff2603c8d20a3bd5e61e32",
+      "from": "20261226T0800Z",
+      "name": "afghanistan.1m.from-a44d9c9682a6.patch",
+      "sha256": "35207f8fdb83bc836fb9d7bbdec5c3b4f2b18c8c3fe81afd10c14249495f17f2",
+      "size": 214754
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c32cad898cab1ae38ddf48dfbe0838adda1f5b5e137b7b54d97bbaa90a148c24",
+      "from": "20261226T0800Z",
+      "name": "afghanistan.route.from-c32cad898cab.patch",
+      "sha256": "24b9de92eb9c4348f5a6831ebc11a8a8c0821bb5a1e09a8527bbc52310dfda21",
+      "size": 9290
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "cd65911efc4a73052ebf862c6172351bfff04c83a4238c50bf1ba6032c8048ee",
+      "from": "20261226T0800Z",
+      "name": "afghanistan.search.from-cd65911efc4a.patch",
+      "sha256": "9add4a10a76237ece32aafad334e74cddb62103e04bb00faaf92e096629db4e6",
+      "size": 767
+     }
+    ]
+   },
+   "region": "afghanistan",
+   "release": "data-2026-12-27-r52088118375",
+   "sequenceNumber": 125258,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T09:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "8fd484357203c9d1",
+ "region": "afghanistan",
+ "schema": 1
+}
