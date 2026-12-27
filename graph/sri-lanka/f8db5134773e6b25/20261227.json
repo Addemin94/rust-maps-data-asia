@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0900Z",
+   "built": "2026-12-27T09:44:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "sri-lanka.1m.hxb",
+      "sha256": "b790dee74edf8f69b7081e37a942649525d3f39813030455345a09a7ba44ee0f",
+      "size": 37309782
+     },
+     {
+      "name": "sri-lanka.route",
+      "sha256": "b6f4c4bea1c009caf7621f9ca70137083b499566a1d59940c1c03808e0af802e",
+      "size": 9582272
+     },
+     {
+      "name": "sri-lanka.areas",
+      "sha256": "cc7016262273cfe5ef7c894822e00ad1e046f7bd4658a9eec42f27933acc0943",
+      "size": 6279
+     },
+     {
+      "name": "sri-lanka.search",
+      "sha256": "5f986eba4b4f863f7326c2776fd6ca587e1b9422afb8a4be3443440dd7972474",
+      "size": 5812112
+     },
+     {
+      "name": "sri-lanka.coverage.geojson",
+      "sha256": "4e43b42995ed0aa49b24eee88b65d20ac193f085d7ba3ddba7ef74b9bef879e9",
+      "size": 36359
+     }
+    ],
+    "name": "sri-lanka.tar.zst",
+    "sha256": "d304326447e3c6a57f345c57d0ef4a7f082cc526d71f552fd04307cd9e232c12",
+    "size": 46811012
+   },
+   "epoch": "f8db5134773e6b25",
+   "epoch_started": "2026-12-21T08:38:40Z",
+   "files": {
+    "areas": {
+     "name": "sri-lanka.areas",
+     "sha256": "cc7016262273cfe5ef7c894822e00ad1e046f7bd4658a9eec42f27933acc0943",
+     "size": 6279
+    },
+    "hxb": {
+     "logical_sha256": "bd68fc4b6bd75552bcde3c098654b21caf345f6080eb26efd26eca93cb1265ba",
+     "name": "sri-lanka.1m.hxb",
+     "sha256": "b790dee74edf8f69b7081e37a942649525d3f39813030455345a09a7ba44ee0f",
+     "size": 37309782
+    },
+    "route": {
+     "name": "sri-lanka.route",
+     "sha256": "b6f4c4bea1c009caf7621f9ca70137083b499566a1d59940c1c03808e0af802e",
+     "size": 9582272
+    },
+    "search": {
+     "name": "sri-lanka.search",
+     "sha256": "5f986eba4b4f863f7326c2776fd6ca587e1b9422afb8a4be3443440dd7972474",
+     "size": 5812112
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2fcd81130cb57f047abf8a88be2f78b4d68f5c8055bf032e0edeb9086c0dfca5",
+      "from": "20261226T0800Z",
+      "name": "sri-lanka.areas.from-2fcd81130cb5.patch",
+      "sha256": "9d12d2f22f3c3d68a40ae37384d9249ed823c25413071f172ff2bab4d12c8b54",
+      "size": 128
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "fbaaf06b92865c54a47a0366775bb02c8deab32dfd41c1f6e01a34e9cceebc69",
+      "from": "20261226T0800Z",
+      "name": "sri-lanka.1m.from-fbaaf06b9286.patch",
+      "sha256": "ecae432f696326d073b318e21ed887264a2b632cca65a07e9dc5381a6bb13915",
+      "size": 598199
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "97e5594b7ceea7cfe71737db431e17e56af519b428d934efaf635eca57a52b4a",
+      "from": "20261226T0800Z",
+      "name": "sri-lanka.route.from-97e5594b7cee.patch",
+      "sha256": "8701771b360baca1135b49ca2192eacf6c7150d97b090e854ae68088b98b4c5c",
+      "size": 32620
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "017413e412366789c7d92e903b1f3b75cc3cb7209c96102eb3b8fc829dfe4698",
+      "from": "20261226T0800Z",
+      "name": "sri-lanka.search.from-017413e41236.patch",
+      "sha256": "01adfa874d6005c263762d40f49ed492ae1851e68e64109933871ea2443f089c",
+      "size": 2019
+     }
+    ]
+   },
+   "region": "sri-lanka",
+   "release": "data-2026-12-27-r52088118375",
+   "sequenceNumber": 125258,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T09:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "f8db5134773e6b25",
+ "region": "sri-lanka",
+ "schema": 1
+}
