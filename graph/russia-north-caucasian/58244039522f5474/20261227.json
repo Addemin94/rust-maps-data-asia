@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0900Z",
+   "built": "2026-12-27T09:46:05Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-north-caucasian.1m.hxb",
+      "sha256": "c5217251b4e73d908c05e4ba5b0e6862c6c6651ad4fabbd90799af0d0d36f596",
+      "size": 36807290
+     },
+     {
+      "name": "russia-north-caucasian.route",
+      "sha256": "3545a96e230bcb1c5ab2e3b6a13b452b15b53b7bf5b466425a1b451f93b11e29",
+      "size": 8473600
+     },
+     {
+      "name": "russia-north-caucasian.areas",
+      "sha256": "bd769956ea578244b02836f74ff20976e740889a39da298a81d012456b7ec28e",
+      "size": 106228
+     },
+     {
+      "name": "russia-north-caucasian.search",
+      "sha256": "04540eafa2a596e8bbd954d6eb861dcbcd05977080f3140144748e0506828761",
+      "size": 18040980
+     },
+     {
+      "name": "russia-north-caucasian.coverage.geojson",
+      "sha256": "b0fdc357cc108cf8d1b24e9b432d583409ded48e7f09379e819c112405afcba0",
+      "size": 12668
+     }
+    ],
+    "name": "russia-north-caucasian.tar.zst",
+    "sha256": "6920b666cbac25714dbb94d6ed751f405906e6af7ddf930ef7c86fd277a5cbc2",
+    "size": 52779870
+   },
+   "epoch": "58244039522f5474",
+   "epoch_started": "2026-12-21T15:26:31Z",
+   "files": {
+    "areas": {
+     "name": "russia-north-caucasian.areas",
+     "sha256": "bd769956ea578244b02836f74ff20976e740889a39da298a81d012456b7ec28e",
+     "size": 106228
+    },
+    "hxb": {
+     "logical_sha256": "2f07f467f8861e5f8a4b051c562fb0d68feda429aba8c41917854427458ecbe2",
+     "name": "russia-north-caucasian.1m.hxb",
+     "sha256": "c5217251b4e73d908c05e4ba5b0e6862c6c6651ad4fabbd90799af0d0d36f596",
+     "size": 36807290
+    },
+    "route": {
+     "name": "russia-north-caucasian.route",
+     "sha256": "3545a96e230bcb1c5ab2e3b6a13b452b15b53b7bf5b466425a1b451f93b11e29",
+     "size": 8473600
+    },
+    "search": {
+     "name": "russia-north-caucasian.search",
+     "sha256": "04540eafa2a596e8bbd954d6eb861dcbcd05977080f3140144748e0506828761",
+     "size": 18040980
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3f508d019a56e0b44b30d8acbeece2dc40f158fe33db9997914d452c3f7b2aae",
+      "from": "20261226T0800Z",
+      "name": "russia-north-caucasian.areas.from-3f508d019a56.patch",
+      "sha256": "72ddadefcfa015f0699abbef14c8903477b54ad24c3c9c9110bfe4536acdb828",
+      "size": 166
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f68cb81b492c40d3eb1109e0e58609a655102032dd31b92cf3f2daec38259613",
+      "from": "20261226T0800Z",
+      "name": "russia-north-caucasian.1m.from-f68cb81b492c.patch",
+      "sha256": "a75dc6b01b71446704de209595f348c8076ab265e2c70f007e12d3381c6f1667",
+      "size": 480419
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6d020815ea3c96937c339b4a0d646d611802668c8ccfe88f9b638d94e1cfdbcf",
+      "from": "20261226T0800Z",
+      "name": "russia-north-caucasian.route.from-6d020815ea3c.patch",
+      "sha256": "bd3457f2cf8ab7068c59ae746f8b6c8f9d30021da28cda7c9e14c9c0909db85f",
+      "size": 22205
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "9bc1fb520a7602d8c345ab8d5eedeec23b3c3007fc25c26195d658b61413f1a1",
+      "from": "20261226T0800Z",
+      "name": "russia-north-caucasian.search.from-9bc1fb520a76.patch",
+      "sha256": "b56391bb5280beb859848745da40ed4d9514214a6cf036b85a22306172e1b5c4",
+      "size": 10123
+     }
+    ]
+   },
+   "region": "russia-north-caucasian",
+   "release": "data-2026-12-27-r52088118375",
+   "sequenceNumber": 125258,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T09:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "58244039522f5474",
+ "region": "russia-north-caucasian",
+ "schema": 1
+}
