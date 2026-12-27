@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0900Z",
+   "built": "2026-12-27T09:48:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tajikistan.1m.hxb",
+      "sha256": "def02b6ba57aa6014403e7f3654caa96b6fbe89ae3c7c8ad1026a7c961f747b7",
+      "size": 13335925
+     },
+     {
+      "name": "tajikistan.route",
+      "sha256": "b1dddacc69c6e513eb343ba5ac25c21bdbf885d8d266aa4416682d3c8110f620",
+      "size": 3968080
+     },
+     {
+      "name": "tajikistan.areas",
+      "sha256": "e5576c3e73162b745e7e8dbca745d7e673c874c22b6b5c00b51800d8b26223b0",
+      "size": 10595
+     },
+     {
+      "name": "tajikistan.search",
+      "sha256": "91ff66418a8d53932e9bcf40d255881247332c191561b909e47035b9b97a70cf",
+      "size": 1988346
+     },
+     {
+      "name": "tajikistan.coverage.geojson",
+      "sha256": "fde29c387cb7f663be7e0a1f84373037a1b74f3f76d353c614385151ff9c62a5",
+      "size": 47980
+     }
+    ],
+    "name": "tajikistan.tar.zst",
+    "sha256": "2eeddef246e92fb84e14302a54d1ddf38230ef5b362b08645b4ceb9a6bb2364e",
+    "size": 16926946
+   },
+   "epoch": "3627ebd4cd00e16f",
+   "epoch_started": "2026-12-21T08:55:24Z",
+   "files": {
+    "areas": {
+     "name": "tajikistan.areas",
+     "sha256": "e5576c3e73162b745e7e8dbca745d7e673c874c22b6b5c00b51800d8b26223b0",
+     "size": 10595
+    },
+    "hxb": {
+     "logical_sha256": "1f50dc6ed7215842d375f48f4ea30ee21d9719fed5ca65dbd0bc0009731fbc4b",
+     "name": "tajikistan.1m.hxb",
+     "sha256": "def02b6ba57aa6014403e7f3654caa96b6fbe89ae3c7c8ad1026a7c961f747b7",
+     "size": 13335925
+    },
+    "route": {
+     "name": "tajikistan.route",
+     "sha256": "b1dddacc69c6e513eb343ba5ac25c21bdbf885d8d266aa4416682d3c8110f620",
+     "size": 3968080
+    },
+    "search": {
+     "name": "tajikistan.search",
+     "sha256": "91ff66418a8d53932e9bcf40d255881247332c191561b909e47035b9b97a70cf",
+     "size": 1988346
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "efa82d99023c58780e61c364031b7ab7f9a5f0a26d7bbd125649fa9ace613626",
+      "from": "20261226T0800Z",
+      "name": "tajikistan.areas.from-efa82d99023c.patch",
+      "sha256": "6f75a4c0be1ddf725d08b93aa58ec3a83e18435dfe4432f3daddf871c0e9c46f",
+      "size": 199
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3f53796d9e0ca4df6d72c07be20d961079c35353c1e967a7b5847257bd219677",
+      "from": "20261226T0800Z",
+      "name": "tajikistan.1m.from-3f53796d9e0c.patch",
+      "sha256": "d194d1a5780ac5b396a663babac6ccc5925739ce98c2265cd928d98ef755e00d",
+      "size": 358630
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "bde7443e7c05df95944ef721ed272671173ede03e69c0a57c3ba4d0455532485",
+      "from": "20261226T0800Z",
+      "name": "tajikistan.route.from-bde7443e7c05.patch",
+      "sha256": "e4f1599a519dfd1cf78f8e8f20d160ce409feec5abd97c6fdc82d833412c2c20",
+      "size": 4004
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1bf6c553a1d24dc39350487baf789d011599619a1a90fa555314774b432d61d9",
+      "from": "20261226T0800Z",
+      "name": "tajikistan.search.from-1bf6c553a1d2.patch",
+      "sha256": "40f80c625de7c19c16631033a6cfd1d5c54965e06825c33970de7cfb317b7bde",
+      "size": 855
+     }
+    ]
+   },
+   "region": "tajikistan",
+   "release": "data-2026-12-27-r52088118375",
+   "sequenceNumber": 125258,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T09:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "3627ebd4cd00e16f",
+ "region": "tajikistan",
+ "schema": 1
+}
