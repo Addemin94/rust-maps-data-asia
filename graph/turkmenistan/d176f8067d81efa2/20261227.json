@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T0900Z",
+   "built": "2026-12-27T09:49:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "turkmenistan.1m.hxb",
+      "sha256": "6b36e9a6dd5acd3fe698268734e4d62a3f27efe4caa6d178555f5d26d824eb6b",
+      "size": 7181467
+     },
+     {
+      "name": "turkmenistan.route",
+      "sha256": "ed29205951636a16501630f0eecc515db0dcaa520cf624aa909a429028599c23",
+      "size": 3525968
+     },
+     {
+      "name": "turkmenistan.areas",
+      "sha256": "a535db43fd0d6c91d99cdd1af01159c49696f35c9626197b274a0acaa67711e8",
+      "size": 8450
+     },
+     {
+      "name": "turkmenistan.search",
+      "sha256": "aeec77f8cc4eee2f2b8f6f7d63741f15cb4f9be1340fb899a810864f1b262f22",
+      "size": 1355121
+     },
+     {
+      "name": "turkmenistan.coverage.geojson",
+      "sha256": "171240dadeb5b7ea0ef5d820e0666cf440a70e2d474f73711d017eab4eb3f17c",
+      "size": 47312
+     }
+    ],
+    "name": "turkmenistan.tar.zst",
+    "sha256": "e658e0687da1b8ac287f20921d0196fe8ef532514bdd3c640336bafe9084af0b",
+    "size": 10206252
+   },
+   "epoch": "d176f8067d81efa2",
+   "epoch_started": "2026-12-21T09:00:34Z",
+   "files": {
+    "areas": {
+     "name": "turkmenistan.areas",
+     "sha256": "a535db43fd0d6c91d99cdd1af01159c49696f35c9626197b274a0acaa67711e8",
+     "size": 8450
+    },
+    "hxb": {
+     "logical_sha256": "b2c4a75ccab3a8440c49e624295b9e38039565589f8b31f1a884bc631012c349",
+     "name": "turkmenistan.1m.hxb",
+     "sha256": "6b36e9a6dd5acd3fe698268734e4d62a3f27efe4caa6d178555f5d26d824eb6b",
+     "size": 7181467
+    },
+    "route": {
+     "name": "turkmenistan.route",
+     "sha256": "ed29205951636a16501630f0eecc515db0dcaa520cf624aa909a429028599c23",
+     "size": 3525968
+    },
+    "search": {
+     "name": "turkmenistan.search",
+     "sha256": "aeec77f8cc4eee2f2b8f6f7d63741f15cb4f9be1340fb899a810864f1b262f22",
+     "size": 1355121
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e56c9a5e379f72e62d300b9bce604370e200e656b59a05f9c544cc20259da8be",
+      "from": "20261226T0800Z",
+      "name": "turkmenistan.areas.from-e56c9a5e379f.patch",
+      "sha256": "1eec2be39d6d839afb0c23f1cbdaa3d58d158cb8b8844702c5cb885f0b85d582",
+      "size": 141
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "fe1c6b91bef2eaed0e517f44f8071ef37c2d2c42a74f0da0346f52760d838a6d",
+      "from": "20261226T0800Z",
+      "name": "turkmenistan.1m.from-fe1c6b91bef2.patch",
+      "sha256": "28fbfd8e6cffab85b8bc1d45a90c2e286f8a4ad7fafd76bef76ed21a7546b082",
+      "size": 410281
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6272d2936bd9da3b53802d862fdf21d3f916f3084db197eb80bde4f83c68feb4",
+      "from": "20261226T0800Z",
+      "name": "turkmenistan.route.from-6272d2936bd9.patch",
+      "sha256": "79e1434d8ce79600ac3d75c52832fd420fff3e61060db81807767e9bbb60261c",
+      "size": 10249
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "976eb2a3a072469528f80cc80db863a334df092f32b53ae4f980c1ac5134732e",
+      "from": "20261226T0800Z",
+      "name": "turkmenistan.search.from-976eb2a3a072.patch",
+      "sha256": "e3dd1b1a3bfbe8b2926b26251a8946001f375c8a29436adc9c56240080be61dc",
+      "size": 2404
+     }
+    ]
+   },
+   "region": "turkmenistan",
+   "release": "data-2026-12-27-r52088118375",
+   "sequenceNumber": 125258,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T09:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "d176f8067d81efa2",
+ "region": "turkmenistan",
+ "schema": 1
+}
