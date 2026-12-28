@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:31:01Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "brunei.1m.hxb",
+      "sha256": "1985a40eff3fa5b34f7513064dcfe734b0281b3e5bbaf5d88bbd3b93a76e938a",
+      "size": 1820046
+     },
+     {
+      "name": "brunei.route",
+      "sha256": "1db16078ef85b82f4ef49ffd1ce7bee4eb85a81906ec8b36a2ab2ac7dce9bae3",
+      "size": 678968
+     },
+     {
+      "name": "brunei.areas",
+      "sha256": "90e93f3e001670ac04d47bfbdbb020c769c4dd16b0078a7126e0047419c5ebbe",
+      "size": 17547
+     },
+     {
+      "name": "brunei.search",
+      "sha256": "26d79c3ec14d3c17cfe298976518aed2e5581ea1553d684661fd6dd79b824428",
+      "size": 1330914
+     },
+     {
+      "name": "brunei.coverage.geojson",
+      "sha256": "f6ee6302fcb4358cca7f941961c85bcf538c5d147ce51361333055c1215a9b52",
+      "size": 2839
+     }
+    ],
+    "name": "brunei.tar.zst",
+    "sha256": "222b01daa4529f0ed4dbf37ffef1399a8e06d00396db283c5fa634cbdea08bb4",
+    "size": 2966524
+   },
+   "epoch": "5dcdec2967141887",
+   "epoch_started": "2026-12-21T09:03:32Z",
+   "files": {
+    "areas": {
+     "name": "brunei.areas",
+     "sha256": "90e93f3e001670ac04d47bfbdbb020c769c4dd16b0078a7126e0047419c5ebbe",
+     "size": 17547
+    },
+    "hxb": {
+     "logical_sha256": "8021dc3aacd9f946eabad7dd020692bb40a60681c30a21ecc76ac24a15fc879e",
+     "name": "brunei.1m.hxb",
+     "sha256": "1985a40eff3fa5b34f7513064dcfe734b0281b3e5bbaf5d88bbd3b93a76e938a",
+     "size": 1820046
+    },
+    "route": {
+     "name": "brunei.route",
+     "sha256": "1db16078ef85b82f4ef49ffd1ce7bee4eb85a81906ec8b36a2ab2ac7dce9bae3",
+     "size": 678968
+    },
+    "search": {
+     "name": "brunei.search",
+     "sha256": "26d79c3ec14d3c17cfe298976518aed2e5581ea1553d684661fd6dd79b824428",
+     "size": 1330914
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d81884bae843d8f5522ed9d5dafb21b84b7be730e72f1830689c580656dd1e40",
+      "from": "20261227T0900Z",
+      "name": "brunei.areas.from-d81884bae843.patch",
+      "sha256": "087d5509b0891c73b824a1d29c63ae46a963e73b3216a6dc7a3b93091f05ea27",
+      "size": 152
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f59995751c9530dc9f4fb5501ad80fdcb78d450446035147cc4dcecd4c9b3dfa",
+      "from": "20261227T0900Z",
+      "name": "brunei.1m.from-f59995751c95.patch",
+      "sha256": "fcfd463f525b1aa7d59d1a4c6181c66d51bff180e678b8c40954cccbf2701b23",
+      "size": 37042
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "68d3777b945f4e1743557e5ec9d89ee7f94054c7a24472997d153848db212f80",
+      "from": "20261227T0900Z",
+      "name": "brunei.route.from-68d3777b945f.patch",
+      "sha256": "8a2383535e9ed68dd85cdb493342a697c98f37fffb47e6c8ec127975b842f9cc",
+      "size": 1742
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "813c7e64390180c11546f31135b3cae160da68c4b20733f67ddb00939c0735f6",
+      "from": "20261227T0900Z",
+      "name": "brunei.search.from-813c7e643901.patch",
+      "sha256": "76a7a8569f191469c332ae9dae3c6961769cac5021164bd04ee34bab864dfbb9",
+      "size": 610
+     }
+    ]
+   },
+   "region": "brunei",
+   "release": "data-2026-12-28-r52253672810",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "5dcdec2967141887",
+ "region": "brunei",
+ "schema": 1
+}
