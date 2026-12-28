@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T08:28:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cambodia.1m.hxb",
+      "sha256": "9175bed5b2c5f3a258b8d75fa0ee240224cce7f80b28ee3b3ff2b76f336df2dd",
+      "size": 11236475
+     },
+     {
+      "name": "cambodia.route",
+      "sha256": "d0e0623674503b2ddecf8813f114c442beac4462896916d5ae8d5a172b5355da",
+      "size": 7363104
+     },
+     {
+      "name": "cambodia.areas",
+      "sha256": "d12da7d3173bc8a835c40b899499e281e8c72b7545f706d72092423ab68858c4",
+      "size": 22138
+     },
+     {
+      "name": "cambodia.search",
+      "sha256": "b0bb676ceb771f0dc7a76175256e6bfebd826b87e061fbacf5de5825d7a02cde",
+      "size": 2332969
+     },
+     {
+      "name": "cambodia.coverage.geojson",
+      "sha256": "03d26480c402626ba66c3ed254facf7fa3f891f3e2cce78013a9a5dc00c79d51",
+      "size": 10936
+     }
+    ],
+    "name": "cambodia.tar.zst",
+    "sha256": "30fe7862c39092dad8313a3aa43935cecb81718830ff4d582ddb0e86dc4d7400",
+    "size": 17290808
+   },
+   "epoch": "9bb9588b762369d8",
+   "epoch_started": "2026-12-21T08:54:55Z",
+   "files": {
+    "areas": {
+     "name": "cambodia.areas",
+     "sha256": "d12da7d3173bc8a835c40b899499e281e8c72b7545f706d72092423ab68858c4",
+     "size": 22138
+    },
+    "hxb": {
+     "logical_sha256": "7b4de46d53947d828a703fb095acf113de04a0a5c1b3875c25bc3f9586aec15e",
+     "name": "cambodia.1m.hxb",
+     "sha256": "9175bed5b2c5f3a258b8d75fa0ee240224cce7f80b28ee3b3ff2b76f336df2dd",
+     "size": 11236475
+    },
+    "route": {
+     "name": "cambodia.route",
+     "sha256": "d0e0623674503b2ddecf8813f114c442beac4462896916d5ae8d5a172b5355da",
+     "size": 7363104
+    },
+    "search": {
+     "name": "cambodia.search",
+     "sha256": "b0bb676ceb771f0dc7a76175256e6bfebd826b87e061fbacf5de5825d7a02cde",
+     "size": 2332969
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a133fac490562ab53dedc271924a0638e8757f7f44d582a352893198852e845d",
+      "from": "20261227T0900Z",
+      "name": "cambodia.areas.from-a133fac49056.patch",
+      "sha256": "14851dd22f0573a5982b8644187901849f439b014a5a8724317b4866d2a11226",
+      "size": 163
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2a8cbe8ce069bad1e8e761b484f5d295ecdea00b8df69ebea7ab6b5c1eadbb61",
+      "from": "20261227T0900Z",
+      "name": "cambodia.1m.from-2a8cbe8ce069.patch",
+      "sha256": "54d6b74257dbfefc4c1d80b11a2a27772d1f90139c6264aa281bdcdfc3f3042c",
+      "size": 254142
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ba57303895438189437bf2e16158479b3dee4d5a7ecc402e22ad37ff70d5bce1",
+      "from": "20261227T0900Z",
+      "name": "cambodia.route.from-ba5730389543.patch",
+      "sha256": "f5a2b6aba986f6c88855c4ada782f1683d8ae13fac657875ac3166a9b47a93e2",
+      "size": 17745
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e5ca7403da733cc05de90835368288b4823428dd095195c25b2e7756ac41c83f",
+      "from": "20261227T0900Z",
+      "name": "cambodia.search.from-e5ca7403da73.patch",
+      "sha256": "4a5c3e36ba9309fd2fea09ee2359dcd4dda4010a637bc0b534246545bf9c53b3",
+      "size": 694
+     }
+    ]
+   },
+   "region": "cambodia",
+   "release": "data-2026-12-28-r52253672810",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "9bb9588b762369d8",
+ "region": "cambodia",
+ "schema": 1
+}
