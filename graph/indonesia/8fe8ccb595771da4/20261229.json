@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:14:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "indonesia.1m.hxb",
+      "sha256": "af5af3166e2b613e9a481d91445be6f6cd15efbeb1b02086156fdd9df6f2ce30",
+      "size": 412131522
+     },
+     {
+      "name": "indonesia.route",
+      "sha256": "adbf19373434faf47eff9134daa6864bb7266f840bbab40110267c86346eb1e4",
+      "size": 163147192
+     },
+     {
+      "name": "indonesia.areas",
+      "sha256": "3f1d292d2a577a2471caf2d5b3220300240c1d8490456884e5bdc131df23c5ea",
+      "size": 1380414
+     },
+     {
+      "name": "indonesia.search",
+      "sha256": "59c07dbad09f329475023e4b85a81a6c338c0eaf4ab860f1ef316c43efa58ef5",
+      "size": 58076531
+     },
+     {
+      "name": "indonesia.coverage.geojson",
+      "sha256": "73e3aeed8fc722d9acf55cd24e518fcc66afc26b20da7112dc6c8eb1b879a2d9",
+      "size": 7051
+     }
+    ],
+    "name": "indonesia.tar.zst",
+    "sha256": "50ea14a7c743278f242dc450c95a4d8284306a7281ecaafa03ef1791a89ffea0",
+    "size": 535749679
+   },
+   "epoch": "8fe8ccb595771da4",
+   "epoch_started": "2026-12-21T08:29:20Z",
+   "files": {
+    "areas": {
+     "name": "indonesia.areas",
+     "sha256": "3f1d292d2a577a2471caf2d5b3220300240c1d8490456884e5bdc131df23c5ea",
+     "size": 1380414
+    },
+    "hxb": {
+     "logical_sha256": "595574e9a2b715e88e14a896c86f5d5c3e81779f40116c6f75e411a5900e3967",
+     "name": "indonesia.1m.hxb",
+     "sha256": "af5af3166e2b613e9a481d91445be6f6cd15efbeb1b02086156fdd9df6f2ce30",
+     "size": 412131522
+    },
+    "route": {
+     "name": "indonesia.route",
+     "sha256": "adbf19373434faf47eff9134daa6864bb7266f840bbab40110267c86346eb1e4",
+     "size": 163147192
+    },
+    "search": {
+     "name": "indonesia.search",
+     "sha256": "59c07dbad09f329475023e4b85a81a6c338c0eaf4ab860f1ef316c43efa58ef5",
+     "size": 58076531
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "434dd3602676bed80b7f11c7fddf8fec05ca2a4fa28fd10809dfb411fdf30e7c",
+      "from": "20261228T0800Z",
+      "name": "indonesia.areas.from-434dd3602676.patch",
+      "sha256": "b5ca183f4dffd791a02f76a648f2276b3e30c5c7b20a7c88e4f4e5c7a73dd74f",
+      "size": 61197
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "91bd8e5dd3c1b567bb9d8f181b25cc6dc957e23181791e34cf1c4296e36d7b3c",
+      "from": "20261228T0800Z",
+      "name": "indonesia.1m.from-91bd8e5dd3c1.patch",
+      "sha256": "e654255b6e7f1bbd8b0cc027d11ff5c3dd2bd1e67afdd2b331ff19640b0a45b5",
+      "size": 4959958
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "fddc076d6a2dd528cae2b6e37ac4442619df8195f55cdb650f3229962580be85",
+      "from": "20261228T0800Z",
+      "name": "indonesia.route.from-fddc076d6a2d.patch",
+      "sha256": "210103ced3769b946b1a816346068db5ffd3847657834060e40e756777136a1b",
+      "size": 627649
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1f49d93b583af3e8b362bfb0011ab989a3fa3b4ddf5a39c7fff2e74ae0bf9968",
+      "from": "20261228T0800Z",
+      "name": "indonesia.search.from-1f49d93b583a.patch",
+      "sha256": "5f40ef070d17b1df768749bdb1e4a01e1ebe3202a3d735ea5b20a06dbfe483db",
+      "size": 11083
+     }
+    ]
+   },
+   "region": "indonesia",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "8fe8ccb595771da4",
+ "region": "indonesia",
+ "schema": 1
+}
