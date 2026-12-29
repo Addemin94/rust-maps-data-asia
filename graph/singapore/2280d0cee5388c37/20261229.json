@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:27:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "singapore.1m.hxb",
+      "sha256": "93d004536739971df78097a08c8c8b2d0901d8cc3a59e20dff6c259565d82c8f",
+      "size": 10267518
+     },
+     {
+      "name": "singapore.route",
+      "sha256": "7ff74db1249527e702ece3bfb3de21871a92bb765bb780f3e111e2cc57cfad32",
+      "size": 8758344
+     },
+     {
+      "name": "singapore.areas",
+      "sha256": "d159974f2b10e2645571d9d599120b690e7856bf504447ffca39d30034a4bb2b",
+      "size": 25166
+     },
+     {
+      "name": "singapore.search",
+      "sha256": "efb5061405f28c4c1f1d253bfd276ae684f3221803dbc05a6ca9f9f922a37df4",
+      "size": 8793282
+     },
+     {
+      "name": "singapore.coverage.geojson",
+      "sha256": "4ded1868e47ef8a33763c48ae958514bf796c957b66af8c3e21477f07b202a34",
+      "size": 1544
+     }
+    ],
+    "name": "singapore.tar.zst",
+    "sha256": "787aff6526dabfe0440106bf3f32ed8ffc9e7ccafee15c7f250b56d2e9e55e37",
+    "size": 19286803
+   },
+   "epoch": "2280d0cee5388c37",
+   "epoch_started": "2026-12-21T08:54:33Z",
+   "files": {
+    "areas": {
+     "name": "singapore.areas",
+     "sha256": "d159974f2b10e2645571d9d599120b690e7856bf504447ffca39d30034a4bb2b",
+     "size": 25166
+    },
+    "hxb": {
+     "logical_sha256": "91727cdb6c99263890eee386d2493e15d5b847a9c9f31c4c93a8180083eebd4f",
+     "name": "singapore.1m.hxb",
+     "sha256": "93d004536739971df78097a08c8c8b2d0901d8cc3a59e20dff6c259565d82c8f",
+     "size": 10267518
+    },
+    "route": {
+     "name": "singapore.route",
+     "sha256": "7ff74db1249527e702ece3bfb3de21871a92bb765bb780f3e111e2cc57cfad32",
+     "size": 8758344
+    },
+    "search": {
+     "name": "singapore.search",
+     "sha256": "efb5061405f28c4c1f1d253bfd276ae684f3221803dbc05a6ca9f9f922a37df4",
+     "size": 8793282
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "562e3af7b6f256d297c1363dfd5fd1006c86c4ae12a5c90eb2afd024ffef1cee",
+      "from": "20261228T0800Z",
+      "name": "singapore.areas.from-562e3af7b6f2.patch",
+      "sha256": "5dfb1baf9fe9d36e92f6f65c228359603587c09ee018d19a4858ee31c0af136b",
+      "size": 602
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e66aa364ec37855da143f4401d10097d8ebf76fbf96b02662597d98d328ce709",
+      "from": "20261228T0800Z",
+      "name": "singapore.1m.from-e66aa364ec37.patch",
+      "sha256": "a516f79bc49dc1a6699397531309666f6318da54d7a3911672759ddae55ff616",
+      "size": 1117261
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f19674384583d90c6e91c9d061e91c6e79b6717cd2f43d8e8ccaf4f91ff6357e",
+      "from": "20261228T0800Z",
+      "name": "singapore.route.from-f19674384583.patch",
+      "sha256": "f0aa676c2d229525dbff498358214c397b8a1b2f7f31e9e94a7a28673d58325e",
+      "size": 274248
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "71aecd1fe94c52a8fc26eb03829f582e0808881a12cfd2ec1896ec1b064ec052",
+      "from": "20261228T0800Z",
+      "name": "singapore.search.from-71aecd1fe94c.patch",
+      "sha256": "99301ce8b07443d30bbed96f8d5ee6bcd67eb7fd200e995e52f349e9cca25430",
+      "size": 2056
+     }
+    ]
+   },
+   "region": "singapore",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "2280d0cee5388c37",
+ "region": "singapore",
+ "schema": 1
+}
