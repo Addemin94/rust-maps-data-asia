@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:14:35Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-far-eastern.1m.hxb",
+      "sha256": "47e6edb21c684f5b2dc25bd1d9fdb3669723169d96713c1a589dd6590713c1b0",
+      "size": 114119612
+     },
+     {
+      "name": "russia-far-eastern.route",
+      "sha256": "1707f938d27bc2b594cb8cb709439cb912145443a3dc0d91916d9eeae7b6c8e7",
+      "size": 13201344
+     },
+     {
+      "name": "russia-far-eastern.areas",
+      "sha256": "0573c28772157e8093361275377d016b0592ebe3121a8e2100229734a10ab706",
+      "size": 75658
+     },
+     {
+      "name": "russia-far-eastern.search",
+      "sha256": "e922f46163e2e350458ef3985a5292dffd1889d4575fe28dfbb6f3e15efcf70d",
+      "size": 15000376
+     },
+     {
+      "name": "russia-far-eastern.coverage.geojson",
+      "sha256": "1798b002ffa1907bb7ea9f8c7f996513169e6ec24571056b1b3bd7256832a20b",
+      "size": 6398
+     }
+    ],
+    "name": "russia-far-eastern.tar.zst",
+    "sha256": "7a7ae25ff0da5be3cffa5c731e4c6745a4919ca2f638f784b85f4da8826b5489",
+    "size": 129260572
+   },
+   "epoch": "82f9f28314d0ddaf",
+   "epoch_started": "2026-12-21T15:27:46Z",
+   "files": {
+    "areas": {
+     "name": "russia-far-eastern.areas",
+     "sha256": "0573c28772157e8093361275377d016b0592ebe3121a8e2100229734a10ab706",
+     "size": 75658
+    },
+    "hxb": {
+     "logical_sha256": "1b0ae5e00302110e5775a4462104a7153337c24855ab0fca637083f5c30cf6e5",
+     "name": "russia-far-eastern.1m.hxb",
+     "sha256": "47e6edb21c684f5b2dc25bd1d9fdb3669723169d96713c1a589dd6590713c1b0",
+     "size": 114119612
+    },
+    "route": {
+     "name": "russia-far-eastern.route",
+     "sha256": "1707f938d27bc2b594cb8cb709439cb912145443a3dc0d91916d9eeae7b6c8e7",
+     "size": 13201344
+    },
+    "search": {
+     "name": "russia-far-eastern.search",
+     "sha256": "e922f46163e2e350458ef3985a5292dffd1889d4575fe28dfbb6f3e15efcf70d",
+     "size": 15000376
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d11c8d3e2ba2030c1d0afdcb635afec363b3d30e2a7897f26062fb1564aa3069",
+      "from": "20261228T0800Z",
+      "name": "russia-far-eastern.areas.from-d11c8d3e2ba2.patch",
+      "sha256": "e8d81cd52ad4a83c95189ca21bc65f554673c61b659cddd7514b2a6da100a8c3",
+      "size": 647
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c9c9b3411ebdbf8b370f18769ed42eb7d092632676b53aa793a71585b857024f",
+      "from": "20261228T0800Z",
+      "name": "russia-far-eastern.1m.from-c9c9b3411ebd.patch",
+      "sha256": "c2231def9511819b33bcdcbccabd403a7e32200fe0d0aa32eb6ddfa2b486aeb1",
+      "size": 1032749
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "44b231ab3305a643c24b89792d443ebe531ceedd88fe3e55b69ed137a6dc5916",
+      "from": "20261228T0800Z",
+      "name": "russia-far-eastern.route.from-44b231ab3305.patch",
+      "sha256": "618156bc870550836f1a6c3f5ac3e258b7e0ede210012d48b6fd792dff73df47",
+      "size": 773565
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "dc78f12dc08be28e0317ed223175877cc26e44e919cacef59560ab692592011d",
+      "from": "20261228T0800Z",
+      "name": "russia-far-eastern.search.from-dc78f12dc08b.patch",
+      "sha256": "196f99f396c2f636e7f19cbe149e4a794227e0463a84e0757d8ccc6488a1f63a",
+      "size": 1647
+     }
+    ]
+   },
+   "region": "russia-far-eastern",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "82f9f28314d0ddaf",
+ "region": "russia-far-eastern",
+ "schema": 1
+}
