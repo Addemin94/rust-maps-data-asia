@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:28:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "east-timor.1m.hxb",
+      "sha256": "41612046f5536cbaecc047b74f9de7e3c7f9f34caf80e008afaf61237c0d2e75",
+      "size": 4608675
+     },
+     {
+      "name": "east-timor.route",
+      "sha256": "354a2ec82f30c8d7eff597a0ab1080e0bfe4e7fc064a278b8be02b4cbceb445b",
+      "size": 428448
+     },
+     {
+      "name": "east-timor.areas",
+      "sha256": "33cf38a5f28490004784a32166115f7032ea24eacb56f9f7d2c5c64502589c98",
+      "size": 6212
+     },
+     {
+      "name": "east-timor.search",
+      "sha256": "fbdfd5f14ee59a44c800de6acb39cd4ee771ac0161e646a4dd0d4063a2f33627",
+      "size": 608254
+     },
+     {
+      "name": "east-timor.coverage.geojson",
+      "sha256": "2742d0cfe16e5287edb9990c9c1a2f9fedae813cac27e97b8aacdc56563d4f67",
+      "size": 3441
+     }
+    ],
+    "name": "east-timor.tar.zst",
+    "sha256": "106183591d47ebb0a093a8cc3be0c46d051ecea20db02712bdc36e1f2730cab9",
+    "size": 5220332
+   },
+   "epoch": "12c94176d3f94f81",
+   "epoch_started": "2026-12-21T09:01:05Z",
+   "files": {
+    "areas": {
+     "name": "east-timor.areas",
+     "sha256": "33cf38a5f28490004784a32166115f7032ea24eacb56f9f7d2c5c64502589c98",
+     "size": 6212
+    },
+    "hxb": {
+     "logical_sha256": "462b0afc8f3153f5c6171615581363cfda9552643083113c83576164c37b7216",
+     "name": "east-timor.1m.hxb",
+     "sha256": "41612046f5536cbaecc047b74f9de7e3c7f9f34caf80e008afaf61237c0d2e75",
+     "size": 4608675
+    },
+    "route": {
+     "name": "east-timor.route",
+     "sha256": "354a2ec82f30c8d7eff597a0ab1080e0bfe4e7fc064a278b8be02b4cbceb445b",
+     "size": 428448
+    },
+    "search": {
+     "name": "east-timor.search",
+     "sha256": "fbdfd5f14ee59a44c800de6acb39cd4ee771ac0161e646a4dd0d4063a2f33627",
+     "size": 608254
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d4f9c86bc93baddaeb05865edf11bd5a73b9ccb8d1db199dda76aef51c8a0bf4",
+      "from": "20261228T0800Z",
+      "name": "east-timor.areas.from-d4f9c86bc93b.patch",
+      "sha256": "b1c4b5915ac15419b642acec23fe0ce30c6955d7a881cd9c20aec7c48300ff05",
+      "size": 126
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c7501af6cbd14583af54825f10b53be97bb33ecc8aa896bf75e0bd3d06fc2e04",
+      "from": "20261228T0800Z",
+      "name": "east-timor.1m.from-c7501af6cbd1.patch",
+      "sha256": "fcd10d3ef993fc622b40442b33be919d0233fc5129cac4128e7c55e611601232",
+      "size": 19038
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "a02da0d253e37ff8d942c48e3a2759175dcfd7114e919932654b192fa1b44857",
+      "from": "20261228T0800Z",
+      "name": "east-timor.route.from-a02da0d253e3.patch",
+      "sha256": "f7c4c64cd4baafa17f190923fbd8de6540db3af5f93e77ebb595550484f6bbc2",
+      "size": 1729
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "22b03f99696a022b9f6435051f50f0a70ed659f92cd9d8915dc3acb28896608f",
+      "from": "20261228T0800Z",
+      "name": "east-timor.search.from-22b03f99696a.patch",
+      "sha256": "3ca49550bacdae91ddca8422ae0bb9a648d714218c509aa0d56afff7be7a8078",
+      "size": 597
+     }
+    ]
+   },
+   "region": "east-timor",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "12c94176d3f94f81",
+ "region": "east-timor",
+ "schema": 1
+}
