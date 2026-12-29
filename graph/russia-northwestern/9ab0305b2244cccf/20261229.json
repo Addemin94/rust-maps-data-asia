@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:08:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-northwestern.1m.hxb",
+      "sha256": "a56f2d06942a0f77c97374ed1c1196e187e8d5dc9e05b58f1ba897b6a6e2d81f",
+      "size": 177019080
+     },
+     {
+      "name": "russia-northwestern.route",
+      "sha256": "399b7928b465b8aa1d60c62829715285066e44051ba56cf3753452a007ae7249",
+      "size": 42414616
+     },
+     {
+      "name": "russia-northwestern.areas",
+      "sha256": "cf5caea3fef8d7ff81b887d25088865199222fc564e83a9b3572e65943b4c068",
+      "size": 104005
+     },
+     {
+      "name": "russia-northwestern.search",
+      "sha256": "34b41ff0f089f596f5582230c0f1a273eba0863f15b3f5b87302a36f1d67d574",
+      "size": 38289991
+     },
+     {
+      "name": "russia-northwestern.coverage.geojson",
+      "sha256": "7e4b11de9da28192ba1a0c549d09346f4ac9bef787e2a3ad9ab6206d614813d7",
+      "size": 13708
+     }
+    ],
+    "name": "russia-northwestern.tar.zst",
+    "sha256": "ceb65812ca8fd800fd3194ebac54bee3da9340ad8fbe76e5b28fbe1a5d673592",
+    "size": 221617110
+   },
+   "epoch": "9ab0305b2244cccf",
+   "epoch_started": "2026-12-21T15:30:37Z",
+   "files": {
+    "areas": {
+     "name": "russia-northwestern.areas",
+     "sha256": "cf5caea3fef8d7ff81b887d25088865199222fc564e83a9b3572e65943b4c068",
+     "size": 104005
+    },
+    "hxb": {
+     "logical_sha256": "24807d38047827f1557a3b47b041023e795219668d1036919003be913af80fa9",
+     "name": "russia-northwestern.1m.hxb",
+     "sha256": "a56f2d06942a0f77c97374ed1c1196e187e8d5dc9e05b58f1ba897b6a6e2d81f",
+     "size": 177019080
+    },
+    "route": {
+     "name": "russia-northwestern.route",
+     "sha256": "399b7928b465b8aa1d60c62829715285066e44051ba56cf3753452a007ae7249",
+     "size": 42414616
+    },
+    "search": {
+     "name": "russia-northwestern.search",
+     "sha256": "34b41ff0f089f596f5582230c0f1a273eba0863f15b3f5b87302a36f1d67d574",
+     "size": 38289991
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "bf3e4948f4fc7b56c561104e3bfe57dddc7b4b88dce6764808a5b72dfcec8d85",
+      "from": "20261228T0800Z",
+      "name": "russia-northwestern.areas.from-bf3e4948f4fc.patch",
+      "sha256": "a3c88fec89a2c6a946d34585ba74e6b651f01d020f1bc923a6747f6d7803914b",
+      "size": 1358
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d068d76f6a13bb4526b9cc0b1eb63f216987c1b3dfecd94b06c3857f7c2f9802",
+      "from": "20261228T0800Z",
+      "name": "russia-northwestern.1m.from-d068d76f6a13.patch",
+      "sha256": "f91d4fb726225e870dd2929d024e5d3852c10442a0837cddac6267b71f711c6e",
+      "size": 7114207
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "64a82c8ce600313167967a5ae0cb6add0b571688a154834a5cefbca3ffe1f319",
+      "from": "20261228T0800Z",
+      "name": "russia-northwestern.route.from-64a82c8ce600.patch",
+      "sha256": "619fc2c57dfbe915200c0ad190c1f8e13ae2c6d452bb5e54973d82f2ee7a9895",
+      "size": 178770
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "167f2faeb0c83bf4c4a840c64cdfc90139e57def7489ba87ea51670fa257732f",
+      "from": "20261228T0800Z",
+      "name": "russia-northwestern.search.from-167f2faeb0c8.patch",
+      "sha256": "f1ceb7a7c033738e7aba7317be8cbb589f70c9eed7d4f1e62f3df97bf1023859",
+      "size": 6308
+     }
+    ]
+   },
+   "region": "russia-northwestern",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "9ab0305b2244cccf",
+ "region": "russia-northwestern",
+ "schema": 1
+}
