@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:13:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-siberian.1m.hxb",
+      "sha256": "f41830264f067921cb0360d7c70547168225a0be8bf13ec9dec374406c92bceb",
+      "size": 161072873
+     },
+     {
+      "name": "russia-siberian.route",
+      "sha256": "fcb1b4b950a746b39b80bc81ec7aad9703eb1d725e8a77bceef9d3ed13a50698",
+      "size": 36956456
+     },
+     {
+      "name": "russia-siberian.areas",
+      "sha256": "f263296250a005d4cc5735bcb4b33b780f1db7d33f7a06af7a73370f800341a8",
+      "size": 179197
+     },
+     {
+      "name": "russia-siberian.search",
+      "sha256": "adaa7591296b35604b4965010efc125c302d6963a86cc8b40c2323d931e2ccc3",
+      "size": 36417219
+     },
+     {
+      "name": "russia-siberian.coverage.geojson",
+      "sha256": "f56841fe22d71fe3dd1fff1daaa500f5c25a50a15c7bc11c3811c7a857ed5936",
+      "size": 15394
+     }
+    ],
+    "name": "russia-siberian.tar.zst",
+    "sha256": "3b2f2b1acc5923e991077b5da44920404d80402712c18b16e19890911c062a76",
+    "size": 205524489
+   },
+   "epoch": "5dd17bfa0ad33e50",
+   "epoch_started": "2026-12-21T15:29:56Z",
+   "files": {
+    "areas": {
+     "name": "russia-siberian.areas",
+     "sha256": "f263296250a005d4cc5735bcb4b33b780f1db7d33f7a06af7a73370f800341a8",
+     "size": 179197
+    },
+    "hxb": {
+     "logical_sha256": "a39eb216b1a8d612082e5ab1ad8193a1df874da8679f528a81baaa3f41bdc3ed",
+     "name": "russia-siberian.1m.hxb",
+     "sha256": "f41830264f067921cb0360d7c70547168225a0be8bf13ec9dec374406c92bceb",
+     "size": 161072873
+    },
+    "route": {
+     "name": "russia-siberian.route",
+     "sha256": "fcb1b4b950a746b39b80bc81ec7aad9703eb1d725e8a77bceef9d3ed13a50698",
+     "size": 36956456
+    },
+    "search": {
+     "name": "russia-siberian.search",
+     "sha256": "adaa7591296b35604b4965010efc125c302d6963a86cc8b40c2323d931e2ccc3",
+     "size": 36417219
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f2eee1476d8e48e86ca2f771f28d28165e319be289d5862600da11fba8afac85",
+      "from": "20261228T0800Z",
+      "name": "russia-siberian.areas.from-f2eee1476d8e.patch",
+      "sha256": "e16d2970aa254b01a4a7a3185f79f6d3f2693353563bd7703e09041f48419e93",
+      "size": 233
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "00bec586cac10e2d6119a07d9fbae7983157e56938e115f7ca07d3d9cd81b2d8",
+      "from": "20261228T0800Z",
+      "name": "russia-siberian.1m.from-00bec586cac1.patch",
+      "sha256": "fb0ea776702a45efef1d94f79a60b5ef5ace816fcfc04235be6f1dfb97ef5dad",
+      "size": 2543854
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0ebd2688e81c472630d07396473fd192fcfdeadae256a9f696dabdafca354036",
+      "from": "20261228T0800Z",
+      "name": "russia-siberian.route.from-0ebd2688e81c.patch",
+      "sha256": "61ed9e9f52ab38d80d16126967851f15bd29c359bc5c963c319c7b8a3fcc671b",
+      "size": 86219
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c9bc9ed4a5e8ba2a2840b60dcf0eb4dda04464ce36d4400f571188677ad7006c",
+      "from": "20261228T0800Z",
+      "name": "russia-siberian.search.from-c9bc9ed4a5e8.patch",
+      "sha256": "29b9899642ee42871c63111d620efb7be3c023c7d3fc8f5a8b0bf5dd20415ea9",
+      "size": 6649
+     }
+    ]
+   },
+   "region": "russia-siberian",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "5dd17bfa0ad33e50",
+ "region": "russia-siberian",
+ "schema": 1
+}
