@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:23:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saudi-arabia.1m.hxb",
+      "sha256": "4d6636cebec2479443fcdf4e7205c6a1b96bc56af5787c6aa26889cd61baf5f1",
+      "size": 32634454
+     },
+     {
+      "name": "saudi-arabia.route",
+      "sha256": "02bb1d7c3d74754bd6e4e342bf0055377ba132c4e0cae05381bdbf1974c527ca",
+      "size": 28228400
+     },
+     {
+      "name": "saudi-arabia.areas",
+      "sha256": "6263e7d31a184f7d2901bd4153d1dedbb519b16bf2d7ce8398a657d0c96c89be",
+      "size": 124423
+     },
+     {
+      "name": "saudi-arabia.search",
+      "sha256": "9f7b85680c62e536f4819ab7a8d778f3de0618c62376f7349a5f8e628dfeb914",
+      "size": 9829055
+     },
+     {
+      "name": "saudi-arabia.coverage.geojson",
+      "sha256": "d984a780802cfb641e2fbb178c523dcf2ec5648d5beae4cc992393dcf9558e41",
+      "size": 4649
+     }
+    ],
+    "name": "saudi-arabia.tar.zst",
+    "sha256": "e0d59b1e23956c08e9e081e21be09746452efc37f0a604a32b1c939ef2331af5",
+    "size": 54633428
+   },
+   "epoch": "f96f899164748804",
+   "epoch_started": "2026-12-21T08:45:01Z",
+   "files": {
+    "areas": {
+     "name": "saudi-arabia.areas",
+     "sha256": "6263e7d31a184f7d2901bd4153d1dedbb519b16bf2d7ce8398a657d0c96c89be",
+     "size": 124423
+    },
+    "hxb": {
+     "logical_sha256": "31076134cc1e3f2def6e19bfe45afd6c30d008473973ccd68799c21ea9f8b350",
+     "name": "saudi-arabia.1m.hxb",
+     "sha256": "4d6636cebec2479443fcdf4e7205c6a1b96bc56af5787c6aa26889cd61baf5f1",
+     "size": 32634454
+    },
+    "route": {
+     "name": "saudi-arabia.route",
+     "sha256": "02bb1d7c3d74754bd6e4e342bf0055377ba132c4e0cae05381bdbf1974c527ca",
+     "size": 28228400
+    },
+    "search": {
+     "name": "saudi-arabia.search",
+     "sha256": "9f7b85680c62e536f4819ab7a8d778f3de0618c62376f7349a5f8e628dfeb914",
+     "size": 9829055
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2e7882976c26d495e625cd97245eacae86cc5976c90844cdb24429c7ae95733e",
+      "from": "20261228T0800Z",
+      "name": "saudi-arabia.areas.from-2e7882976c26.patch",
+      "sha256": "edeeccd29eb6ffeefadbf84515672d89dfcc5444166fb580fa7a89f8c6728b4d",
+      "size": 375
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3d40a6c74c470c509d75acfe967b84c353ec9d8c17f2b989510e0cf40393ed3a",
+      "from": "20261228T0800Z",
+      "name": "saudi-arabia.1m.from-3d40a6c74c47.patch",
+      "sha256": "53700405d4d299495d6cd2d650810a19553e9e3a17c325a866ed3ab5e35d7499",
+      "size": 2421955
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5c00184c5a81b82aa45da59dd33f3ccf7885bcdfb3ac47ea1f7152c02003637a",
+      "from": "20261228T0800Z",
+      "name": "saudi-arabia.route.from-5c00184c5a81.patch",
+      "sha256": "f0934f5276984b5e20c5efb29b67ed0fc9bf97bca1e67342cbf6bab666780475",
+      "size": 202334
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1cbef47abdca50c306888324bcd906b9a712f2e14a57ef6efb5da1a6087d2be8",
+      "from": "20261228T0800Z",
+      "name": "saudi-arabia.search.from-1cbef47abdca.patch",
+      "sha256": "bf6a1fa79aa9e8a31300252f7d24037ec59ddf0fd2b1a9af9c4b3b4798219104",
+      "size": 3452
+     }
+    ]
+   },
+   "region": "saudi-arabia",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "f96f899164748804",
+ "region": "saudi-arabia",
+ "schema": 1
+}
