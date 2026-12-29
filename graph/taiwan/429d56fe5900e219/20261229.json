@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1000Z",
+   "built": "2026-12-29T10:20:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "taiwan.1m.hxb",
+      "sha256": "b3be6cb30d556018ae61a050db029afad43f4a9c3b4be1bd40eae356ba8633d9",
+      "size": 158683671
+     },
+     {
+      "name": "taiwan.route",
+      "sha256": "fe9cbd9f2efbf1db83d524c8085beaae68dd891401bc9a4e1c56ea3dfdf5c221",
+      "size": 31040704
+     },
+     {
+      "name": "taiwan.areas",
+      "sha256": "76d44eb840942732f069e7c9553e913c027a046ce0b4c625adfed8734e1fbe0e",
+      "size": 428835
+     },
+     {
+      "name": "taiwan.search",
+      "sha256": "f1e489f2fda487b87bfd2bbcedeaaffd151b5e8da359125b73f34ef213e281e8",
+      "size": 178364225
+     },
+     {
+      "name": "taiwan.coverage.geojson",
+      "sha256": "fba4611414ca4de9d97ca7aa1dd8432ffdf94dc55dd3e3f9d0b7bc6d06636d0e",
+      "size": 16734
+     }
+    ],
+    "name": "taiwan.tar.zst",
+    "sha256": "9c41989a33e0fcdb8b39ec01f649051c154454fbd66068949f16a8e76596ce13",
+    "size": 245839142
+   },
+   "epoch": "429d56fe5900e219",
+   "epoch_started": "2026-12-21T08:33:12Z",
+   "files": {
+    "areas": {
+     "name": "taiwan.areas",
+     "sha256": "76d44eb840942732f069e7c9553e913c027a046ce0b4c625adfed8734e1fbe0e",
+     "size": 428835
+    },
+    "hxb": {
+     "logical_sha256": "67aa2f296946e222e4182f81711744b48ebe24a67396c6af10a71a9f77889c94",
+     "name": "taiwan.1m.hxb",
+     "sha256": "b3be6cb30d556018ae61a050db029afad43f4a9c3b4be1bd40eae356ba8633d9",
+     "size": 158683671
+    },
+    "route": {
+     "name": "taiwan.route",
+     "sha256": "fe9cbd9f2efbf1db83d524c8085beaae68dd891401bc9a4e1c56ea3dfdf5c221",
+     "size": 31040704
+    },
+    "search": {
+     "name": "taiwan.search",
+     "sha256": "f1e489f2fda487b87bfd2bbcedeaaffd151b5e8da359125b73f34ef213e281e8",
+     "size": 178364225
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4e591180b4892526433dbd481ef9bf0399063f3bb23580240e8025ab82e99706",
+      "from": "20261228T0800Z",
+      "name": "taiwan.areas.from-4e591180b489.patch",
+      "sha256": "269646747e952eb2fcedcae6957f90903a2f86907144bbe1280c87c76a25dc34",
+      "size": 11766
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2a6a5f1e3f83bdf249c0d9e78a2b7d402a360c34d4d620bb86291b168027cbca",
+      "from": "20261228T0800Z",
+      "name": "taiwan.1m.from-2a6a5f1e3f83.patch",
+      "sha256": "e1f6698d76e003077ac685d5261688983644d7a6d410e80d3ac91d065a13d876",
+      "size": 7733274
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "1d5b43941202fa45b05126d231f45204571952ed29f16c64f5e6b7724af9922c",
+      "from": "20261228T0800Z",
+      "name": "taiwan.route.from-1d5b43941202.patch",
+      "sha256": "7788893816a81e2d6791b6a43699c0c1ef7c595b038ffcde52ac7f6db4d7deca",
+      "size": 93704
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b8e7c596b4363261753f7cfbdd7115b4111d42bf7bbffce2f543f2f9b7c03f12",
+      "from": "20261228T0800Z",
+      "name": "taiwan.search.from-b8e7c596b436.patch",
+      "sha256": "1732059d8efcaa33472362f97657af6d6c7b8799c4ec237234d4cda511c10bde",
+      "size": 33472
+     }
+    ]
+   },
+   "region": "taiwan",
+   "release": "data-2026-12-29-r52496896479",
+   "sequenceNumber": 125307,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T10:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "429d56fe5900e219",
+ "region": "taiwan",
+ "schema": 1
+}
