@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:35:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-southern.1m.hxb",
+      "sha256": "c7c64beff2490afcd148dcce42d73db3a55095ec9d337adc80d62d895d0209c0",
+      "size": 85484942
+     },
+     {
+      "name": "russia-southern.route",
+      "sha256": "f997d6520adaa567affa8e60aae0c08031bfcd43f93ac1e2d79c8057c65dff1e",
+      "size": 26632896
+     },
+     {
+      "name": "russia-southern.areas",
+      "sha256": "0a9060fc7fc0aea2cc63c56106881760bf5135c403188008c52b8b44a9910663",
+      "size": 127472
+     },
+     {
+      "name": "russia-southern.search",
+      "sha256": "842857e89fbfdc2d75c5c5df5baca3515018eaff57ae5186c95b7535c19e19bc",
+      "size": 41158217
+     },
+     {
+      "name": "russia-southern.coverage.geojson",
+      "sha256": "f1a013cf85191c9698e7fa8907f820d68ad2905a6deb2eec07eab5b08115fc68",
+      "size": 10766
+     }
+    ],
+    "name": "russia-southern.tar.zst",
+    "sha256": "b02b80d892858be4c766cc3f85373c038c26f002e407732098ef5a3c923812aa",
+    "size": 126940152
+   },
+   "epoch": "d2a65da1c192983b",
+   "epoch_started": "2026-12-21T15:27:10Z",
+   "files": {
+    "areas": {
+     "name": "russia-southern.areas",
+     "sha256": "0a9060fc7fc0aea2cc63c56106881760bf5135c403188008c52b8b44a9910663",
+     "size": 127472
+    },
+    "hxb": {
+     "logical_sha256": "d5d948a712f9eb26a64ac45d77ffd732c99be876a2216f5cae286370c142176b",
+     "name": "russia-southern.1m.hxb",
+     "sha256": "c7c64beff2490afcd148dcce42d73db3a55095ec9d337adc80d62d895d0209c0",
+     "size": 85484942
+    },
+    "route": {
+     "name": "russia-southern.route",
+     "sha256": "f997d6520adaa567affa8e60aae0c08031bfcd43f93ac1e2d79c8057c65dff1e",
+     "size": 26632896
+    },
+    "search": {
+     "name": "russia-southern.search",
+     "sha256": "842857e89fbfdc2d75c5c5df5baca3515018eaff57ae5186c95b7535c19e19bc",
+     "size": 41158217
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "18030467382d3028a5de065516c72c3f4c2ea173f88397ae8bf13239c54354e1",
+      "from": "20261230T1100Z",
+      "name": "russia-southern.areas.from-18030467382d.patch",
+      "sha256": "8304cca022109dcd4de06a54779f71b14e63c65e596c8a64cf98585d36231d24",
+      "size": 136
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3965bd658d3a509a76233d3bb991cf17d07571fdbb3299e535ab6bf5cd04f392",
+      "from": "20261230T1100Z",
+      "name": "russia-southern.1m.from-3965bd658d3a.patch",
+      "sha256": "04e0f05af89bad8d3d8c707779593dda6bd8fc086dd007329a0251693f4bd6da",
+      "size": 913240
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7e56f4cb23edaae36f8f6836a51825099361c54757efef667ca6d374ebf8f1e8",
+      "from": "20261230T1100Z",
+      "name": "russia-southern.route.from-7e56f4cb23ed.patch",
+      "sha256": "9aecb7a04f05166c86e8661c74c7f9d48b8fa788ab03d2e9312da77fd3406928",
+      "size": 55999
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7f1adf7f48f65a36237fa92234c73858e846e8d21ae4cd25560f7d97f724e16b",
+      "from": "20261230T1100Z",
+      "name": "russia-southern.search.from-7f1adf7f48f6.patch",
+      "sha256": "8fde53ab53e1ca5c04d3111f577e1398e15c58c92bd3b0e74d4ad026149e8642",
+      "size": 7323
+     }
+    ]
+   },
+   "region": "russia-southern",
+   "release": "data-2026-12-31-r52915342642",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "d2a65da1c192983b",
+ "region": "russia-southern",
+ "schema": 1
+}
