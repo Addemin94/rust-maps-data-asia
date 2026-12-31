@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:41:56Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "lebanon.1m.hxb",
+      "sha256": "b345b19eeb4e0ca47196b26e29bdc764faf2a385962a0cfd471c8c0dc20c621c",
+      "size": 11244706
+     },
+     {
+      "name": "lebanon.route",
+      "sha256": "16a8ffdbf0423f026010272903621a6385ab8d8f2f0604888bd25e3f7c16cb07",
+      "size": 4232656
+     },
+     {
+      "name": "lebanon.areas",
+      "sha256": "165ea4461e6cbc368a0824411a4af9adb2376619be28a52ff9d0965a66a0a63f",
+      "size": 64322
+     },
+     {
+      "name": "lebanon.search",
+      "sha256": "8aeadf5c2271329b2e21045d44bde95290a536cac5c911433ef61d51c623bb66",
+      "size": 2059180
+     },
+     {
+      "name": "lebanon.coverage.geojson",
+      "sha256": "6c7082c22874d8985ce659e7d18eb73ed7ca00a60ce11eaa89a98fcd92ee313c",
+      "size": 5417
+     }
+    ],
+    "name": "lebanon.tar.zst",
+    "sha256": "7445791d2c8548b718bf87c913229776b845dbc6c69b2d1041c3812493375295",
+    "size": 15328362
+   },
+   "epoch": "5d42b6522b1dfa87",
+   "epoch_started": "2026-12-21T08:52:00Z",
+   "files": {
+    "areas": {
+     "name": "lebanon.areas",
+     "sha256": "165ea4461e6cbc368a0824411a4af9adb2376619be28a52ff9d0965a66a0a63f",
+     "size": 64322
+    },
+    "hxb": {
+     "logical_sha256": "6044fb18c9d9827ca51c1c1c14ce7e63f92bef85cfecfa20fc08ad6e5ab7b8e3",
+     "name": "lebanon.1m.hxb",
+     "sha256": "b345b19eeb4e0ca47196b26e29bdc764faf2a385962a0cfd471c8c0dc20c621c",
+     "size": 11244706
+    },
+    "route": {
+     "name": "lebanon.route",
+     "sha256": "16a8ffdbf0423f026010272903621a6385ab8d8f2f0604888bd25e3f7c16cb07",
+     "size": 4232656
+    },
+    "search": {
+     "name": "lebanon.search",
+     "sha256": "8aeadf5c2271329b2e21045d44bde95290a536cac5c911433ef61d51c623bb66",
+     "size": 2059180
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b3774f7547984092774befced7e080ad49917df8f8f9a5d4cc2e27ace940ce86",
+      "from": "20261230T1100Z",
+      "name": "lebanon.areas.from-b3774f754798.patch",
+      "sha256": "efa61dc84bba557df4af1e701e658f55e37b426088d7b497b6afd1c4745c808c",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4b0714e7bd48aa9ca2a8c1566fbade6a0c781c1035e20f97664b614176bdb51e",
+      "from": "20261230T1100Z",
+      "name": "lebanon.1m.from-4b0714e7bd48.patch",
+      "sha256": "c460e680f4f85545ad572099dadfca203e6690611d7d3ab4ba48fa150f87219e",
+      "size": 64807
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "727fcf0e80179e22f961b09b622da41b32094b1307c2450abe750a7827c7134b",
+      "from": "20261230T1100Z",
+      "name": "lebanon.route.from-727fcf0e8017.patch",
+      "sha256": "8cd146163a1b1a79d33ab368d5fb867c401b2cc581367fa6a5ac7e57c8f58cae",
+      "size": 2442
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "89f664e1e946447bded6ba7268bfd67bd244cd01c1b3a7fbd5ff14545534338c",
+      "from": "20261230T1100Z",
+      "name": "lebanon.search.from-89f664e1e946.patch",
+      "sha256": "dd20b20011ce62b60c79d2b6b43408c3f00412bee6e186c7b81a3f3581a6416a",
+      "size": 602
+     }
+    ]
+   },
+   "region": "lebanon",
+   "release": "data-2026-12-31-r52915342642",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "5d42b6522b1dfa87",
+ "region": "lebanon",
+ "schema": 1
+}
