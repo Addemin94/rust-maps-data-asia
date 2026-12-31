@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:41:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "armenia.1m.hxb",
+      "sha256": "1c297ff0beca0c67271a25b9dd7609134611f912d62ed45fdf8864a28213e710",
+      "size": 15098620
+     },
+     {
+      "name": "armenia.route",
+      "sha256": "d1f91ff9d758249751397d0461f2dd7e5bfb63395ffeecddfef9a6a7386d69ed",
+      "size": 5015184
+     },
+     {
+      "name": "armenia.areas",
+      "sha256": "2b02c2e61100ff36a2530371552417dabc1dab78d5fd5fc7078c245ef616ec37",
+      "size": 19686
+     },
+     {
+      "name": "armenia.search",
+      "sha256": "07bd266fe2b560d6163d98c855c069414af46c23d18e8b70024fb4ba4521d4f8",
+      "size": 4659139
+     },
+     {
+      "name": "armenia.coverage.geojson",
+      "sha256": "0a723c2cd3caf8e07cec511e97b6d8a240b9acce803427f1af03d8b5360e67cc",
+      "size": 6565
+     }
+    ],
+    "name": "armenia.tar.zst",
+    "sha256": "2547b46e109eb66c29300d3cc157f530d3a3ba74b24fcdcc88c210f5837b22bb",
+    "size": 20906712
+   },
+   "epoch": "76e600908c7d9332",
+   "epoch_started": "2026-12-21T08:48:54Z",
+   "files": {
+    "areas": {
+     "name": "armenia.areas",
+     "sha256": "2b02c2e61100ff36a2530371552417dabc1dab78d5fd5fc7078c245ef616ec37",
+     "size": 19686
+    },
+    "hxb": {
+     "logical_sha256": "e348d8e78b2c9b16d2638b021954199206e1d98b698ea45b515a8676b9c43d7e",
+     "name": "armenia.1m.hxb",
+     "sha256": "1c297ff0beca0c67271a25b9dd7609134611f912d62ed45fdf8864a28213e710",
+     "size": 15098620
+    },
+    "route": {
+     "name": "armenia.route",
+     "sha256": "d1f91ff9d758249751397d0461f2dd7e5bfb63395ffeecddfef9a6a7386d69ed",
+     "size": 5015184
+    },
+    "search": {
+     "name": "armenia.search",
+     "sha256": "07bd266fe2b560d6163d98c855c069414af46c23d18e8b70024fb4ba4521d4f8",
+     "size": 4659139
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "fd56e9706d9ab46e14cf9b0ca07f940dc8196e4580c0106eba6d463d7b96b51f",
+      "from": "20261230T1100Z",
+      "name": "armenia.areas.from-fd56e9706d9a.patch",
+      "sha256": "c07b32e8f5a0e126bd4332cd0940dce5a34ac6908dced81b23fbe0404c7c9146",
+      "size": 385
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "191647f2ef3de3c8ff85ded27c9896932ad52558a018ce068499bd3e9a86bf03",
+      "from": "20261230T1100Z",
+      "name": "armenia.1m.from-191647f2ef3d.patch",
+      "sha256": "50744820a89f2ba0215b8b1f77860cd92cecff3e6560188dc6d70941a1cdfd7d",
+      "size": 471654
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "248b50a6a1c0bb4fbbf72fe36f3ee84243189678c9e57b9d689d921624ba72c8",
+      "from": "20261230T1100Z",
+      "name": "armenia.route.from-248b50a6a1c0.patch",
+      "sha256": "c6e2ec2a48307694c0884cf97be5a5da5adc82d44a89466cf74965593a03e265",
+      "size": 17528
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7d28dce9791502947881fab3a0c400a1ac77d64723975f11389caa6a4c83dfab",
+      "from": "20261230T1100Z",
+      "name": "armenia.search.from-7d28dce97915.patch",
+      "sha256": "368960c69b79c2160426a0c655fe1f730d48d9bda13df64cabdb77a519321c34",
+      "size": 1702
+     }
+    ]
+   },
+   "region": "armenia",
+   "release": "data-2026-12-31-r52915342642",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "76e600908c7d9332",
+ "region": "armenia",
+ "schema": 1
+}
