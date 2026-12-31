@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T0600Z",
+   "built": "2026-12-31T06:40:36Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "united-arab-emirates.1m.hxb",
+      "sha256": "3346dd19b09fbe44698116e60b42d65963022b06fe2e8c05055bad18ddf395c0",
+      "size": 20397080
+     },
+     {
+      "name": "united-arab-emirates.route",
+      "sha256": "d45a41f9fba46f622eb80e52fc2a2b06236491a20473e88a552b9d17af513bdb",
+      "size": 16130512
+     },
+     {
+      "name": "united-arab-emirates.areas",
+      "sha256": "b966ae862aa3264d3b3ea17c959ccae935cf2ad9c24e95d942b6cf7d7ddab7f7",
+      "size": 28070
+     },
+     {
+      "name": "united-arab-emirates.search",
+      "sha256": "f6bb1bca0619c413a7f32165a5c15308ee423a9812a01dc1552102a054957896",
+      "size": 8753132
+     },
+     {
+      "name": "united-arab-emirates.coverage.geojson",
+      "sha256": "ca085c70ce5227c48b22ff81aea9905e7530947c4be8c0a7d520e84ec4a6a73f",
+      "size": 5234
+     }
+    ],
+    "name": "united-arab-emirates.tar.zst",
+    "sha256": "8099519c6ffbf69b4becc3ef86d03d114d26f154855ce4c28a5e587a62383412",
+    "size": 34959073
+   },
+   "epoch": "e3762ffc80197b3e",
+   "epoch_started": "2026-12-21T08:46:08Z",
+   "files": {
+    "areas": {
+     "name": "united-arab-emirates.areas",
+     "sha256": "b966ae862aa3264d3b3ea17c959ccae935cf2ad9c24e95d942b6cf7d7ddab7f7",
+     "size": 28070
+    },
+    "hxb": {
+     "logical_sha256": "e4c815243e0edbff98a4c4966ba4e4d4a88c2400057488f8940b77dfb110dce3",
+     "name": "united-arab-emirates.1m.hxb",
+     "sha256": "3346dd19b09fbe44698116e60b42d65963022b06fe2e8c05055bad18ddf395c0",
+     "size": 20397080
+    },
+    "route": {
+     "name": "united-arab-emirates.route",
+     "sha256": "d45a41f9fba46f622eb80e52fc2a2b06236491a20473e88a552b9d17af513bdb",
+     "size": 16130512
+    },
+    "search": {
+     "name": "united-arab-emirates.search",
+     "sha256": "f6bb1bca0619c413a7f32165a5c15308ee423a9812a01dc1552102a054957896",
+     "size": 8753132
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3ee4aa4943c076f41b445ca1125216b10aa376ac58113d26f944ec06bac2202e",
+      "from": "20261230T1100Z",
+      "name": "united-arab-emirates.areas.from-3ee4aa4943c0.patch",
+      "sha256": "d8e1e0c5b655a6a1a2c0d080eaeb8307b7d6d87d6f5499370a86b8c0b7d92661",
+      "size": 325
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c4481fc6b9cffda4510590ef57272c9556b5a863af858104e4db9c2e8956e284",
+      "from": "20261230T1100Z",
+      "name": "united-arab-emirates.1m.from-c4481fc6b9cf.patch",
+      "sha256": "2cc835df55ad07aa936d7a46936601c9ee49fe637deb3bea4c9aa700316f3809",
+      "size": 2645818
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "09cdcd5ad813a728a598e8153f9173a52b36b163e8a56f2b892d87fc30bbb406",
+      "from": "20261230T1100Z",
+      "name": "united-arab-emirates.route.from-09cdcd5ad813.patch",
+      "sha256": "cd2b092d77507c251ceff1b1449f65167fbb8a9723ad7af396d07a25e1f63b09",
+      "size": 135150
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "48a27855af7d0096bacd14fc45cf434c75826bf4a496a382b2523c2bd4388106",
+      "from": "20261230T1100Z",
+      "name": "united-arab-emirates.search.from-48a27855af7d.patch",
+      "sha256": "e489f25d2586a4e9b76fba6fabc5e6558a7b9294541d7756c6ad25672699388c",
+      "size": 3237
+     }
+    ]
+   },
+   "region": "united-arab-emirates",
+   "release": "data-2026-12-31-r52915342642",
+   "sequenceNumber": 125351,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T06:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "e3762ffc80197b3e",
+ "region": "united-arab-emirates",
+ "schema": 1
+}
