@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0900Z",
+   "built": "2027-01-01T09:52:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "russia-volga.1m.hxb",
+      "sha256": "7471d344ac4538d46475a47a0ed846ee398ffdab6ac2362ec45273892c6519e3",
+      "size": 212420706
+     },
+     {
+      "name": "russia-volga.route",
+      "sha256": "478abbb519c9cf5b93092d775556e0d67f8ad7de98d8265926630ff2d019c031",
+      "size": 62689824
+     },
+     {
+      "name": "russia-volga.areas",
+      "sha256": "2cf8d041352f788b202e92ca700d35d403adbad6b8e134c3d8e5a6f3043a631d",
+      "size": 332106
+     },
+     {
+      "name": "russia-volga.search",
+      "sha256": "69592e3ce0f34d1419a350e2066752166dde7159960692990b5553e054d912c0",
+      "size": 66674326
+     },
+     {
+      "name": "russia-volga.coverage.geojson",
+      "sha256": "efed318de3a96a78ec71364c2d42b3e5a45255ce41aa3dbbd0ccb99ee733984a",
+      "size": 7581
+     }
+    ],
+    "name": "russia-volga.tar.zst",
+    "sha256": "8e735a0ca22854703ae9dd818660478a52a947174e8cb2999f0df7499ce694ff",
+    "size": 290725500
+   },
+   "epoch": "8f41e1b81f8f482a",
+   "epoch_started": "2026-12-21T15:29:35Z",
+   "files": {
+    "areas": {
+     "name": "russia-volga.areas",
+     "sha256": "2cf8d041352f788b202e92ca700d35d403adbad6b8e134c3d8e5a6f3043a631d",
+     "size": 332106
+    },
+    "hxb": {
+     "logical_sha256": "2030843c29ad418a177487c29a3bc09c162a2e7969cfeeac2bd8dc4fd90a9588",
+     "name": "russia-volga.1m.hxb",
+     "sha256": "7471d344ac4538d46475a47a0ed846ee398ffdab6ac2362ec45273892c6519e3",
+     "size": 212420706
+    },
+    "route": {
+     "name": "russia-volga.route",
+     "sha256": "478abbb519c9cf5b93092d775556e0d67f8ad7de98d8265926630ff2d019c031",
+     "size": 62689824
+    },
+    "search": {
+     "name": "russia-volga.search",
+     "sha256": "69592e3ce0f34d1419a350e2066752166dde7159960692990b5553e054d912c0",
+     "size": 66674326
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "33c7a5f84a01cbca125e0c8dcf4d31cf17bcbd16fd47eb89dd5c1685787028ed",
+      "from": "20261231T0600Z",
+      "name": "russia-volga.areas.from-33c7a5f84a01.patch",
+      "sha256": "46a4b4805961380c260276ee273db0d6977005aedcae02babce75f837d3bce9d",
+      "size": 2563
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "89c5d80046aaeb064d78008ef4395b63607af237fca3f08f5677ab4534f41947",
+      "from": "20261231T0600Z",
+      "name": "russia-volga.1m.from-89c5d80046aa.patch",
+      "sha256": "ea6d3cd4ee38e301cd12adeac973b74bfc5e83632790007dfed59472590bc0c2",
+      "size": 2485312
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f54402349f33af0a087e70f71b60605bc89f877f3d443b39da85bc1dfa45f1f2",
+      "from": "20261231T0600Z",
+      "name": "russia-volga.route.from-f54402349f33.patch",
+      "sha256": "13ea4ff426d3e2bb65cced159e31bfb097e4c59add6a24e5ffeed5ff3816b816",
+      "size": 220888
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e81444e811f720d318a982997a012ca5d685e77792034535eb5c227031c17647",
+      "from": "20261231T0600Z",
+      "name": "russia-volga.search.from-e81444e811f7.patch",
+      "sha256": "b78e3905f1c80b81a7b72404ea334b831aa2fe7029e84bd250b16a5b93664d30",
+      "size": 5830
+     }
+    ]
+   },
+   "region": "russia-volga",
+   "release": "data-2027-01-01-r53121351356",
+   "sequenceNumber": 125378,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T09:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "8f41e1b81f8f482a",
+ "region": "russia-volga",
+ "schema": 1
+}
