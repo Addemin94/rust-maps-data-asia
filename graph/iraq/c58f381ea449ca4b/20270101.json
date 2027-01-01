@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0900Z",
+   "built": "2027-01-01T10:03:27Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "iraq.1m.hxb",
+      "sha256": "3843620742423aa2850b80183caaceca54ac4f1f9aae2410a7bb252d1f96ad0c",
+      "size": 28070692
+     },
+     {
+      "name": "iraq.route",
+      "sha256": "f2c1a1820e32b8d686edf70593de2c55c3eb366657862e803d6b741e7e778e3c",
+      "size": 20951400
+     },
+     {
+      "name": "iraq.areas",
+      "sha256": "d96bb3234166ede41c9d2b15207aabb5a2fa61d96866ac2d158a51eb93de5919",
+      "size": 99795
+     },
+     {
+      "name": "iraq.search",
+      "sha256": "e09f97055c28ee4f09e0e2caeef641b06ee679e8d6bd33d63b73adb6d14e68eb",
+      "size": 17994246
+     },
+     {
+      "name": "iraq.coverage.geojson",
+      "sha256": "dd30d01ba524ae950a3afa0b6e9f3d906828b95c7277ba5ffe630b5bfb4eea76",
+      "size": 45818
+     }
+    ],
+    "name": "iraq.tar.zst",
+    "sha256": "7addde6fdac56b5295cde032695b625bb6603477f34db76e8972f2037c03c3d5",
+    "size": 47150684
+   },
+   "epoch": "c58f381ea449ca4b",
+   "epoch_started": "2026-12-21T08:46:19Z",
+   "files": {
+    "areas": {
+     "name": "iraq.areas",
+     "sha256": "d96bb3234166ede41c9d2b15207aabb5a2fa61d96866ac2d158a51eb93de5919",
+     "size": 99795
+    },
+    "hxb": {
+     "logical_sha256": "bd30598480d9eaecdd50909d6c765f94111f8baa67d9114791d745b42731f271",
+     "name": "iraq.1m.hxb",
+     "sha256": "3843620742423aa2850b80183caaceca54ac4f1f9aae2410a7bb252d1f96ad0c",
+     "size": 28070692
+    },
+    "route": {
+     "name": "iraq.route",
+     "sha256": "f2c1a1820e32b8d686edf70593de2c55c3eb366657862e803d6b741e7e778e3c",
+     "size": 20951400
+    },
+    "search": {
+     "name": "iraq.search",
+     "sha256": "e09f97055c28ee4f09e0e2caeef641b06ee679e8d6bd33d63b73adb6d14e68eb",
+     "size": 17994246
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b920af4a909421cf7f019a23c5a8901e3f85c5420badd1ab4854b4f6915773c2",
+      "from": "20261231T0600Z",
+      "name": "iraq.areas.from-b920af4a9094.patch",
+      "sha256": "776e7073b396e47d286c292f0dde6aae62123758b9f9a19d024678724bf19030",
+      "size": 2413
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8e92af8fd2807afb31b521cafe09852ccf73e69af7d1c076e7de70d7486e3199",
+      "from": "20261231T0600Z",
+      "name": "iraq.1m.from-8e92af8fd280.patch",
+      "sha256": "afc76fd004d3efff2f3b2849c1e19d2681588551ee2654549c798f2e5ffdc7ec",
+      "size": 5095659
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c8eff9432b8232dfd76e4ce2c42a191527be4f6e4a4a79532f57ce20e3e44ee6",
+      "from": "20261231T0600Z",
+      "name": "iraq.route.from-c8eff9432b82.patch",
+      "sha256": "1a378862666c1e6a8a499290327a8a912fa8323fb932377a93a336f9a28be159",
+      "size": 3040430
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b340d5bf536fe8fe3e07268ec0d40c0ee8832d6ce06c8a654a6a8621db84a0a2",
+      "from": "20261231T0600Z",
+      "name": "iraq.search.from-b340d5bf536f.patch",
+      "sha256": "33228b28309768504371fd729b4a5d1f668ed5b6c34150f53a21ddd954b81c0d",
+      "size": 12761
+     }
+    ]
+   },
+   "region": "iraq",
+   "release": "data-2027-01-01-r53121351356",
+   "sequenceNumber": 125378,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T09:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "c58f381ea449ca4b",
+ "region": "iraq",
+ "schema": 1
+}
