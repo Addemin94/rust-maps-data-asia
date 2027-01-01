@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0900Z",
+   "built": "2027-01-01T10:01:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "malaysia.1m.hxb",
+      "sha256": "e6ee67521126d220b74a16cf1ffb1bb39acc2f0b1c42740c6ed7edb2a05a7b58",
+      "size": 57948835
+     },
+     {
+      "name": "malaysia.route",
+      "sha256": "a63dde5828b4e397430d1d9a3307f7bb6ad905eb499c7eb76ce3f7a93887d996",
+      "size": 49654896
+     },
+     {
+      "name": "malaysia.areas",
+      "sha256": "4df1e5382c6c37ce21fe00ce347e1139ea3242f6829ba4e715eaa75b9e48355b",
+      "size": 47268
+     },
+     {
+      "name": "malaysia.search",
+      "sha256": "11bc8669c6e17a2db1c90c2e6cb592bc5e8b9d814b34da6ce388c97e9ca0d469",
+      "size": 28614909
+     },
+     {
+      "name": "malaysia.coverage.geojson",
+      "sha256": "407b175a4c7b0d7173c318968294f74d127b4221e88bd0ac2e22aab8520069db",
+      "size": 10572
+     }
+    ],
+    "name": "malaysia.tar.zst",
+    "sha256": "dc324379d6ace7814368d2a87e4e376300ce8e96049b132888b9efb852016e74",
+    "size": 98262793
+   },
+   "epoch": "c5fc65c96ff8e4d4",
+   "epoch_started": "2026-12-21T08:38:22Z",
+   "files": {
+    "areas": {
+     "name": "malaysia.areas",
+     "sha256": "4df1e5382c6c37ce21fe00ce347e1139ea3242f6829ba4e715eaa75b9e48355b",
+     "size": 47268
+    },
+    "hxb": {
+     "logical_sha256": "8fdd88e6ed166164b414d800634240a6e3f4e453dff0310d23e23c586525653e",
+     "name": "malaysia.1m.hxb",
+     "sha256": "e6ee67521126d220b74a16cf1ffb1bb39acc2f0b1c42740c6ed7edb2a05a7b58",
+     "size": 57948835
+    },
+    "route": {
+     "name": "malaysia.route",
+     "sha256": "a63dde5828b4e397430d1d9a3307f7bb6ad905eb499c7eb76ce3f7a93887d996",
+     "size": 49654896
+    },
+    "search": {
+     "name": "malaysia.search",
+     "sha256": "11bc8669c6e17a2db1c90c2e6cb592bc5e8b9d814b34da6ce388c97e9ca0d469",
+     "size": 28614909
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "589b6b01fc44ea21617a39b60677d82463ff92a86af9a677db51f95b1db4a490",
+      "from": "20261231T0600Z",
+      "name": "malaysia.areas.from-589b6b01fc44.patch",
+      "sha256": "4a916c1e04e2066055bfa4ed515c37affa95300a77345e26a032781a3f651010",
+      "size": 787
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "76d9e17da8bc08f564863757e62587963a39bffbd0ffaff47b00f121f39186ac",
+      "from": "20261231T0600Z",
+      "name": "malaysia.1m.from-76d9e17da8bc.patch",
+      "sha256": "e632d89adab7e44f533352cbaf449ba4be1267f8ef713e17cc57cdf31547dc81",
+      "size": 2311094
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6949dad6873084c19d5225d4a220353c428c25ebcf11ca26162fe4c6e65870a3",
+      "from": "20261231T0600Z",
+      "name": "malaysia.route.from-6949dad68730.patch",
+      "sha256": "2345ac19aba8a6410b90b9e93102934891868f78bd8d0f9ca89c1e1f01230722",
+      "size": 559190
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a6abddf2a53f52cfb7bcd43d56a4833137a45199af9f4605f652c7326db43fa1",
+      "from": "20261231T0600Z",
+      "name": "malaysia.search.from-a6abddf2a53f.patch",
+      "sha256": "4c782766d8d5f1126cfed3b91403d7bcc34e4d69c5cbaa84573a622797c34bde",
+      "size": 6650
+     }
+    ]
+   },
+   "region": "malaysia",
+   "release": "data-2027-01-01-r53121351356",
+   "sequenceNumber": 125378,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T09:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "c5fc65c96ff8e4d4",
+ "region": "malaysia",
+ "schema": 1
+}
