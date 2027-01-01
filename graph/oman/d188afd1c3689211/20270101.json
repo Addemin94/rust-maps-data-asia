@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T0900Z",
+   "built": "2027-01-01T10:05:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "oman.1m.hxb",
+      "sha256": "b2379b7e33efe41691889449387960d966c26409f3a5247d35ac06d2cb1e06c7",
+      "size": 8445567
+     },
+     {
+      "name": "oman.route",
+      "sha256": "246fdbf8e09fdefaf1607c123b74180657bc03a3cc8a5c60a14cdbf620628d4b",
+      "size": 6383864
+     },
+     {
+      "name": "oman.areas",
+      "sha256": "54f53c24b908cac133628564adb8e597e35a9bf856d33c53698f6f53ea9716de",
+      "size": 21129
+     },
+     {
+      "name": "oman.search",
+      "sha256": "40fb3f736722623479ee605d5ff009e1fdfa8fc9a6dd1fb45fe27bbe30e8efa6",
+      "size": 2846981
+     },
+     {
+      "name": "oman.coverage.geojson",
+      "sha256": "a04a73ae5e25c486153b8edc0ac34d5c54359ac598f2b6c4e64ae6dab09b62d6",
+      "size": 3577
+     }
+    ],
+    "name": "oman.tar.zst",
+    "sha256": "792a17b05fbb54210f43866febdd688b37569b19fe7cb0650db8206863974974",
+    "size": 13803534
+   },
+   "epoch": "d188afd1c3689211",
+   "epoch_started": "2026-12-21T08:54:59Z",
+   "files": {
+    "areas": {
+     "name": "oman.areas",
+     "sha256": "54f53c24b908cac133628564adb8e597e35a9bf856d33c53698f6f53ea9716de",
+     "size": 21129
+    },
+    "hxb": {
+     "logical_sha256": "a5922ae999525af2c32dbf069d5932fb4f5f3baf1e143423c6417649a9bd7ba1",
+     "name": "oman.1m.hxb",
+     "sha256": "b2379b7e33efe41691889449387960d966c26409f3a5247d35ac06d2cb1e06c7",
+     "size": 8445567
+    },
+    "route": {
+     "name": "oman.route",
+     "sha256": "246fdbf8e09fdefaf1607c123b74180657bc03a3cc8a5c60a14cdbf620628d4b",
+     "size": 6383864
+    },
+    "search": {
+     "name": "oman.search",
+     "sha256": "40fb3f736722623479ee605d5ff009e1fdfa8fc9a6dd1fb45fe27bbe30e8efa6",
+     "size": 2846981
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "e18c7b9d46ae1c74062c35efa06887ee04ccd8e872ca8e4e307088ee3f2c1616",
+      "from": "20261231T0600Z",
+      "name": "oman.areas.from-e18c7b9d46ae.patch",
+      "sha256": "4e4bf5728b5ee80be5dc51845fcb71de6a8bfcc755f69a771ddb1c521214852d",
+      "size": 128
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f2e0fa4d74ba0454bf92b8b855bdb4d71ea3747650f3961141875a5e934b8bb4",
+      "from": "20261231T0600Z",
+      "name": "oman.1m.from-f2e0fa4d74ba.patch",
+      "sha256": "b4c59e4466490aa498ce2e9973e3134785dd965bc2e82e8840c4b382cda5c483",
+      "size": 273531
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ac172169122d6917bff28ba342fc8123c45ade9e9b08a6f0bda94f4550a16970",
+      "from": "20261231T0600Z",
+      "name": "oman.route.from-ac172169122d.patch",
+      "sha256": "df87cbdb9d72e24db54848d2a0fafc6b1b67690c9e2fe477bf8b7a5ee5a45f54",
+      "size": 35104
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "622a09590e26d7739764b1c629673d2f117ff773d7e97e8a0cf8311ce7929649",
+      "from": "20261231T0600Z",
+      "name": "oman.search.from-622a09590e26.patch",
+      "sha256": "9c7d5930d8817d3045e54a0136a6a68680974755186c29f776ce42de2d35fa3d",
+      "size": 878
+     }
+    ]
+   },
+   "region": "oman",
+   "release": "data-2027-01-01-r53121351356",
+   "sequenceNumber": 125378,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T09:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "d188afd1c3689211",
+ "region": "oman",
+ "schema": 1
+}
