@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T11:12:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kyrgyzstan.1m.hxb",
+      "sha256": "b1366a0291ccfb57fe97bc2593613272631c6a9ac337e535052de81800725fca",
+      "size": 24902556
+     },
+     {
+      "name": "kyrgyzstan.route",
+      "sha256": "636d56cd9c32b427c0c5392e9d1a07d47a65de2cbb1ac0342aad37764e7be11a",
+      "size": 4311008
+     },
+     {
+      "name": "kyrgyzstan.areas",
+      "sha256": "ada343edd5da55701fcf22bc02d34b69163e2c975f414cf7b82ba7b119702d4d",
+      "size": 10872
+     },
+     {
+      "name": "kyrgyzstan.search",
+      "sha256": "ad084778c932c31c0378f58e4540942e17baf767c8f9c0c798d32f690e4cff8c",
+      "size": 5117135
+     },
+     {
+      "name": "kyrgyzstan.coverage.geojson",
+      "sha256": "5167116cdfe9897624ebbdfdc177bb01798156ad74bf779f84083dacee827428",
+      "size": 47661
+     }
+    ],
+    "name": "kyrgyzstan.tar.zst",
+    "sha256": "7c5c02f8efa3fc1c569981bbf7c223672d3f2cd02ea5699b2253db2805f0d501",
+    "size": 30468405
+   },
+   "epoch": "e773b5c6f047999b",
+   "epoch_started": "2026-12-21T08:47:39Z",
+   "files": {
+    "areas": {
+     "name": "kyrgyzstan.areas",
+     "sha256": "ada343edd5da55701fcf22bc02d34b69163e2c975f414cf7b82ba7b119702d4d",
+     "size": 10872
+    },
+    "hxb": {
+     "logical_sha256": "793b57fbf69af25eff6f0f8dfeba06c7fa8ec162f489f3fc3197131abe7fa265",
+     "name": "kyrgyzstan.1m.hxb",
+     "sha256": "b1366a0291ccfb57fe97bc2593613272631c6a9ac337e535052de81800725fca",
+     "size": 24902556
+    },
+    "route": {
+     "name": "kyrgyzstan.route",
+     "sha256": "636d56cd9c32b427c0c5392e9d1a07d47a65de2cbb1ac0342aad37764e7be11a",
+     "size": 4311008
+    },
+    "search": {
+     "name": "kyrgyzstan.search",
+     "sha256": "ad084778c932c31c0378f58e4540942e17baf767c8f9c0c798d32f690e4cff8c",
+     "size": 5117135
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "aa92de63ee66a95151c128ca66c3d2887ebe2981ca057d66706eb8d80d7b60b7",
+      "from": "20270101T0900Z",
+      "name": "kyrgyzstan.areas.from-aa92de63ee66.patch",
+      "sha256": "2359c376fceb734f2a2800f3703395c7a6d198b1bfd21e0c72a55b25061b64d3",
+      "size": 149
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "29e91e67980d689ff34324cc25e54f2a3ada088287cd6bca03ef4b50cee1b09f",
+      "from": "20270101T0900Z",
+      "name": "kyrgyzstan.1m.from-29e91e67980d.patch",
+      "sha256": "a76e802d94b0d75f1ded5548402aadbf41d0a2644382bc16f43c66b77e97bfab",
+      "size": 747214
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6f9d321295ec43699ec5443d423e6d9401d1eeb643d05a7c45f619505dfdbb53",
+      "from": "20270101T0900Z",
+      "name": "kyrgyzstan.route.from-6f9d321295ec.patch",
+      "sha256": "535ebe26c5abf6bc534254e967b17eaf71b65a1e298d688a69024b87efec1c91",
+      "size": 15266
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d6d08e54477e1300419d8ba193cfb9bd626da884160f761a3f5c10f43b12354c",
+      "from": "20270101T0900Z",
+      "name": "kyrgyzstan.search.from-d6d08e54477e.patch",
+      "sha256": "e11c84dafab09e0e4fa5d5ffd24c0137800f8713aecc008867e8f43f34092d15",
+      "size": 1062
+     }
+    ]
+   },
+   "region": "kyrgyzstan",
+   "release": "data-2027-01-02-r53287167201",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "e773b5c6f047999b",
+ "region": "kyrgyzstan",
+ "schema": 1
+}
