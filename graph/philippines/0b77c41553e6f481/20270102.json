@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T10:56:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "philippines.1m.hxb",
+      "sha256": "f80e1c8e489a562cf8ba35b8ee7fdd72b8adfd4b37ebf7f0cd1f632c6b6229bb",
+      "size": 152804328
+     },
+     {
+      "name": "philippines.route",
+      "sha256": "5f20c6e610ecb0f394fd4055f11f283302fc37573f9311e64fdba1c0f7352530",
+      "size": 44248848
+     },
+     {
+      "name": "philippines.areas",
+      "sha256": "96274142ffaa87f547aec4ad9920f4fda8d3dbaba7edadea4291b016c60d71ba",
+      "size": 449168
+     },
+     {
+      "name": "philippines.search",
+      "sha256": "9ac8345656958baa1f8a2a900c209175c6d2b74e290134f60e9158ab8aaf8f22",
+      "size": 38920848
+     },
+     {
+      "name": "philippines.coverage.geojson",
+      "sha256": "d5a6fb8e69d7b65b9ea9f01913654cf7abacea2adecdfc2b17c0911da9b148ba",
+      "size": 1499
+     }
+    ],
+    "name": "philippines.tar.zst",
+    "sha256": "2e16126f189caa28d93f902a43e0bd692062a9b0280ab60e0c89f7e5cd52ef80",
+    "size": 197710440
+   },
+   "epoch": "0b77c41553e6f481",
+   "epoch_started": "2026-12-21T08:22:21Z",
+   "files": {
+    "areas": {
+     "name": "philippines.areas",
+     "sha256": "96274142ffaa87f547aec4ad9920f4fda8d3dbaba7edadea4291b016c60d71ba",
+     "size": 449168
+    },
+    "hxb": {
+     "logical_sha256": "02393505e5307bc35874bbdb0f28e25c31361e5caa473fe74494826504d868a4",
+     "name": "philippines.1m.hxb",
+     "sha256": "f80e1c8e489a562cf8ba35b8ee7fdd72b8adfd4b37ebf7f0cd1f632c6b6229bb",
+     "size": 152804328
+    },
+    "route": {
+     "name": "philippines.route",
+     "sha256": "5f20c6e610ecb0f394fd4055f11f283302fc37573f9311e64fdba1c0f7352530",
+     "size": 44248848
+    },
+    "search": {
+     "name": "philippines.search",
+     "sha256": "9ac8345656958baa1f8a2a900c209175c6d2b74e290134f60e9158ab8aaf8f22",
+     "size": 38920848
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "253077beece3db29bdea61a3e880e59d8dccfd80f608cd8e796fb92f84854c83",
+      "from": "20270101T0900Z",
+      "name": "philippines.areas.from-253077beece3.patch",
+      "sha256": "9ed54aeddc651b65dcda6db075df94e2ba2825c9477029845ee2e64c3294d372",
+      "size": 9003
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4f580ebfe1e9dab7a203cdb5a866aefca1cbca342bc60033fc5383aee833bba4",
+      "from": "20270101T0900Z",
+      "name": "philippines.1m.from-4f580ebfe1e9.patch",
+      "sha256": "777346f9ab484deb984766c4f4ce9e062a6330265b921e75f75d341162e13a44",
+      "size": 1523154
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4d5b1b763d3113eefbb44f49b69b3654ec991597f67db87199078168a7bf6dc1",
+      "from": "20270101T0900Z",
+      "name": "philippines.route.from-4d5b1b763d31.patch",
+      "sha256": "57fbe8fa04b914437db3b0b97bb2545a3c4651b1baeaeed291e2bd2dafe83329",
+      "size": 58386
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d24ce4f0fae04b2900e7d5ade48c672cc363b2f29c1d9e9437e890ebd197e16f",
+      "from": "20270101T0900Z",
+      "name": "philippines.search.from-d24ce4f0fae0.patch",
+      "sha256": "9d1092ed3d58cb3d948371abef3dccc116b4be1eb9927434cc4ac3b0e9c6ce1b",
+      "size": 4112
+     }
+    ]
+   },
+   "region": "philippines",
+   "release": "data-2027-01-02-r53287167201",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "0b77c41553e6f481",
+ "region": "philippines",
+ "schema": 1
+}
