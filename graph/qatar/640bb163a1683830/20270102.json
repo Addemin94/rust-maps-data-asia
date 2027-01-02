@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T11:15:36Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "qatar.1m.hxb",
+      "sha256": "26bc4baa4a21a1258c7c1691c702e86942bf31c558246db1dbe4ec0be389be6c",
+      "size": 5880716
+     },
+     {
+      "name": "qatar.route",
+      "sha256": "7f10723c610073dcaf5f9d3dd54fe1b7940d8801a088dfc4aefd131254b334c3",
+      "size": 5099808
+     },
+     {
+      "name": "qatar.areas",
+      "sha256": "11c00a9cbfb44ec56a26d4b5ef8c897e4e48e8d94f12b04cee362f85d16aebb4",
+      "size": 4626
+     },
+     {
+      "name": "qatar.search",
+      "sha256": "c035f7f85ee5d55731643e82fbf8089160ac06890c7e46a569d5f449c7fa61b3",
+      "size": 1945522
+     },
+     {
+      "name": "qatar.coverage.geojson",
+      "sha256": "7a3d9826e2d3ff6ffe79a4a164e0cb3a8eee98edf967cea0c5f5c3a5fbf8d117",
+      "size": 2746
+     }
+    ],
+    "name": "qatar.tar.zst",
+    "sha256": "6544b266594ee1290392b545c50d4a96ae077108b0b08237ddfd0eb42f05e5af",
+    "size": 10194839
+   },
+   "epoch": "640bb163a1683830",
+   "epoch_started": "2026-12-21T09:02:12Z",
+   "files": {
+    "areas": {
+     "name": "qatar.areas",
+     "sha256": "11c00a9cbfb44ec56a26d4b5ef8c897e4e48e8d94f12b04cee362f85d16aebb4",
+     "size": 4626
+    },
+    "hxb": {
+     "logical_sha256": "0204155e19171c7be740e8aeb22c3118766274d237b1b7707f8113e7be63cedf",
+     "name": "qatar.1m.hxb",
+     "sha256": "26bc4baa4a21a1258c7c1691c702e86942bf31c558246db1dbe4ec0be389be6c",
+     "size": 5880716
+    },
+    "route": {
+     "name": "qatar.route",
+     "sha256": "7f10723c610073dcaf5f9d3dd54fe1b7940d8801a088dfc4aefd131254b334c3",
+     "size": 5099808
+    },
+    "search": {
+     "name": "qatar.search",
+     "sha256": "c035f7f85ee5d55731643e82fbf8089160ac06890c7e46a569d5f449c7fa61b3",
+     "size": 1945522
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "cd6dd45b1b383d69e52117c2b4b2df1b4d89d855b73182cf3672e798f4b3bf20",
+      "from": "20270101T0900Z",
+      "name": "qatar.areas.from-cd6dd45b1b38.patch",
+      "sha256": "61423128b97947847b82ed3ce5f79762da5c6cb7a457047863782a378de7718a",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2c2a873d6b8c3563a7d32c26e15299be84b219eab98fbda2ba0c7ed4010a77e7",
+      "from": "20270101T0900Z",
+      "name": "qatar.1m.from-2c2a873d6b8c.patch",
+      "sha256": "7f6504fa2f4269d563f7208493b999ee4d57f8a06ea9dcb1252b445c4a901599",
+      "size": 39117
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2edcb315eedb4d45af49987a07a7f25380a6ad6c356ee96090783dac4a011451",
+      "from": "20270101T0900Z",
+      "name": "qatar.route.from-2edcb315eedb.patch",
+      "sha256": "8c832b4796cc3e08543dfc0353334bf87b3351ee8c40011e8e36f395ade909e9",
+      "size": 11928
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c53114a73c1dce5065a4319eefc70db6acf9ee8725cae06a483ea3ef55dfd7a7",
+      "from": "20270101T0900Z",
+      "name": "qatar.search.from-c53114a73c1d.patch",
+      "sha256": "d35db535f2f843510b6056b864c36c153c5b94db3000f79f9fec34333344faeb",
+      "size": 600
+     }
+    ]
+   },
+   "region": "qatar",
+   "release": "data-2027-01-02-r53287167201",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "640bb163a1683830",
+ "region": "qatar",
+ "schema": 1
+}
