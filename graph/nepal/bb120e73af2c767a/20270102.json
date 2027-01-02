@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T11:01:00Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nepal.1m.hxb",
+      "sha256": "8f65857f40a829feca252249d8a39ac5812de194c8babb14856e50419ec2d83c",
+      "size": 101715735
+     },
+     {
+      "name": "nepal.route",
+      "sha256": "12c7224fb362bfe1b63230688dafa188d4050e0794aebaf77694bf52976520f8",
+      "size": 16647448
+     },
+     {
+      "name": "nepal.areas",
+      "sha256": "d4aefc2b1fda04499832b04d412cf145975f50c1d966c3bf3bf884afdac4ee0b",
+      "size": 495785
+     },
+     {
+      "name": "nepal.search",
+      "sha256": "2a46b2bc432e0f92f696333cd17cc1dd624236d4fd9526b3361f2b3863628260",
+      "size": 13415189
+     },
+     {
+      "name": "nepal.coverage.geojson",
+      "sha256": "21ada98b58083831f3749dbdbb70b549f8de262698c8639e18b07fbc8a24ecca",
+      "size": 47286
+     }
+    ],
+    "name": "nepal.tar.zst",
+    "sha256": "771fcd74c76428bc66b00fff6ccd05715803729ed7f629f3507cdfb0872b0a70",
+    "size": 117676289
+   },
+   "epoch": "bb120e73af2c767a",
+   "epoch_started": "2026-12-21T08:18:13Z",
+   "files": {
+    "areas": {
+     "name": "nepal.areas",
+     "sha256": "d4aefc2b1fda04499832b04d412cf145975f50c1d966c3bf3bf884afdac4ee0b",
+     "size": 495785
+    },
+    "hxb": {
+     "logical_sha256": "7a48cd26ec4b6fc11070e61dbd01fa71f1eb0a7854ec50098911a9b229cd4c17",
+     "name": "nepal.1m.hxb",
+     "sha256": "8f65857f40a829feca252249d8a39ac5812de194c8babb14856e50419ec2d83c",
+     "size": 101715735
+    },
+    "route": {
+     "name": "nepal.route",
+     "sha256": "12c7224fb362bfe1b63230688dafa188d4050e0794aebaf77694bf52976520f8",
+     "size": 16647448
+    },
+    "search": {
+     "name": "nepal.search",
+     "sha256": "2a46b2bc432e0f92f696333cd17cc1dd624236d4fd9526b3361f2b3863628260",
+     "size": 13415189
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c1e89f9b49ceb94db3308a759d9e25ec5732223a1a3f8856833c8105875166ec",
+      "from": "20270101T0900Z",
+      "name": "nepal.areas.from-c1e89f9b49ce.patch",
+      "sha256": "d3e5b672b9e8975f239cf801391e28846f09c19c044e9327b9929b5d68bdac09",
+      "size": 283
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a0b7f37dd66826b86dbcb8affc86ff8bf0dee8fbe17548e6d6d3ee8f664428b1",
+      "from": "20270101T0900Z",
+      "name": "nepal.1m.from-a0b7f37dd668.patch",
+      "sha256": "c5813d57156d1505f67097b2392ff4075f80f82ba035a72ac6316f5758f0291f",
+      "size": 533216
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "79bec10964bc0dc9aba1336a5fd21767815b6db59b725b7f94fffe9d72630515",
+      "from": "20270101T0900Z",
+      "name": "nepal.route.from-79bec10964bc.patch",
+      "sha256": "4680a6de0614c901fe45307157c86b9bbd2a47d6834b028c1af2709d08ba48c7",
+      "size": 19077
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "0e8543d767a918c1a8af4ae29fc53a0204fe5ae637489b103b8f163f3e2997ed",
+      "from": "20270101T0900Z",
+      "name": "nepal.search.from-0e8543d767a9.patch",
+      "sha256": "2fd297a84985379098850353796592d79431606cbbd7a1ddff29db2c01c766cd",
+      "size": 1168
+     }
+    ]
+   },
+   "region": "nepal",
+   "release": "data-2027-01-02-r53287167201",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "bb120e73af2c767a",
+ "region": "nepal",
+ "schema": 1
+}
