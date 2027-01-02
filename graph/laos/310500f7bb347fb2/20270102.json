@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T11:12:35Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "laos.1m.hxb",
+      "sha256": "f5678c43d6f6cbd7795b377d7c9896be0e71af05fe89082e5c1f96cb97426dea",
+      "size": 15157365
+     },
+     {
+      "name": "laos.route",
+      "sha256": "e2f5bd9f713a957e4338f462a83693dfc47a136a93b7a5035d9baab944c9bd7b",
+      "size": 4860440
+     },
+     {
+      "name": "laos.areas",
+      "sha256": "221f0b79e2c717a6ac45f32eb525c7ade6440a907c2c7d629f160618a04449a4",
+      "size": 20844
+     },
+     {
+      "name": "laos.search",
+      "sha256": "b2e0942d4737be889d4c0619a1cb35cb398dae1a375dc1f98e52a57ed10313cf",
+      "size": 2112836
+     },
+     {
+      "name": "laos.coverage.geojson",
+      "sha256": "ac9f73223bad599f59a937a206292781264a3d102ee0f2480167b890ee1d3d62",
+      "size": 26455
+     }
+    ],
+    "name": "laos.tar.zst",
+    "sha256": "1a805a372f9288d7c2816c1cdc23fc63d57756bf88a877639a12cdd1264a0386",
+    "size": 19239254
+   },
+   "epoch": "310500f7bb347fb2",
+   "epoch_started": "2026-12-21T08:51:41Z",
+   "files": {
+    "areas": {
+     "name": "laos.areas",
+     "sha256": "221f0b79e2c717a6ac45f32eb525c7ade6440a907c2c7d629f160618a04449a4",
+     "size": 20844
+    },
+    "hxb": {
+     "logical_sha256": "f9f63d58fe238253264b653be01dc94b1be80ee0ddced8e8486539ed2a51e096",
+     "name": "laos.1m.hxb",
+     "sha256": "f5678c43d6f6cbd7795b377d7c9896be0e71af05fe89082e5c1f96cb97426dea",
+     "size": 15157365
+    },
+    "route": {
+     "name": "laos.route",
+     "sha256": "e2f5bd9f713a957e4338f462a83693dfc47a136a93b7a5035d9baab944c9bd7b",
+     "size": 4860440
+    },
+    "search": {
+     "name": "laos.search",
+     "sha256": "b2e0942d4737be889d4c0619a1cb35cb398dae1a375dc1f98e52a57ed10313cf",
+     "size": 2112836
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7c0858cbf09e23fd1421bf24ffc2cd5dfb8c731f93f5a5892813fee7cbdeb324",
+      "from": "20270101T0900Z",
+      "name": "laos.areas.from-7c0858cbf09e.patch",
+      "sha256": "f9029a78262cc3a22f99c2ccb2ccfa6abdea341711fb4834d7055238cc3abf41",
+      "size": 168
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d5dde49c1419066d10dc5f3740eac61fea2a6aa28bf128c11a921c5469e0ed54",
+      "from": "20270101T0900Z",
+      "name": "laos.1m.from-d5dde49c1419.patch",
+      "sha256": "188a16b3336c7989dd95b245c4d3c859864aaf32dffed45a391dae8ed1966d07",
+      "size": 666783
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "98fce2593e2275c1f8cea778183915c49eaa961f3884e4ee309ceafe8d1310e1",
+      "from": "20270101T0900Z",
+      "name": "laos.route.from-98fce2593e22.patch",
+      "sha256": "49ffbb9c2d3387ef9a677bb9ae9bf4a6b9d5cb0719bc19d9618f3c9ceaf4cae7",
+      "size": 13580
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "40e1c0dbd7fd941f45f656089f39965523a25f34c196042d0d171b64299a8c3b",
+      "from": "20270101T0900Z",
+      "name": "laos.search.from-40e1c0dbd7fd.patch",
+      "sha256": "2d2eaf1730f488f911920c51cee634e53b14ab077c0d93caea82d651646a66fc",
+      "size": 2178
+     }
+    ]
+   },
+   "region": "laos",
+   "release": "data-2027-01-02-r53287167201",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "310500f7bb347fb2",
+ "region": "laos",
+ "schema": 1
+}
